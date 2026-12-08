@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T11:39:00.601Z",
+  "generatedAt": "2026-12-08T13:18:54.888Z",
   "methodology": {
     "label": "股东户数代理值",
     "formula": "H = 股东户数；I = 可识别机构账户；C = 可识别法人账户；T = 前十大可识别非散户账户；R = max(0, H − I − C − T)；代理占比 = R / H",
@@ -18,11 +18,11 @@
       "name": "长江电力",
       "market": "SH",
       "latestQuote": {
-        "price": 31.03,
-        "previousClose": 31.22,
-        "changePercent": -0.61,
-        "turnoverRate": 0.72,
-        "amount": 5439668807
+        "price": 30.5,
+        "previousClose": 31.15,
+        "changePercent": -2.09,
+        "turnoverRate": 0.68,
+        "amount": 5108715892
       },
       "holders": [
         {
@@ -38,7 +38,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 5287,
-          "averageHoldAmount": 14245.7975527652,
+          "averageHoldAmount": 13847.2784103886,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -56,7 +56,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 5591,
-          "averageHoldAmount": 15621.1045246263,
+          "averageHoldAmount": 15184.111849764,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -74,7 +74,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 9202,
-          "averageHoldAmount": 24467.8273781515,
+          "averageHoldAmount": 23783.3522880972,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -92,7 +92,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10123,
-          "averageHoldAmount": 27709.6985079082,
+          "averageHoldAmount": 26934.5337134029,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -110,7 +110,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10614,
-          "averageHoldAmount": 29255.1251582554,
+          "averageHoldAmount": 28436.7278352006,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -128,7 +128,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11107,
-          "averageHoldAmount": 30125.0307058131,
+          "averageHoldAmount": 29282.2982152422,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -146,7 +146,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 14088,
-          "averageHoldAmount": 37100.9169646539,
+          "averageHoldAmount": 36063.0373411008,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -164,7 +164,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17617,
-          "averageHoldAmount": 44920.5929911376,
+          "averageHoldAmount": 43663.9625140305,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -182,7 +182,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 15646,
-          "averageHoldAmount": 37108.1483111991,
+          "averageHoldAmount": 36070.06695448,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -200,7 +200,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 12296,
-          "averageHoldAmount": 27012.1849700437,
+          "averageHoldAmount": 26256.532993381,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -218,7 +218,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11985,
-          "averageHoldAmount": 28935.720443768,
+          "averageHoldAmount": 28126.2585837379,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -236,7 +236,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17738,
-          "averageHoldAmount": 41074.1920071456,
+          "averageHoldAmount": 39925.1626637791,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -254,7 +254,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 27064,
-          "averageHoldAmount": 93191.8009177216,
+          "averageHoldAmount": 90584.8083371493,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -272,7 +272,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 20112,
-          "averageHoldAmount": 92434.8359694007,
+          "averageHoldAmount": 89849.0190929632,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -290,7 +290,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 23180,
-          "averageHoldAmount": 125787.1268376,
+          "averageHoldAmount": 122268.295884675,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -308,7 +308,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11489,
-          "averageHoldAmount": 79664.2771867304,
+          "averageHoldAmount": 77435.7095148653,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -326,7 +326,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11266,
-          "averageHoldAmount": 78804.4985006666,
+          "averageHoldAmount": 76599.9827006365,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -344,7 +344,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 9730,
-          "averageHoldAmount": 49065.6478795979,
+          "averageHoldAmount": 47693.0613135103,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -362,7 +362,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10285,
-          "averageHoldAmount": 54079.798314034,
+          "averageHoldAmount": 52566.9434375485,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -380,7 +380,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10284,
-          "averageHoldAmount": 54074.8134578582,
+          "averageHoldAmount": 52562.0980301911,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -398,7 +398,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10283,
-          "averageHoldAmount": 54067.4511470816,
+          "averageHoldAmount": 52554.9416763172,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -416,7 +416,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10281,
-          "averageHoldAmount": 54057.1472793561,
+          "averageHoldAmount": 52544.9260540553,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -434,7 +434,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8232,
-          "averageHoldAmount": 41567.2216617724,
+          "averageHoldAmount": 40404.3989523128,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -452,7 +452,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8732,
-          "averageHoldAmount": 43368.4808826385,
+          "averageHoldAmount": 42155.2690964123,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -470,7 +470,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8153,
-          "averageHoldAmount": 40459.952848686,
+          "averageHoldAmount": 39328.1056945508,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -488,7 +488,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8721,
-          "averageHoldAmount": 40560.4570695844,
+          "averageHoldAmount": 39425.798359617,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -506,7 +506,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10389,
-          "averageHoldAmount": 48197.5208502273,
+          "averageHoldAmount": 46849.2190611788,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -524,7 +524,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 15573,
-          "averageHoldAmount": 68458.1162332641,
+          "averageHoldAmount": 66543.0348728997,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -542,7 +542,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 15282,
-          "averageHoldAmount": 66390.8708378544,
+          "averageHoldAmount": 64533.6196273959,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -560,7 +560,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 16017,
-          "averageHoldAmount": 73259.388594668,
+          "averageHoldAmount": 71209.9940555122,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -578,7 +578,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 16231,
-          "averageHoldAmount": 69596.7190064474,
+          "averageHoldAmount": 67649.784699376,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -596,7 +596,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 16922,
-          "averageHoldAmount": 63002.6042562584,
+          "averageHoldAmount": 61240.1370967076,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -614,7 +614,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17701,
-          "averageHoldAmount": 66955.4303076501,
+          "averageHoldAmount": 65082.3847651064,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -632,7 +632,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 18346,
-          "averageHoldAmount": 71140.3401690656,
+          "averageHoldAmount": 69150.2238120136,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -650,7 +650,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 19144,
-          "averageHoldAmount": 77422.5015218234,
+          "averageHoldAmount": 75256.644761562,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -668,7 +668,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 19653,
-          "averageHoldAmount": 78387.3938617526,
+          "averageHoldAmount": 76194.5450063746,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -686,7 +686,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 26814,
-          "averageHoldAmount": 113735.907046052,
+          "averageHoldAmount": 110554.200890325,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -704,7 +704,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 28075,
-          "averageHoldAmount": 128794.28489428,
+          "averageHoldAmount": 125191.328011854,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -722,7 +722,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 28194,
-          "averageHoldAmount": 124116.000405512,
+          "averageHoldAmount": 120643.916234639,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -740,7 +740,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 29175,
-          "averageHoldAmount": 124654.021794837,
+          "averageHoldAmount": 121166.886739764,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -758,7 +758,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 30029,
-          "averageHoldAmount": 129467.488894943,
+          "averageHoldAmount": 125845.699445944,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -776,7 +776,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 30425,
-          "averageHoldAmount": 124667.249300167,
+          "averageHoldAmount": 121179.744197496,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -794,7 +794,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 30446,
-          "averageHoldAmount": 113895.912123373,
+          "averageHoldAmount": 110709.729890803,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -812,7 +812,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 30777,
-          "averageHoldAmount": 117328.487818003,
+          "averageHoldAmount": 114046.280965354,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -830,7 +830,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 31692,
-          "averageHoldAmount": 127802.871029945,
+          "averageHoldAmount": 124227.648448594,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -848,7 +848,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 35655,
-          "averageHoldAmount": 191141.428074822,
+          "averageHoldAmount": 185794.340126155,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -866,7 +866,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 40116,
-          "averageHoldAmount": 290463.356846774,
+          "averageHoldAmount": 282337.786526576,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -884,7 +884,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 45592,
-          "averageHoldAmount": 336917.129158769,
+          "averageHoldAmount": 327492.037282196,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -902,7 +902,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 41053,
-          "averageHoldAmount": 361046.393228786,
+          "averageHoldAmount": 350946.296993302,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -920,7 +920,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 47329,
-          "averageHoldAmount": 473079.436020085,
+          "averageHoldAmount": 459845.275250886,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -938,7 +938,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 47317,
-          "averageHoldAmount": 472960.001096367,
+          "averageHoldAmount": 459729.181459464,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -956,7 +956,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 57868,
-          "averageHoldAmount": 546584.749064564,
+          "averageHoldAmount": 531294.313902201,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -974,7 +974,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 65271,
-          "averageHoldAmount": 558315.050437563,
+          "averageHoldAmount": 542696.465957302,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -992,7 +992,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 72003,
-          "averageHoldAmount": 626430.856911427,
+          "averageHoldAmount": 608906.766790544,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1010,7 +1010,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 79852,
-          "averageHoldAmount": 760623.672366731,
+          "averageHoldAmount": 739345.599304923,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1028,7 +1028,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 76990,
-          "averageHoldAmount": 698072.373355604,
+          "averageHoldAmount": 678544.142112849,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1046,7 +1046,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 80808,
-          "averageHoldAmount": 767994.362053643,
+          "averageHoldAmount": 746510.097573697,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1064,7 +1064,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 102648,
-          "averageHoldAmount": 1130671.31760545,
+          "averageHoldAmount": 1099041.34370517,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1082,7 +1082,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 109853,
-          "averageHoldAmount": 1243703.40226474,
+          "averageHoldAmount": 1208911.42456552,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1100,7 +1100,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 104917,
-          "averageHoldAmount": 1228802.66655008,
+          "averageHoldAmount": 1194427.52944463,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1118,7 +1118,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 111426,
-          "averageHoldAmount": 1341042.01402552,
+          "averageHoldAmount": 1303527.03757636,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1136,7 +1136,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 117278,
-          "averageHoldAmount": 1479019.7454753,
+          "averageHoldAmount": 1437644.89293551,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1154,7 +1154,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 119371,
-          "averageHoldAmount": 1527797.49105042,
+          "averageHoldAmount": 1485058.10498322,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1172,7 +1172,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 117219,
-          "averageHoldAmount": 1454467.71528563,
+          "averageHoldAmount": 1413779.6937579,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1190,7 +1190,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 120396,
-          "averageHoldAmount": 1587018.5154361,
+          "averageHoldAmount": 1542622.45023483,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1208,7 +1208,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 234476,
-          "averageHoldAmount": 3279481.71029352,
+          "averageHoldAmount": 3187739.81666063,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1226,7 +1226,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 209513,
-          "averageHoldAmount": 3100929.30901576,
+          "averageHoldAmount": 3014182.36660159,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1244,7 +1244,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 200841,
-          "averageHoldAmount": 2997035.66874994,
+          "averageHoldAmount": 2913195.09882325,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1262,7 +1262,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 191182,
-          "averageHoldAmount": 2683717.10534704,
+          "averageHoldAmount": 2608641.46511345,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1280,7 +1280,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 200656,
-          "averageHoldAmount": 3085504.07469537,
+          "averageHoldAmount": 2999188.6454761,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1298,7 +1298,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 186726,
-          "averageHoldAmount": 3006989.7210884,
+          "averageHoldAmount": 2922870.65910355,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1316,7 +1316,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 143093,
-          "averageHoldAmount": 2307951.54615247,
+          "averageHoldAmount": 2243387.73410905,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1334,7 +1334,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 117945,
-          "averageHoldAmount": 2128721.16126598,
+          "averageHoldAmount": 2069171.23129542,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1352,7 +1352,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 103296,
-          "averageHoldAmount": 1794759.94828463,
+          "averageHoldAmount": 1744552.41937993,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1370,7 +1370,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 125250,
-          "averageHoldAmount": 2402528.35074233,
+          "averageHoldAmount": 2335318.81766441,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1388,7 +1388,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 116922,
-          "averageHoldAmount": 1990976.03277184,
+          "averageHoldAmount": 1935279.47065194,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1406,7 +1406,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 135707,
-          "averageHoldAmount": 2685938.08287462,
+          "averageHoldAmount": 2610800.30380515,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1424,7 +1424,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 127799,
-          "averageHoldAmount": 2451415.98860711,
+          "averageHoldAmount": 2382838.84822784,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1442,7 +1442,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 112413,
-          "averageHoldAmount": 2266059.93485821,
+          "averageHoldAmount": 2202668.03769231,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1460,7 +1460,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 116279,
-          "averageHoldAmount": 2383854.32394093,
+          "averageHoldAmount": 2317167.1649868,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1478,7 +1478,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 97974,
-          "averageHoldAmount": 1854882.2064031,
+          "averageHoldAmount": 1802992.78375789,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1496,7 +1496,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 87981,
-          "averageHoldAmount": 1685517.94892097,
+          "averageHoldAmount": 1638366.4085559,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1514,7 +1514,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 98365,
-          "averageHoldAmount": 1956296.99114007,
+          "averageHoldAmount": 1901570.53948594,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1532,7 +1532,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 108080,
-          "averageHoldAmount": 2249386.44792742,
+          "averageHoldAmount": 2186460.9614349,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1550,7 +1550,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 113524,
-          "averageHoldAmount": 2479542.99566246,
+          "averageHoldAmount": 2410178.99223612,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1568,7 +1568,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 107817,
-          "averageHoldAmount": 2527437.30075676,
+          "averageHoldAmount": 2456733.47755376,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1586,7 +1586,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 91775,
-          "averageHoldAmount": 2141061.18641274,
+          "averageHoldAmount": 2081166.04616709,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1604,7 +1604,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 90485,
-          "averageHoldAmount": 2448843.89854236,
+          "averageHoldAmount": 2380338.68735377,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1622,7 +1622,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 80332,
-          "averageHoldAmount": 2319675.37530103,
+          "averageHoldAmount": 2254783.59805823,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1640,7 +1640,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 78004,
-          "averageHoldAmount": 2214958.83499303,
+          "averageHoldAmount": 2152996.45144025,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1658,7 +1658,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 56543,
-          "averageHoldAmount": 1522253.73918577,
+          "averageHoldAmount": 1479669.44545143,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1676,7 +1676,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 69369,
-          "averageHoldAmount": 2024016.54462703,
+          "averageHoldAmount": 1967395.6851469,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1694,7 +1694,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39130,
-          "averageHoldAmount": 1090465.39448296,
+          "averageHoldAmount": 1059960.15705766,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1712,7 +1712,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39908,
-          "averageHoldAmount": 1078879.40832076,
+          "averageHoldAmount": 1048698.2832061,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -1791,72 +1791,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-11-30",
-          "open": 19.77,
-          "close": 20.07,
-          "high": 20.07,
-          "low": 19.71,
-          "volume": 932514,
-          "amount": 2120302511,
-          "changePercent": 1.88,
-          "turnoverRate": 0.4
-        },
-        {
-          "date": "2023-12-01",
-          "open": 20.12,
-          "close": 19.97,
-          "high": 20.13,
-          "low": 19.86,
-          "volume": 576681,
-          "amount": 1310247989,
-          "changePercent": -0.5,
-          "turnoverRate": 0.24
-        },
-        {
-          "date": "2023-12-04",
-          "open": 19.97,
-          "close": 19.94,
-          "high": 20,
-          "low": 19.86,
-          "volume": 367360,
-          "amount": 833531569,
-          "changePercent": -0.15,
-          "turnoverRate": 0.16
-        },
-        {
-          "date": "2023-12-05",
-          "open": 19.93,
-          "close": 19.82,
-          "high": 20.06,
-          "low": 19.77,
-          "volume": 659551,
-          "amount": 1497277647,
-          "changePercent": -0.6,
-          "turnoverRate": 0.28
-        },
-        {
-          "date": "2023-12-06",
-          "open": 19.79,
-          "close": 19.74,
-          "high": 19.82,
-          "low": 19.63,
-          "volume": 607310,
-          "amount": 1365199239,
-          "changePercent": -0.4,
-          "turnoverRate": 0.26
-        },
-        {
-          "date": "2023-12-07",
-          "open": 19.7,
-          "close": 19.84,
-          "high": 19.89,
-          "low": 19.67,
-          "volume": 461342,
-          "amount": 1041893357,
-          "changePercent": 0.51,
-          "turnoverRate": 0.2
-        },
         {
           "date": "2023-12-08",
           "open": 19.79,
@@ -9776,18 +9710,83 @@
           "amount": 5439668807,
           "changePercent": -0.61,
           "turnoverRate": 0.72
+        },
+        {
+          "date": "2026-12-01",
+          "open": 30.89,
+          "close": 31.26,
+          "high": 31.26,
+          "low": 30.8,
+          "volume": 1075377,
+          "amount": 3344945934,
+          "changePercent": 0.74,
+          "turnoverRate": 0.44
+        },
+        {
+          "date": "2026-12-02",
+          "open": 31.05,
+          "close": 30.94,
+          "high": 31.1,
+          "low": 30.75,
+          "volume": 994528,
+          "amount": 3074078518,
+          "changePercent": -1.02,
+          "turnoverRate": 0.41
+        },
+        {
+          "date": "2026-12-03",
+          "open": 30.94,
+          "close": 31,
+          "high": 31.12,
+          "low": 30.75,
+          "volume": 810412,
+          "amount": 2507418629,
+          "changePercent": 0.19,
+          "turnoverRate": 0.33
+        },
+        {
+          "date": "2026-12-04",
+          "open": 31,
+          "close": 31.15,
+          "high": 31.2,
+          "low": 30.66,
+          "volume": 1237417,
+          "amount": 3829402428,
+          "changePercent": 0.48,
+          "turnoverRate": 0.51
+        },
+        {
+          "date": "2026-12-07",
+          "open": 31.18,
+          "close": 31.15,
+          "high": 31.24,
+          "low": 30.82,
+          "volume": 979676,
+          "amount": 3037557783,
+          "changePercent": 0,
+          "turnoverRate": 0.4
+        },
+        {
+          "date": "2026-12-08",
+          "open": 31.15,
+          "close": 30.5,
+          "high": 31.33,
+          "low": 30.41,
+          "volume": 1660758,
+          "amount": 5108715892,
+          "changePercent": -2.09,
+          "turnoverRate": 0.68
         }
       ],
       "sourceStatus": {
-        "currentRun": "failed",
+        "currentRun": "ok",
         "holders": "东方财富公开股东户数报表",
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231130&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231208&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=1.600900&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-11-30T11:41:49.342Z",
-        "error": "HTTP 502"
+        "fetchedAt": "2026-12-08T13:18:54.888Z"
       }
     },
     {
@@ -9795,11 +9794,11 @@
       "name": "平安银行",
       "market": "SZ",
       "latestQuote": {
-        "price": 12.22,
-        "previousClose": 12.23,
-        "changePercent": -0.08,
-        "turnoverRate": 0.88,
-        "amount": 2077842937.27
+        "price": 12.19,
+        "previousClose": 12.18,
+        "changePercent": 0.08,
+        "turnoverRate": 0.73,
+        "amount": 1720923538.51
       },
       "holders": [
         {
@@ -9815,7 +9814,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 2233,
-          "averageHoldAmount": 2315.83283615937,
+          "averageHoldAmount": 2265.92268066111,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9833,7 +9832,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 2268,
-          "averageHoldAmount": 2507.06239016743,
+          "averageHoldAmount": 2453.03091095903,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9851,7 +9850,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 2337,
-          "averageHoldAmount": 2679.97086696582,
+          "averageHoldAmount": 2622.21291457281,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9869,7 +9868,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 2593,
-          "averageHoldAmount": 3528.78796137685,
+          "averageHoldAmount": 3452.73654992662,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9887,7 +9886,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 2759,
-          "averageHoldAmount": 4053.75994004277,
+          "averageHoldAmount": 3966.39448524782,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9905,7 +9904,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 3469,
-          "averageHoldAmount": 9036.4914790533,
+          "averageHoldAmount": 8841.73964384476,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9923,7 +9922,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 4767,
-          "averageHoldAmount": 16200.9108706316,
+          "averageHoldAmount": 15851.7535531684,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9941,7 +9940,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 5695,
-          "averageHoldAmount": 31037.9759119734,
+          "averageHoldAmount": 30369.0535646264,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9959,7 +9958,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8402,
-          "averageHoldAmount": 66513.1780121949,
+          "averageHoldAmount": 65079.7033780367,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9977,7 +9976,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 6801,
-          "averageHoldAmount": 51983.4053512995,
+          "averageHoldAmount": 50863.0725812341,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -9995,7 +9994,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 6519,
-          "averageHoldAmount": 36403.7631917683,
+          "averageHoldAmount": 35619.1987989237,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10013,7 +10012,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8092,
-          "averageHoldAmount": 30971.7252321365,
+          "averageHoldAmount": 30304.2307021315,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10031,7 +10030,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8607,
-          "averageHoldAmount": 25547.3354366516,
+          "averageHoldAmount": 24996.7459382509,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10049,7 +10048,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 9432,
-          "averageHoldAmount": 23048.1159065069,
+          "averageHoldAmount": 22551.3892628985,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10067,7 +10066,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11196,
-          "averageHoldAmount": 46100.1092927451,
+          "averageHoldAmount": 45106.5724391535,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10085,7 +10084,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11984,
-          "averageHoldAmount": 67545.1672587223,
+          "averageHoldAmount": 66089.4524245687,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10103,7 +10102,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11234,
-          "averageHoldAmount": 58067.7179389222,
+          "averageHoldAmount": 56816.2584812033,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10121,7 +10120,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 12682,
-          "averageHoldAmount": 79829.9131871035,
+          "averageHoldAmount": 78109.4408934968,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10139,7 +10138,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11584,
-          "averageHoldAmount": 69419.1087218452,
+          "averageHoldAmount": 67923.0072176023,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10157,7 +10156,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10517,
-          "averageHoldAmount": 47568.0140553667,
+          "averageHoldAmount": 46542.8413227804,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10175,7 +10174,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 9145,
-          "averageHoldAmount": 38316.7158933469,
+          "averageHoldAmount": 37490.9245897538,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10193,7 +10192,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 8805,
-          "averageHoldAmount": 35914.043339522,
+          "averageHoldAmount": 35140.0337728047,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10211,7 +10210,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 9098,
-          "averageHoldAmount": 37788.670723278,
+          "averageHoldAmount": 36974.2597036988,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10229,7 +10228,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10879,
-          "averageHoldAmount": 47967.5885641984,
+          "averageHoldAmount": 46933.8043118918,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10247,7 +10246,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11325,
-          "averageHoldAmount": 46920.6913496587,
+          "averageHoldAmount": 45909.46953767,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10265,7 +10264,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11377,
-          "averageHoldAmount": 45814.3597446133,
+          "averageHoldAmount": 44826.9812865509,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10283,7 +10282,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11519,
-          "averageHoldAmount": 50879.4365336137,
+          "averageHoldAmount": 49782.8969361669,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10301,7 +10300,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11264,
-          "averageHoldAmount": 45710.9760628355,
+          "averageHoldAmount": 44725.8257013977,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10319,7 +10318,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 10958,
-          "averageHoldAmount": 42910.8229571375,
+          "averageHoldAmount": 41986.0207239121,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10337,7 +10336,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11031,
-          "averageHoldAmount": 37413.0570268776,
+          "averageHoldAmount": 36606.7411301911,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10355,7 +10354,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 11786,
-          "averageHoldAmount": 49133.5934209771,
+          "averageHoldAmount": 48074.6801440332,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10373,7 +10372,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 13298,
-          "averageHoldAmount": 79799.3816618246,
+          "averageHoldAmount": 78079.5680098977,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10391,7 +10390,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 12083,
-          "averageHoldAmount": 63267.2456146623,
+          "averageHoldAmount": 61903.727872269,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10409,7 +10408,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17630,
-          "averageHoldAmount": 73829.9363830104,
+          "averageHoldAmount": 72238.7735745612,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10427,7 +10426,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17070,
-          "averageHoldAmount": 85182.5180259836,
+          "averageHoldAmount": 83346.6874502961,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10445,7 +10444,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 18706,
-          "averageHoldAmount": 96251.7861480015,
+          "averageHoldAmount": 94177.3937014066,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10463,7 +10462,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17967,
-          "averageHoldAmount": 83995.3766762542,
+          "averageHoldAmount": 82185.1310496619,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10481,7 +10480,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 17473,
-          "averageHoldAmount": 79043.7665160006,
+          "averageHoldAmount": 77340.2366515358,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10499,7 +10498,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 22430,
-          "averageHoldAmount": 113619.728487556,
+          "averageHoldAmount": 111171.027107223,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10517,7 +10516,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 31571,
-          "averageHoldAmount": 163635.180706098,
+          "averageHoldAmount": 160108.5599493,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10535,7 +10534,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 35661,
-          "averageHoldAmount": 288733.274117842,
+          "averageHoldAmount": 282510.573392434,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10553,7 +10552,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 29328,
-          "averageHoldAmount": 201478.208011121,
+          "averageHoldAmount": 197136.00465761,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10571,7 +10570,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 31424,
-          "averageHoldAmount": 252983.232739447,
+          "averageHoldAmount": 247531.007149259,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10589,7 +10588,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 28219,
-          "averageHoldAmount": 253829.244853822,
+          "averageHoldAmount": 248358.787733399,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10607,7 +10606,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 32967,
-          "averageHoldAmount": 213939.959575438,
+          "averageHoldAmount": 209329.185210662,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10625,7 +10624,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 35456,
-          "averageHoldAmount": 262990.943096353,
+          "averageHoldAmount": 257323.035609582,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10643,7 +10642,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 34003,
-          "averageHoldAmount": 201095.967579257,
+          "averageHoldAmount": 196762.003349226,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10661,7 +10660,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 34562,
-          "averageHoldAmount": 227498.22591845,
+          "averageHoldAmount": 222595.247577338,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10679,7 +10678,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 42966,
-          "averageHoldAmount": 281704.085428917,
+          "averageHoldAmount": 275632.877110145,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10697,7 +10696,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 42991,
-          "averageHoldAmount": 293860.647008405,
+          "averageHoldAmount": 287527.443846084,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10715,7 +10714,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 41786,
-          "averageHoldAmount": 286565.500521311,
+          "averageHoldAmount": 280389.520332777,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10733,7 +10732,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 48440,
-          "averageHoldAmount": 346070.278742171,
+          "averageHoldAmount": 338611.868077021,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10751,7 +10750,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 45579,
-          "averageHoldAmount": 314981.022927282,
+          "averageHoldAmount": 308192.639280876,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10769,7 +10768,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 44617,
-          "averageHoldAmount": 315731.146101614,
+          "averageHoldAmount": 308926.596008601,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10787,7 +10786,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 51038,
-          "averageHoldAmount": 433652.278575239,
+          "averageHoldAmount": 424306.327179681,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10805,7 +10804,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 49181,
-          "averageHoldAmount": 500239.123839294,
+          "averageHoldAmount": 489458.111566238,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10823,7 +10822,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 43049,
-          "averageHoldAmount": 396716.458987397,
+          "averageHoldAmount": 388166.537940756,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10841,7 +10840,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 40120,
-          "averageHoldAmount": 334444.043986331,
+          "averageHoldAmount": 327236.200435042,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10859,7 +10858,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39383,
-          "averageHoldAmount": 273781.521862464,
+          "averageHoldAmount": 267881.059850054,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10877,7 +10876,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 42266,
-          "averageHoldAmount": 362963.587008332,
+          "averageHoldAmount": 355141.093533553,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10895,7 +10894,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39985,
-          "averageHoldAmount": 291485.72957747,
+          "averageHoldAmount": 285203.707635807,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10913,7 +10912,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 46516,
-          "averageHoldAmount": 446825.213947693,
+          "averageHoldAmount": 437195.357274516,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10931,7 +10930,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 48434,
-          "averageHoldAmount": 482555.852192547,
+          "averageHoldAmount": 472155.938426801,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10949,7 +10948,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 53335,
-          "averageHoldAmount": 577199.208065023,
+          "averageHoldAmount": 564759.565334974,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10967,7 +10966,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 64694,
-          "averageHoldAmount": 792093.143696251,
+          "averageHoldAmount": 775022.16442458,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -10985,7 +10984,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 60105,
-          "averageHoldAmount": 776491.788603452,
+          "averageHoldAmount": 759757.045557936,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11003,7 +11002,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 56921,
-          "averageHoldAmount": 694686.921665252,
+          "averageHoldAmount": 679715.215200644,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11021,7 +11020,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 48831,
-          "averageHoldAmount": 490878.24794962,
+          "averageHoldAmount": 480298.971431004,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11039,7 +11038,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 45021,
-          "averageHoldAmount": 460362.047554317,
+          "averageHoldAmount": 450440.449640193,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11057,7 +11056,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 55228,
-          "averageHoldAmount": 669297.25733486,
+          "averageHoldAmount": 654872.744481162,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11075,7 +11074,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 62857,
-          "averageHoldAmount": 971156.462599526,
+          "averageHoldAmount": 950226.362073639,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11093,7 +11092,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 66743,
-          "averageHoldAmount": 1231139.70238305,
+          "averageHoldAmount": 1204606.51362856,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11111,7 +11110,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 58481,
-          "averageHoldAmount": 1028273.94526663,
+          "averageHoldAmount": 1006112.86425506,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11129,7 +11128,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 65377,
-          "averageHoldAmount": 1190673.43435194,
+          "averageHoldAmount": 1165012.36124356,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11147,7 +11146,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 49695,
-          "averageHoldAmount": 717423.010829223,
+          "averageHoldAmount": 701961.303362354,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11165,7 +11164,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 38601,
-          "averageHoldAmount": 512193.691317528,
+          "averageHoldAmount": 501155.030859211,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11183,7 +11182,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 38295,
-          "averageHoldAmount": 485624.108278998,
+          "averageHoldAmount": 475158.068316897,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11201,7 +11200,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 38148,
-          "averageHoldAmount": 472402.570415853,
+          "averageHoldAmount": 462221.477476104,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11219,7 +11218,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39359,
-          "averageHoldAmount": 474722.299877262,
+          "averageHoldAmount": 464491.212753059,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11237,7 +11236,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 35428,
-          "averageHoldAmount": 343817.467500799,
+          "averageHoldAmount": 336407.608884088,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11255,7 +11254,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39830,
-          "averageHoldAmount": 429630.729962375,
+          "averageHoldAmount": 420371.447734638,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11273,7 +11272,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 40656,
-          "averageHoldAmount": 459198.934122089,
+          "averageHoldAmount": 449302.406166362,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11291,7 +11290,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 38285,
-          "averageHoldAmount": 393191.193039296,
+          "averageHoldAmount": 384717.245595801,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11309,7 +11308,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 36157,
-          "averageHoldAmount": 340918.454676284,
+          "averageHoldAmount": 333571.07390754,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11327,7 +11326,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 36598,
-          "averageHoldAmount": 344157.869859178,
+          "averageHoldAmount": 336740.674105383,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11345,7 +11344,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 33849,
-          "averageHoldAmount": 266870.424066619,
+          "averageHoldAmount": 261118.906087355,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11363,7 +11362,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 34273,
-          "averageHoldAmount": 304739.853542788,
+          "averageHoldAmount": 298172.184035087,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11381,7 +11380,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 34170,
-          "averageHoldAmount": 301818.253071951,
+          "averageHoldAmount": 295313.549094038,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11399,7 +11398,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 35514,
-          "averageHoldAmount": 324274.637577445,
+          "averageHoldAmount": 317285.960571727,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11417,7 +11416,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 37484,
-          "averageHoldAmount": 411727.293220074,
+          "averageHoldAmount": 402853.860847287,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11435,7 +11434,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 39907,
-          "averageHoldAmount": 429222.671939825,
+          "averageHoldAmount": 419972.183602197,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11453,7 +11452,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 40430,
-          "averageHoldAmount": 428528.460319133,
+          "averageHoldAmount": 419292.933438391,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11471,7 +11470,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 38482,
-          "averageHoldAmount": 398328.511867148,
+          "averageHoldAmount": 389743.845924598,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11489,7 +11488,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 43747,
-          "averageHoldAmount": 500604.668776392,
+          "averageHoldAmount": 489815.774552043,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11507,7 +11506,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 42789,
-          "averageHoldAmount": 460027.631128989,
+          "averageHoldAmount": 450113.242066938,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11525,7 +11524,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 43989,
-          "averageHoldAmount": 485929.431115732,
+          "averageHoldAmount": 475456.814303803,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11543,7 +11542,7 @@
           "estimateMethod": "股东户数代理值（未获得完整机构账户明细）",
           "confidence": "C",
           "averageFreeShares": 41928,
-          "averageHoldAmount": 442462.626992107,
+          "averageHoldAmount": 432926.794730521,
           "concentration": "非常分散",
           "source": "eastmoney",
           "sourceUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1"
@@ -11604,72 +11603,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-11-30",
-          "open": 7.52,
-          "close": 7.51,
-          "high": 7.56,
-          "low": 7.45,
-          "volume": 901765,
-          "amount": 871481712.43,
-          "changePercent": -0.53,
-          "turnoverRate": 0.46
-        },
-        {
-          "date": "2023-12-01",
-          "open": 7.48,
-          "close": 7.49,
-          "high": 7.51,
-          "low": 7.41,
-          "volume": 778057,
-          "amount": 749668363.85,
-          "changePercent": -0.27,
-          "turnoverRate": 0.4
-        },
-        {
-          "date": "2023-12-04",
-          "open": 7.5,
-          "close": 7.46,
-          "high": 7.51,
-          "low": 7.44,
-          "volume": 605438,
-          "amount": 583664338.41,
-          "changePercent": -0.4,
-          "turnoverRate": 0.31
-        },
-        {
-          "date": "2023-12-05",
-          "open": 7.44,
-          "close": 7.31,
-          "high": 7.45,
-          "low": 7.3,
-          "volume": 787378,
-          "amount": 750961219.91,
-          "changePercent": -2.01,
-          "turnoverRate": 0.41
-        },
-        {
-          "date": "2023-12-06",
-          "open": 7.27,
-          "close": 7.33,
-          "high": 7.4,
-          "low": 7.23,
-          "volume": 753056,
-          "amount": 714029468.7,
-          "changePercent": 0.27,
-          "turnoverRate": 0.39
-        },
-        {
-          "date": "2023-12-07",
-          "open": 7.32,
-          "close": 7.27,
-          "high": 7.32,
-          "low": 7.21,
-          "volume": 585380,
-          "amount": 552224831.17,
-          "changePercent": -0.82,
-          "turnoverRate": 0.3
-        },
         {
           "date": "2023-12-08",
           "open": 7.24,
@@ -19589,18 +19522,83 @@
           "amount": 2077842937.27,
           "changePercent": -0.08,
           "turnoverRate": 0.88
+        },
+        {
+          "date": "2026-12-01",
+          "open": 12.16,
+          "close": 12.16,
+          "high": 12.25,
+          "low": 12.06,
+          "volume": 1153772,
+          "amount": 1404384450.91,
+          "changePercent": -0.49,
+          "turnoverRate": 0.59
+        },
+        {
+          "date": "2026-12-02",
+          "open": 12.11,
+          "close": 12.11,
+          "high": 12.16,
+          "low": 12.04,
+          "volume": 1216819,
+          "amount": 1472524022.09,
+          "changePercent": -0.41,
+          "turnoverRate": 0.63
+        },
+        {
+          "date": "2026-12-03",
+          "open": 12.18,
+          "close": 12.1,
+          "high": 12.2,
+          "low": 12.02,
+          "volume": 966969,
+          "amount": 1170803424.95,
+          "changePercent": -0.08,
+          "turnoverRate": 0.5
+        },
+        {
+          "date": "2026-12-04",
+          "open": 12.09,
+          "close": 12.19,
+          "high": 12.2,
+          "low": 11.92,
+          "volume": 1533255,
+          "amount": 1849946977.45,
+          "changePercent": 0.74,
+          "turnoverRate": 0.79
+        },
+        {
+          "date": "2026-12-07",
+          "open": 12.15,
+          "close": 12.18,
+          "high": 12.22,
+          "low": 12.02,
+          "volume": 1234706,
+          "amount": 1495979122.99,
+          "changePercent": -0.08,
+          "turnoverRate": 0.64
+        },
+        {
+          "date": "2026-12-08",
+          "open": 12.16,
+          "close": 12.19,
+          "high": 12.35,
+          "low": 12.08,
+          "volume": 1408085,
+          "amount": 1720923538.51,
+          "changePercent": 0.08,
+          "turnoverRate": 0.73
         }
       ],
       "sourceStatus": {
-        "currentRun": "failed",
+        "currentRun": "ok",
         "holders": "东方财富公开股东户数报表",
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231130&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231208&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.000001&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-11-30T11:41:49.342Z",
-        "error": "fetch failed"
+        "fetchedAt": "2026-12-08T13:18:54.888Z"
       }
     },
     {
@@ -19608,11 +19606,11 @@
       "name": "宁德时代",
       "market": "SZ",
       "latestQuote": {
-        "price": 218.8,
-        "previousClose": 215.89,
-        "changePercent": 1.35,
-        "turnoverRate": 1.76,
-        "amount": 16094872852.91
+        "price": 201.25,
+        "previousClose": 205.8,
+        "changePercent": -2.21,
+        "turnoverRate": 1.01,
+        "amount": 8734912991.72
       },
       "holders": [
         {
@@ -20319,72 +20317,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-11-30",
-          "open": 145.12,
-          "close": 146.9,
-          "high": 148.56,
-          "low": 144.39,
-          "volume": 230272,
-          "amount": 3834512348,
-          "changePercent": 0.1,
-          "turnoverRate": 0.59
-        },
-        {
-          "date": "2023-12-01",
-          "open": 147.19,
-          "close": 145.4,
-          "high": 147.6,
-          "low": 144.33,
-          "volume": 169622,
-          "amount": 2816101715,
-          "changePercent": -1.02,
-          "turnoverRate": 0.44
-        },
-        {
-          "date": "2023-12-04",
-          "open": 143.4,
-          "close": 141.55,
-          "high": 144.34,
-          "low": 141.14,
-          "volume": 239304,
-          "amount": 3892529224,
-          "changePercent": -2.65,
-          "turnoverRate": 0.61
-        },
-        {
-          "date": "2023-12-05",
-          "open": 140.05,
-          "close": 138.71,
-          "high": 142.27,
-          "low": 138.55,
-          "volume": 248077,
-          "amount": 3978910664,
-          "changePercent": -2.01,
-          "turnoverRate": 0.64
-        },
-        {
-          "date": "2023-12-06",
-          "open": 138.55,
-          "close": 142.78,
-          "high": 146.76,
-          "low": 138.12,
-          "volume": 367693,
-          "amount": 6024339619,
-          "changePercent": 2.93,
-          "turnoverRate": 0.94
-        },
-        {
-          "date": "2023-12-07",
-          "open": 141.9,
-          "close": 144.39,
-          "high": 146.26,
-          "low": 141.5,
-          "volume": 269084,
-          "amount": 4410841808,
-          "changePercent": 1.13,
-          "turnoverRate": 0.69
-        },
         {
           "date": "2023-12-08",
           "open": 144.9,
@@ -28301,21 +28233,86 @@
           "high": 220.47,
           "low": 209.1,
           "volume": 750765,
-          "amount": 16094872852.91,
+          "amount": 16094872852,
           "changePercent": 1.35,
           "turnoverRate": 1.76
+        },
+        {
+          "date": "2026-12-01",
+          "open": 215,
+          "close": 220,
+          "high": 222.96,
+          "low": 214.6,
+          "volume": 535992,
+          "amount": 11784543587,
+          "changePercent": 0.55,
+          "turnoverRate": 1.26
+        },
+        {
+          "date": "2026-12-02",
+          "open": 218.01,
+          "close": 212.8,
+          "high": 218.95,
+          "low": 205.75,
+          "volume": 740387,
+          "amount": 15694049694,
+          "changePercent": -3.27,
+          "turnoverRate": 1.74
+        },
+        {
+          "date": "2026-12-03",
+          "open": 210,
+          "close": 211.65,
+          "high": 215.05,
+          "low": 210,
+          "volume": 378264,
+          "amount": 8054910023,
+          "changePercent": -0.54,
+          "turnoverRate": 0.89
+        },
+        {
+          "date": "2026-12-04",
+          "open": 211,
+          "close": 205.02,
+          "high": 211.71,
+          "low": 205,
+          "volume": 485596,
+          "amount": 10080954904,
+          "changePercent": -3.13,
+          "turnoverRate": 1.14
+        },
+        {
+          "date": "2026-12-07",
+          "open": 203,
+          "close": 205.8,
+          "high": 207.99,
+          "low": 202.38,
+          "volume": 412437,
+          "amount": 8460452912,
+          "changePercent": 0.38,
+          "turnoverRate": 0.97
+        },
+        {
+          "date": "2026-12-08",
+          "open": 204.88,
+          "close": 201.25,
+          "high": 205.22,
+          "low": 201.2,
+          "volume": 431135,
+          "amount": 8734912991.72,
+          "changePercent": -2.21,
+          "turnoverRate": 1.01
         }
       ],
       "sourceStatus": {
-        "currentRun": "failed",
+        "currentRun": "ok",
         "holders": "东方财富公开股东户数报表",
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22300750%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300750&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231130&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300750&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231208&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.300750&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-11-30T11:41:49.342Z",
-        "error": "fetch failed"
+        "fetchedAt": "2026-12-08T13:18:54.888Z"
       }
     }
   ]
