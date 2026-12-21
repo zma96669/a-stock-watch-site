@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:21:12.784Z",
+  "generatedAt": "2026-12-21T08:59:55.247Z",
   "methodology": {
     "label": "股东户数代理值",
     "formula": "H = 股东户数；I = 可识别机构账户；C = 可识别法人账户；T = 前十大可识别非散户账户；R = max(0, H − I − C − T)；代理占比 = R / H",
@@ -18,11 +18,11 @@
       "name": "长江电力",
       "market": "SH",
       "latestQuote": {
-        "price": 30.44,
-        "previousClose": 30.37,
-        "changePercent": 0.23,
-        "turnoverRate": 0.36,
-        "amount": 2672014816
+        "price": 30.07,
+        "previousClose": 30.44,
+        "changePercent": -1.22,
+        "turnoverRate": 0.4,
+        "amount": 2960660253
       },
       "holders": [
         {
@@ -1791,39 +1791,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-12-18",
-          "open": 20.02,
-          "close": 20.31,
-          "high": 20.31,
-          "low": 20.02,
-          "volume": 463203,
-          "amount": 1064746657,
-          "changePercent": 1.45,
-          "turnoverRate": 0.2
-        },
-        {
-          "date": "2023-12-19",
-          "open": 20.31,
-          "close": 20.29,
-          "high": 20.37,
-          "low": 20.21,
-          "volume": 563288,
-          "amount": 1297691999,
-          "changePercent": -0.1,
-          "turnoverRate": 0.24
-        },
-        {
-          "date": "2023-12-20",
-          "open": 20.3,
-          "close": 20.54,
-          "high": 20.72,
-          "low": 20.28,
-          "volume": 700385,
-          "amount": 1632153549,
-          "changePercent": 1.23,
-          "turnoverRate": 0.3
-        },
         {
           "date": "2023-12-21",
           "open": 20.52,
@@ -9798,6 +9765,17 @@
           "amount": 2672014816,
           "changePercent": 0.23,
           "turnoverRate": 0.36
+        },
+        {
+          "date": "2026-12-21",
+          "open": 30.35,
+          "close": 30.07,
+          "high": 30.43,
+          "low": 30.01,
+          "volume": 981664,
+          "amount": 2960660253,
+          "changePercent": -1.22,
+          "turnoverRate": 0.4
         }
       ],
       "sourceStatus": {
@@ -9806,9 +9784,9 @@
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231218&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231221&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=1.600900&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-12-18T08:21:12.784Z"
+        "fetchedAt": "2026-12-21T08:59:55.247Z"
       }
     },
     {
@@ -9816,11 +9794,11 @@
       "name": "平安银行",
       "market": "SZ",
       "latestQuote": {
-        "price": 11.7,
-        "previousClose": 11.78,
-        "changePercent": -0.68,
-        "turnoverRate": 0.74,
-        "amount": 1694614986.06
+        "price": 11.77,
+        "previousClose": 11.7,
+        "changePercent": 0.6,
+        "turnoverRate": 0.56,
+        "amount": 1270585914.85
       },
       "holders": [
         {
@@ -11626,46 +11604,13 @@
       ],
       "prices": [
         {
-          "date": "2023-12-18",
-          "open": 7.01,
-          "close": 6.96,
-          "high": 7.07,
-          "low": 6.92,
-          "volume": 654426,
-          "amount": 599379044,
-          "changePercent": -1.14,
-          "turnoverRate": 0.34
-        },
-        {
-          "date": "2023-12-19",
-          "open": 6.95,
-          "close": 6.93,
-          "high": 7,
-          "low": 6.9,
-          "volume": 644071,
-          "amount": 586716664,
-          "changePercent": -0.43,
-          "turnoverRate": 0.33
-        },
-        {
-          "date": "2023-12-20",
-          "open": 6.94,
-          "close": 6.86,
-          "high": 6.98,
-          "low": 6.86,
-          "volume": 715634,
-          "amount": 650511342,
-          "changePercent": -1.01,
-          "turnoverRate": 0.37
-        },
-        {
           "date": "2023-12-21",
           "open": 6.84,
           "close": 7,
           "high": 7.02,
           "low": 6.82,
           "volume": 1017047,
-          "amount": 925407072,
+          "amount": 925407072.91,
           "changePercent": 2.04,
           "turnoverRate": 0.52
         },
@@ -11676,7 +11621,7 @@
           "high": 7.11,
           "low": 6.94,
           "volume": 1005645,
-          "amount": 924998769,
+          "amount": 924998769.19,
           "changePercent": 0.43,
           "turnoverRate": 0.52
         },
@@ -11687,7 +11632,7 @@
           "high": 7.03,
           "low": 6.97,
           "volume": 413971,
-          "amount": 379638233,
+          "amount": 379638233.73,
           "changePercent": -0.14,
           "turnoverRate": 0.21
         },
@@ -11698,7 +11643,7 @@
           "high": 7.03,
           "low": 6.9,
           "volume": 541896,
-          "amount": 493746622,
+          "amount": 493746622.76,
           "changePercent": -1.28,
           "turnoverRate": 0.28
         },
@@ -11709,7 +11654,7 @@
           "high": 6.96,
           "low": 6.85,
           "volume": 641534,
-          "amount": 582036660,
+          "amount": 582036660.68,
           "changePercent": 0.29,
           "turnoverRate": 0.33
         },
@@ -11720,7 +11665,7 @@
           "high": 7.3,
           "low": 6.91,
           "volume": 1661592,
-          "amount": 1550256590,
+          "amount": 1550256590.59,
           "changePercent": 4.75,
           "turnoverRate": 0.86
         },
@@ -11731,7 +11676,7 @@
           "high": 7.31,
           "low": 7.18,
           "volume": 853853,
-          "amount": 803196743,
+          "amount": 803196743.82,
           "changePercent": -0.82,
           "turnoverRate": 0.44
         },
@@ -11742,7 +11687,7 @@
           "high": 7.25,
           "low": 7.04,
           "volume": 1158366,
-          "amount": 1075742252,
+          "amount": 1075742252.45,
           "changePercent": -2.49,
           "turnoverRate": 0.6
         },
@@ -11753,7 +11698,7 @@
           "high": 7.05,
           "low": 6.98,
           "volume": 733610,
-          "amount": 673673613,
+          "amount": 673673613.54,
           "changePercent": -0.14,
           "turnoverRate": 0.38
         },
@@ -11764,7 +11709,7 @@
           "high": 7.02,
           "low": 6.91,
           "volume": 864194,
-          "amount": 787470082,
+          "amount": 787470082.37,
           "changePercent": -1.28,
           "turnoverRate": 0.45
         },
@@ -11775,7 +11720,7 @@
           "high": 7.27,
           "low": 6.9,
           "volume": 1991622,
-          "amount": 1852659692,
+          "amount": 1852659692.14,
           "changePercent": 2.31,
           "turnoverRate": 1.03
         },
@@ -11786,7 +11731,7 @@
           "high": 7.13,
           "low": 6.94,
           "volume": 1121156,
-          "amount": 1029006548,
+          "amount": 1029006548.73,
           "changePercent": -1.69,
           "turnoverRate": 0.58
         },
@@ -11797,7 +11742,7 @@
           "high": 7.02,
           "low": 6.92,
           "volume": 766194,
-          "amount": 700375720,
+          "amount": 700375720.2,
           "changePercent": 0.43,
           "turnoverRate": 0.39
         },
@@ -11808,7 +11753,7 @@
           "high": 7.02,
           "low": 6.92,
           "volume": 858621,
-          "amount": 783771150,
+          "amount": 783771150.01,
           "changePercent": -1.28,
           "turnoverRate": 0.44
         },
@@ -11819,7 +11764,7 @@
           "high": 7.05,
           "low": 6.86,
           "volume": 934686,
-          "amount": 853890237,
+          "amount": 853890237.29,
           "changePercent": 1.16,
           "turnoverRate": 0.48
         },
@@ -11830,7 +11775,7 @@
           "high": 7.1,
           "low": 6.94,
           "volume": 772582,
-          "amount": 711018266,
+          "amount": 711018266.07,
           "changePercent": 0.29,
           "turnoverRate": 0.4
         },
@@ -11841,7 +11786,7 @@
           "high": 7.12,
           "low": 6.96,
           "volume": 745133,
-          "amount": 685950951,
+          "amount": 685950951.45,
           "changePercent": 0.28,
           "turnoverRate": 0.38
         },
@@ -11852,7 +11797,7 @@
           "high": 7.18,
           "low": 6.99,
           "volume": 1438313,
-          "amount": 1334465408,
+          "amount": 1334465408.53,
           "changePercent": 1.85,
           "turnoverRate": 0.74
         },
@@ -11863,7 +11808,7 @@
           "high": 7.22,
           "low": 7.06,
           "volume": 1482296,
-          "amount": 1380725065,
+          "amount": 1380725065.03,
           "changePercent": -1.53,
           "turnoverRate": 0.76
         },
@@ -11874,7 +11819,7 @@
           "high": 7.07,
           "low": 6.83,
           "volume": 1755132,
-          "amount": 1597853726,
+          "amount": 1597853726.63,
           "changePercent": -0.42,
           "turnoverRate": 0.9
         },
@@ -11885,7 +11830,7 @@
           "high": 7.03,
           "low": 6.93,
           "volume": 963981,
-          "amount": 881865023,
+          "amount": 881865023.89,
           "changePercent": -0.43,
           "turnoverRate": 0.5
         },
@@ -11896,7 +11841,7 @@
           "high": 7.09,
           "low": 6.87,
           "volume": 1580320,
-          "amount": 1449858241,
+          "amount": 1449858241.68,
           "changePercent": -1,
           "turnoverRate": 0.81
         },
@@ -11907,7 +11852,7 @@
           "high": 7.01,
           "low": 6.79,
           "volume": 1135545,
-          "amount": 1030898421,
+          "amount": 1030898421.04,
           "changePercent": 0.87,
           "turnoverRate": 0.59
         },
@@ -11918,7 +11863,7 @@
           "high": 7.17,
           "low": 6.9,
           "volume": 1759123,
-          "amount": 1620099272,
+          "amount": 1620099272.06,
           "changePercent": 2.43,
           "turnoverRate": 0.91
         },
@@ -11929,7 +11874,7 @@
           "high": 7.37,
           "low": 7.1,
           "volume": 2162514,
-          "amount": 2037648413,
+          "amount": 2037648413.07,
           "changePercent": 2.37,
           "turnoverRate": 1.11
         },
@@ -11940,7 +11885,7 @@
           "high": 7.5,
           "low": 7.27,
           "volume": 2272287,
-          "amount": 2172799799,
+          "amount": 2172799799.01,
           "changePercent": 1.64,
           "turnoverRate": 1.17
         },
@@ -11951,7 +11896,7 @@
           "high": 7.71,
           "low": 7.41,
           "volume": 2376252,
-          "amount": 2312173346,
+          "amount": 2312173346.33,
           "changePercent": 1.07,
           "turnoverRate": 1.22
         },
@@ -11962,7 +11907,7 @@
           "high": 7.53,
           "low": 7.32,
           "volume": 1579122,
-          "amount": 1515156603,
+          "amount": 1515156603.96,
           "changePercent": -2.66,
           "turnoverRate": 0.81
         },
@@ -11973,7 +11918,7 @@
           "high": 7.39,
           "low": 7.21,
           "volume": 1357217,
-          "amount": 1286857396,
+          "amount": 1286857396.81,
           "changePercent": -0.55,
           "turnoverRate": 0.7
         },
@@ -11984,7 +11929,7 @@
           "high": 7.31,
           "low": 7.17,
           "volume": 1055260,
-          "amount": 993481907,
+          "amount": 993481907.01,
           "changePercent": -0.69,
           "turnoverRate": 0.54
         },
@@ -11995,7 +11940,7 @@
           "high": 7.3,
           "low": 6.9,
           "volume": 1634214,
-          "amount": 1520605694,
+          "amount": 1520605694.69,
           "changePercent": -1.93,
           "turnoverRate": 0.84
         },
@@ -12006,7 +11951,7 @@
           "high": 7.26,
           "low": 6.94,
           "volume": 1803592,
-          "amount": 1674566499,
+          "amount": 1674566499.46,
           "changePercent": 1.55,
           "turnoverRate": 0.93
         },
@@ -12017,7 +11962,7 @@
           "high": 7.51,
           "low": 7.12,
           "volume": 1995410,
-          "amount": 1900324218,
+          "amount": 1900324218.2,
           "changePercent": 4.16,
           "turnoverRate": 1.03
         },
@@ -12028,7 +11973,7 @@
           "high": 7.5,
           "low": 7.31,
           "volume": 2062015,
-          "amount": 1975435102,
+          "amount": 1975435102.12,
           "changePercent": -0.93,
           "turnoverRate": 1.06
         },
@@ -12039,7 +11984,7 @@
           "high": 7.5,
           "low": 7.35,
           "volume": 1656814,
-          "amount": 1593505690,
+          "amount": 1593505690.13,
           "changePercent": 0.81,
           "turnoverRate": 0.85
         },
@@ -12050,7 +11995,7 @@
           "high": 7.64,
           "low": 7.48,
           "volume": 1605243,
-          "amount": 1564088444,
+          "amount": 1564088444.93,
           "changePercent": 1.87,
           "turnoverRate": 0.83
         },
@@ -12061,7 +12006,7 @@
           "high": 7.67,
           "low": 7.56,
           "volume": 1123564,
-          "amount": 1098987813,
+          "amount": 1098987813.26,
           "changePercent": 0.13,
           "turnoverRate": 0.58
         },
@@ -12072,7 +12017,7 @@
           "high": 8.63,
           "low": 7.6,
           "volume": 5055285,
-          "amount": 5295259396,
+          "amount": 5295259396.81,
           "changePercent": 12.81,
           "turnoverRate": 2.61
         },
@@ -12083,7 +12028,7 @@
           "high": 8.74,
           "low": 8.45,
           "volume": 4922325,
-          "amount": 5307736374,
+          "amount": 5307736374.06,
           "changePercent": 1.16,
           "turnoverRate": 2.54
         },
@@ -12094,7 +12039,7 @@
           "high": 9.07,
           "low": 8.67,
           "volume": 3567480,
-          "amount": 3917316281,
+          "amount": 3917316281.52,
           "changePercent": -0.57,
           "turnoverRate": 1.84
         },
@@ -12105,7 +12050,7 @@
           "high": 8.71,
           "low": 8.33,
           "volume": 2862609,
-          "amount": 3048205024,
+          "amount": 3048205024.78,
           "changePercent": -3.69,
           "turnoverRate": 1.48
         },
@@ -12116,7 +12061,7 @@
           "high": 8.43,
           "low": 8.29,
           "volume": 1981905,
-          "amount": 2083027074,
+          "amount": 2083027074.06,
           "changePercent": -0.36,
           "turnoverRate": 1.02
         },
@@ -12127,7 +12072,7 @@
           "high": 8.53,
           "low": 8.23,
           "volume": 3082693,
-          "amount": 3253340358,
+          "amount": 3253340358.41,
           "changePercent": -0.12,
           "turnoverRate": 1.59
         },
@@ -12138,7 +12083,7 @@
           "high": 8.42,
           "low": 8.24,
           "volume": 1845344,
-          "amount": 1936020982,
+          "amount": 1936020982.56,
           "changePercent": 1.2,
           "turnoverRate": 0.95
         },
@@ -12149,7 +12094,7 @@
           "high": 8.43,
           "low": 8.26,
           "volume": 1828103,
-          "amount": 1917689306,
+          "amount": 1917689306.77,
           "changePercent": -1.19,
           "turnoverRate": 0.94
         },
@@ -12160,7 +12105,7 @@
           "high": 8.33,
           "low": 8.15,
           "volume": 1655930,
-          "amount": 1719562862,
+          "amount": 1719562862.03,
           "changePercent": -1.92,
           "turnoverRate": 0.85
         },
@@ -12171,7 +12116,7 @@
           "high": 8.3,
           "low": 8.09,
           "volume": 1817319,
-          "amount": 1889144330,
+          "amount": 1889144330.16,
           "changePercent": 1.23,
           "turnoverRate": 0.94
         },
@@ -12182,7 +12127,7 @@
           "high": 8.28,
           "low": 8.16,
           "volume": 1345640,
-          "amount": 1396940060,
+          "amount": 1396940060.42,
           "changePercent": -1.21,
           "turnoverRate": 0.69
         },
@@ -12193,7 +12138,7 @@
           "high": 8.47,
           "low": 8.16,
           "volume": 2016166,
-          "amount": 2109589237,
+          "amount": 2109589237.19,
           "changePercent": 0.61,
           "turnoverRate": 1.04
         },
@@ -12204,7 +12149,7 @@
           "high": 8.27,
           "low": 8.13,
           "volume": 1113974,
-          "amount": 1154491251,
+          "amount": 1154491251.23,
           "changePercent": 0,
           "turnoverRate": 0.57
         },
@@ -12215,7 +12160,7 @@
           "high": 8.3,
           "low": 8.17,
           "volume": 1210673,
-          "amount": 1260212019,
+          "amount": 1260212019.66,
           "changePercent": 1.1,
           "turnoverRate": 0.62
         },
@@ -12226,7 +12171,7 @@
           "high": 8.42,
           "low": 8.24,
           "volume": 1641262,
-          "amount": 1721999708,
+          "amount": 1721999708.11,
           "changePercent": 1.08,
           "turnoverRate": 0.85
         },
@@ -12237,7 +12182,7 @@
           "high": 8.38,
           "low": 8.13,
           "volume": 1768039,
-          "amount": 1834654994,
+          "amount": 1834654994.4,
           "changePercent": -2.74,
           "turnoverRate": 0.91
         },
@@ -12248,7 +12193,7 @@
           "high": 8.21,
           "low": 8.03,
           "volume": 1409400,
-          "amount": 1448499697,
+          "amount": 1448499697.91,
           "changePercent": -1.23,
           "turnoverRate": 0.73
         },
@@ -12259,7 +12204,7 @@
           "high": 8.58,
           "low": 8.33,
           "volume": 3750208,
-          "amount": 3973799130,
+          "amount": 3973799130.9,
           "changePercent": 4.59,
           "turnoverRate": 1.93
         },
@@ -12270,7 +12215,7 @@
           "high": 8.44,
           "low": 8.32,
           "volume": 1671397,
-          "amount": 1761249149,
+          "amount": 1761249149.98,
           "changePercent": -0.71,
           "turnoverRate": 0.86
         },
@@ -12281,7 +12226,7 @@
           "high": 8.37,
           "low": 8.22,
           "volume": 1293216,
-          "amount": 1351069630,
+          "amount": 1351069630.23,
           "changePercent": -1.67,
           "turnoverRate": 0.67
         },
@@ -12292,7 +12237,7 @@
           "high": 8.3,
           "low": 8.2,
           "volume": 872663,
-          "amount": 910278572,
+          "amount": 910278572.98,
           "changePercent": 0.61,
           "turnoverRate": 0.45
         },
@@ -12303,7 +12248,7 @@
           "high": 8.35,
           "low": 8.25,
           "volume": 864466,
-          "amount": 905422293,
+          "amount": 905422293.67,
           "changePercent": 0.24,
           "turnoverRate": 0.45
         },
@@ -12314,7 +12259,7 @@
           "high": 8.28,
           "low": 8.14,
           "volume": 1028142,
-          "amount": 1065535606,
+          "amount": 1065535606.11,
           "changePercent": -1.33,
           "turnoverRate": 0.53
         },
@@ -12325,7 +12270,7 @@
           "high": 8.32,
           "low": 8.15,
           "volume": 953202,
-          "amount": 993304120,
+          "amount": 993304120.45,
           "changePercent": 0.49,
           "turnoverRate": 0.49
         },
@@ -12336,7 +12281,7 @@
           "high": 8.49,
           "low": 8.25,
           "volume": 1740021,
-          "amount": 1835376190,
+          "amount": 1835376190.72,
           "changePercent": 2.43,
           "turnoverRate": 0.9
         },
@@ -12347,7 +12292,7 @@
           "high": 8.46,
           "low": 8.34,
           "volume": 1274136,
-          "amount": 1347397150,
+          "amount": 1347397150.36,
           "changePercent": -0.83,
           "turnoverRate": 0.66
         },
@@ -12358,7 +12303,7 @@
           "high": 8.4,
           "low": 8.21,
           "volume": 1302189,
-          "amount": 1362980388,
+          "amount": 1362980388.48,
           "changePercent": -0.48,
           "turnoverRate": 0.67
         },
@@ -12369,7 +12314,7 @@
           "high": 8.4,
           "low": 8.26,
           "volume": 872759,
-          "amount": 917332315,
+          "amount": 917332315.96,
           "changePercent": 0.36,
           "turnoverRate": 0.45
         },
@@ -12380,7 +12325,7 @@
           "high": 8.48,
           "low": 8.34,
           "volume": 1191088,
-          "amount": 1261770380,
+          "amount": 1261770380.39,
           "changePercent": 1.44,
           "turnoverRate": 0.61
         },
@@ -12391,7 +12336,7 @@
           "high": 8.51,
           "low": 8.36,
           "volume": 1085458,
-          "amount": 1149700799,
+          "amount": 1149700799.95,
           "changePercent": -1.06,
           "turnoverRate": 0.56
         },
@@ -12402,7 +12347,7 @@
           "high": 8.38,
           "low": 8.25,
           "volume": 981846,
-          "amount": 1028648883,
+          "amount": 1028648883.43,
           "changePercent": -1.07,
           "turnoverRate": 0.51
         },
@@ -12413,7 +12358,7 @@
           "high": 8.32,
           "low": 8.2,
           "volume": 906361,
-          "amount": 945290441,
+          "amount": 945290441.32,
           "changePercent": -0.36,
           "turnoverRate": 0.47
         },
@@ -12424,7 +12369,7 @@
           "high": 8.3,
           "low": 8.19,
           "volume": 857157,
-          "amount": 891468991,
+          "amount": 891468991.01,
           "changePercent": -0.36,
           "turnoverRate": 0.44
         },
@@ -12435,7 +12380,7 @@
           "high": 8.24,
           "low": 8.1,
           "volume": 1246391,
-          "amount": 1288696196,
+          "amount": 1288696196.29,
           "changePercent": -1.46,
           "turnoverRate": 0.64
         },
@@ -12446,7 +12391,7 @@
           "high": 8.12,
           "low": 7.95,
           "volume": 1010213,
-          "amount": 1030820137,
+          "amount": 1030820137.39,
           "changePercent": -0.37,
           "turnoverRate": 0.52
         },
@@ -12457,7 +12402,7 @@
           "high": 8.1,
           "low": 7.87,
           "volume": 1305454,
-          "amount": 1322011753,
+          "amount": 1322011753.93,
           "changePercent": -2.35,
           "turnoverRate": 0.67
         },
@@ -12468,7 +12413,7 @@
           "high": 8.15,
           "low": 7.89,
           "volume": 1453203,
-          "amount": 1486326196,
+          "amount": 1486326196.01,
           "changePercent": 2.92,
           "turnoverRate": 0.75
         },
@@ -12479,7 +12424,7 @@
           "high": 8.22,
           "low": 8.05,
           "volume": 1478036,
-          "amount": 1523138499,
+          "amount": 1523138499.07,
           "changePercent": -0.12,
           "turnoverRate": 0.76
         },
@@ -12490,7 +12435,7 @@
           "high": 8.46,
           "low": 8.04,
           "volume": 2232641,
-          "amount": 2337576586,
+          "amount": 2337576586.88,
           "changePercent": 4.19,
           "turnoverRate": 1.15
         },
@@ -12501,7 +12446,7 @@
           "high": 8.86,
           "low": 8.39,
           "volume": 3165914,
-          "amount": 3427338981,
+          "amount": 3427338981.81,
           "changePercent": 2.13,
           "turnoverRate": 1.63
         },
@@ -12512,7 +12457,7 @@
           "high": 8.65,
           "low": 8.49,
           "volume": 1457675,
-          "amount": 1562376146,
+          "amount": 1562376146.58,
           "changePercent": -1.27,
           "turnoverRate": 0.75
         },
@@ -12523,7 +12468,7 @@
           "high": 8.64,
           "low": 8.28,
           "volume": 2009818,
-          "amount": 2125722741,
+          "amount": 2125722741.41,
           "changePercent": -2.23,
           "turnoverRate": 1.04
         },
@@ -12534,7 +12479,7 @@
           "high": 8.48,
           "low": 8.29,
           "volume": 1240027,
-          "amount": 1308866093,
+          "amount": 1308866093.13,
           "changePercent": 0.48,
           "turnoverRate": 0.64
         },
@@ -12545,7 +12490,7 @@
           "high": 8.4,
           "low": 8.29,
           "volume": 941568,
-          "amount": 989093538,
+          "amount": 989093538.21,
           "changePercent": -0.12,
           "turnoverRate": 0.49
         },
@@ -12556,7 +12501,7 @@
           "high": 8.45,
           "low": 8.31,
           "volume": 1113812,
-          "amount": 1176304524,
+          "amount": 1176304524.86,
           "changePercent": 0.96,
           "turnoverRate": 0.57
         },
@@ -12567,7 +12512,7 @@
           "high": 8.5,
           "low": 8.31,
           "volume": 1607628,
-          "amount": 1698581436,
+          "amount": 1698581436.96,
           "changePercent": -0.12,
           "turnoverRate": 0.83
         },
@@ -12578,7 +12523,7 @@
           "high": 8.73,
           "low": 8.35,
           "volume": 2169177,
-          "amount": 2337350883,
+          "amount": 2337350883.73,
           "changePercent": 2.49,
           "turnoverRate": 1.12
         },
@@ -12589,7 +12534,7 @@
           "high": 8.71,
           "low": 8.56,
           "volume": 1324557,
-          "amount": 1431407709,
+          "amount": 1431407709.37,
           "changePercent": -0.23,
           "turnoverRate": 0.68
         },
@@ -12600,7 +12545,7 @@
           "high": 8.94,
           "low": 8.67,
           "volume": 1784101,
-          "amount": 1953817493,
+          "amount": 1953817493.43,
           "changePercent": 1.16,
           "turnoverRate": 0.92
         },
@@ -12611,7 +12556,7 @@
           "high": 8.72,
           "low": 8.59,
           "volume": 1087057,
-          "amount": 1176786412,
+          "amount": 1176786412.82,
           "changePercent": -0.11,
           "turnoverRate": 0.56
         },
@@ -12622,7 +12567,7 @@
           "high": 8.71,
           "low": 8.54,
           "volume": 1221791,
-          "amount": 1318611999,
+          "amount": 1318611999.65,
           "changePercent": -1.72,
           "turnoverRate": 0.63
         },
@@ -12633,7 +12578,7 @@
           "high": 8.65,
           "low": 8.54,
           "volume": 1069461,
-          "amount": 1150726857,
+          "amount": 1150726857.51,
           "changePercent": 0.35,
           "turnoverRate": 0.55
         },
@@ -12644,7 +12589,7 @@
           "high": 8.79,
           "low": 8.59,
           "volume": 1767836,
-          "amount": 1923452176,
+          "amount": 1923452176.84,
           "changePercent": 2.1,
           "turnoverRate": 0.91
         },
@@ -12655,7 +12600,7 @@
           "high": 8.84,
           "low": 8.64,
           "volume": 1402499,
-          "amount": 1530058919,
+          "amount": 1530058919.54,
           "changePercent": 0.34,
           "turnoverRate": 0.72
         },
@@ -12666,7 +12611,7 @@
           "high": 8.89,
           "low": 8.71,
           "volume": 1075784,
-          "amount": 1176577328,
+          "amount": 1176577328.23,
           "changePercent": -0.68,
           "turnoverRate": 0.55
         },
@@ -12677,7 +12622,7 @@
           "high": 8.75,
           "low": 8.64,
           "volume": 868297,
-          "amount": 942907950,
+          "amount": 942907950.5,
           "changePercent": -0.92,
           "turnoverRate": 0.45
         },
@@ -12688,7 +12633,7 @@
           "high": 9.04,
           "low": 8.66,
           "volume": 3076292,
-          "amount": 3410151917,
+          "amount": 3410151917.15,
           "changePercent": 3.93,
           "turnoverRate": 1.59
         },
@@ -12699,7 +12644,7 @@
           "high": 9.25,
           "low": 8.96,
           "volume": 2841749,
-          "amount": 3200736554,
+          "amount": 3200736554.36,
           "changePercent": 2.78,
           "turnoverRate": 1.46
         },
@@ -12710,7 +12655,7 @@
           "high": 9.36,
           "low": 9.14,
           "volume": 2170210,
-          "amount": 2475290152,
+          "amount": 2475290152.11,
           "changePercent": -0.43,
           "turnoverRate": 1.12
         },
@@ -12721,7 +12666,7 @@
           "high": 9.45,
           "low": 9.14,
           "volume": 2030049,
-          "amount": 2336192874,
+          "amount": 2336192874.97,
           "changePercent": 1.85,
           "turnoverRate": 1.05
         },
@@ -12732,7 +12677,7 @@
           "high": 9.57,
           "low": 9.29,
           "volume": 2115531,
-          "amount": 2458448969,
+          "amount": 2458448969.66,
           "changePercent": 0.11,
           "turnoverRate": 1.09
         },
@@ -12743,7 +12688,7 @@
           "high": 9.42,
           "low": 9.2,
           "volume": 1841623,
-          "amount": 2110799281,
+          "amount": 2110799281.76,
           "changePercent": -1.7,
           "turnoverRate": 0.95
         },
@@ -12754,7 +12699,7 @@
           "high": 9.32,
           "low": 9.13,
           "volume": 1398276,
-          "amount": 1593330336,
+          "amount": 1593330336.42,
           "changePercent": -0.98,
           "turnoverRate": 0.72
         },
@@ -12765,7 +12710,7 @@
           "high": 9.36,
           "low": 9.14,
           "volume": 1454361,
-          "amount": 1663272117,
+          "amount": 1663272117.57,
           "changePercent": 2.19,
           "turnoverRate": 0.75
         },
@@ -12776,7 +12721,7 @@
           "high": 9.41,
           "low": 9.19,
           "volume": 1204323,
-          "amount": 1377107203,
+          "amount": 1377107203.91,
           "changePercent": -1.18,
           "turnoverRate": 0.62
         },
@@ -12787,7 +12732,7 @@
           "high": 9.28,
           "low": 9.06,
           "volume": 1444811,
-          "amount": 1635445613,
+          "amount": 1635445613.13,
           "changePercent": -1.52,
           "turnoverRate": 0.74
         },
@@ -12798,7 +12743,7 @@
           "high": 9.17,
           "low": 8.89,
           "volume": 1325496,
-          "amount": 1481608711,
+          "amount": 1481608711.02,
           "changePercent": -1.54,
           "turnoverRate": 0.68
         },
@@ -12809,7 +12754,7 @@
           "high": 9.02,
           "low": 8.94,
           "volume": 826707,
-          "amount": 921248145,
+          "amount": 921248145.59,
           "changePercent": -0.11,
           "turnoverRate": 0.43
         },
@@ -12820,7 +12765,7 @@
           "high": 8.96,
           "low": 8.74,
           "volume": 1326697,
-          "amount": 1456086023,
+          "amount": 1456086023.62,
           "changePercent": -1.45,
           "turnoverRate": 0.68
         },
@@ -12831,7 +12776,7 @@
           "high": 8.88,
           "low": 8.74,
           "volume": 981005,
-          "amount": 1079356560,
+          "amount": 1079356560.61,
           "changePercent": 0.45,
           "turnoverRate": 0.51
         },
@@ -12842,7 +12787,7 @@
           "high": 8.9,
           "low": 8.7,
           "volume": 1018968,
-          "amount": 1114155998,
+          "amount": 1114155998.81,
           "changePercent": -1.69,
           "turnoverRate": 0.53
         },
@@ -12853,7 +12798,7 @@
           "high": 8.81,
           "low": 8.71,
           "volume": 1049332,
-          "amount": 1145989425,
+          "amount": 1145989425.79,
           "changePercent": 0.34,
           "turnoverRate": 0.54
         },
@@ -12864,7 +12809,7 @@
           "high": 8.84,
           "low": 8.72,
           "volume": 1170126,
-          "amount": 1281662985,
+          "amount": 1281662985.8,
           "changePercent": 1.03,
           "turnoverRate": 0.6
         },
@@ -12875,7 +12820,7 @@
           "high": 8.85,
           "low": 8.62,
           "volume": 1337629,
-          "amount": 1452841956,
+          "amount": 1452841956.89,
           "changePercent": -1.36,
           "turnoverRate": 0.69
         },
@@ -12886,7 +12831,7 @@
           "high": 8.74,
           "low": 8.61,
           "volume": 957426,
-          "amount": 1037927497,
+          "amount": 1037927497.39,
           "changePercent": 0.11,
           "turnoverRate": 0.49
         },
@@ -12897,7 +12842,7 @@
           "high": 8.76,
           "low": 8.63,
           "volume": 1203508,
-          "amount": 1304403407,
+          "amount": 1304403407.05,
           "changePercent": -0.92,
           "turnoverRate": 0.62
         },
@@ -12908,7 +12853,7 @@
           "high": 8.78,
           "low": 8.54,
           "volume": 1637990,
-          "amount": 1657433954,
+          "amount": 1657433954.94,
           "changePercent": 1.16,
           "turnoverRate": 0.84
         },
@@ -12919,7 +12864,7 @@
           "high": 8.71,
           "low": 8.63,
           "volume": 681217,
-          "amount": 688669914,
+          "amount": 688669914.12,
           "changePercent": -0.92,
           "turnoverRate": 0.35
         },
@@ -12930,7 +12875,7 @@
           "high": 8.71,
           "low": 8.59,
           "volume": 700653,
-          "amount": 707829471,
+          "amount": 707829471.51,
           "changePercent": -0.23,
           "turnoverRate": 0.36
         },
@@ -12941,7 +12886,7 @@
           "high": 8.76,
           "low": 8.63,
           "volume": 796184,
-          "amount": 807676192,
+          "amount": 807676192.22,
           "changePercent": 0.81,
           "turnoverRate": 0.41
         },
@@ -12952,7 +12897,7 @@
           "high": 8.72,
           "low": 8.6,
           "volume": 629628,
-          "amount": 635070262,
+          "amount": 635070262.4,
           "changePercent": -1.15,
           "turnoverRate": 0.32
         },
@@ -12963,7 +12908,7 @@
           "high": 8.64,
           "low": 8.5,
           "volume": 830545,
-          "amount": 831176895,
+          "amount": 831176895.42,
           "changePercent": -0.58,
           "turnoverRate": 0.43
         },
@@ -12974,7 +12919,7 @@
           "high": 8.62,
           "low": 8.43,
           "volume": 947082,
-          "amount": 944907465,
+          "amount": 944907465.65,
           "changePercent": -0.23,
           "turnoverRate": 0.49
         },
@@ -12985,7 +12930,7 @@
           "high": 8.68,
           "low": 8.53,
           "volume": 769993,
-          "amount": 775332071,
+          "amount": 775332071.89,
           "changePercent": 1.17,
           "turnoverRate": 0.4
         },
@@ -12996,7 +12941,7 @@
           "high": 8.68,
           "low": 8.57,
           "volume": 628599,
-          "amount": 633763882,
+          "amount": 633763882.09,
           "changePercent": 0,
           "turnoverRate": 0.32
         },
@@ -13007,7 +12952,7 @@
           "high": 8.76,
           "low": 8.55,
           "volume": 928882,
-          "amount": 938954397,
+          "amount": 938954397.5,
           "changePercent": 0.58,
           "turnoverRate": 0.48
         },
@@ -13018,7 +12963,7 @@
           "high": 8.81,
           "low": 8.64,
           "volume": 918090,
-          "amount": 933947813,
+          "amount": 933947813.42,
           "changePercent": 0.23,
           "turnoverRate": 0.47
         },
@@ -13029,7 +12974,7 @@
           "high": 8.9,
           "low": 8.59,
           "volume": 1343051,
-          "amount": 1372549619,
+          "amount": 1372549619.58,
           "changePercent": 2.3,
           "turnoverRate": 0.69
         },
@@ -13040,7 +12985,7 @@
           "high": 9.03,
           "low": 8.83,
           "volume": 1384386,
-          "amount": 1440864390,
+          "amount": 1440864390.61,
           "changePercent": 0.56,
           "turnoverRate": 0.71
         },
@@ -13051,7 +12996,7 @@
           "high": 8.98,
           "low": 8.84,
           "volume": 713067,
-          "amount": 737326421,
+          "amount": 737326421.16,
           "changePercent": -1.01,
           "turnoverRate": 0.37
         },
@@ -13062,7 +13007,7 @@
           "high": 8.93,
           "low": 8.8,
           "volume": 735044,
-          "amount": 757464386,
+          "amount": 757464386.79,
           "changePercent": -0.56,
           "turnoverRate": 0.38
         },
@@ -13073,7 +13018,7 @@
           "high": 8.84,
           "low": 8.47,
           "volume": 1713354,
-          "amount": 1721256576,
+          "amount": 1721256576.49,
           "changePercent": -3.29,
           "turnoverRate": 0.88
         },
@@ -13084,7 +13029,7 @@
           "high": 8.57,
           "low": 8.4,
           "volume": 868660,
-          "amount": 864791776,
+          "amount": 864791776.33,
           "changePercent": -0.47,
           "turnoverRate": 0.45
         },
@@ -13095,7 +13040,7 @@
           "high": 8.65,
           "low": 8.46,
           "volume": 1032485,
-          "amount": 1034316510,
+          "amount": 1034316510.76,
           "changePercent": 1.65,
           "turnoverRate": 0.53
         },
@@ -13106,7 +13051,7 @@
           "high": 8.75,
           "low": 8.6,
           "volume": 873865,
-          "amount": 886626727,
+          "amount": 886626727.3,
           "changePercent": 0.81,
           "turnoverRate": 0.45
         },
@@ -13117,7 +13062,7 @@
           "high": 8.78,
           "low": 8.62,
           "volume": 721392,
-          "amount": 731789332,
+          "amount": 731789332.33,
           "changePercent": -0.12,
           "turnoverRate": 0.37
         },
@@ -13128,7 +13073,7 @@
           "high": 8.86,
           "low": 8.67,
           "volume": 1214164,
-          "amount": 1246877665,
+          "amount": 1246877665.6,
           "changePercent": 2.07,
           "turnoverRate": 0.63
         },
@@ -13139,7 +13084,7 @@
           "high": 8.9,
           "low": 8.81,
           "volume": 869412,
-          "amount": 896975833,
+          "amount": 896975833.16,
           "changePercent": 0.23,
           "turnoverRate": 0.45
         },
@@ -13150,7 +13095,7 @@
           "high": 8.92,
           "low": 8.79,
           "volume": 943008,
-          "amount": 971564894,
+          "amount": 971564894.83,
           "changePercent": -0.34,
           "turnoverRate": 0.49
         },
@@ -13172,7 +13117,7 @@
           "high": 8.98,
           "low": 8.85,
           "volume": 1087061,
-          "amount": 1127365070,
+          "amount": 1127365070.67,
           "changePercent": 0.11,
           "turnoverRate": 0.56
         },
@@ -13183,7 +13128,7 @@
           "high": 8.97,
           "low": 8.84,
           "volume": 898723,
-          "amount": 929722661,
+          "amount": 929722661.62,
           "changePercent": -0.45,
           "turnoverRate": 0.46
         },
@@ -13194,7 +13139,7 @@
           "high": 8.93,
           "low": 8.74,
           "volume": 994481,
-          "amount": 1018663805,
+          "amount": 1018663805.8,
           "changePercent": -1.57,
           "turnoverRate": 0.51
         },
@@ -13205,7 +13150,7 @@
           "high": 8.88,
           "low": 8.71,
           "volume": 1020154,
-          "amount": 1046994471,
+          "amount": 1046994471.4,
           "changePercent": -0.57,
           "turnoverRate": 0.53
         },
@@ -13216,7 +13161,7 @@
           "high": 8.79,
           "low": 8.67,
           "volume": 724518,
-          "amount": 736332832,
+          "amount": 736332832.11,
           "changePercent": -0.57,
           "turnoverRate": 0.37
         },
@@ -13227,7 +13172,7 @@
           "high": 8.7,
           "low": 8.55,
           "volume": 856404,
-          "amount": 861750365,
+          "amount": 861750365.54,
           "changePercent": -0.46,
           "turnoverRate": 0.44
         },
@@ -13238,7 +13183,7 @@
           "high": 8.67,
           "low": 8.52,
           "volume": 929552,
-          "amount": 931879546,
+          "amount": 931879546.46,
           "changePercent": -0.69,
           "turnoverRate": 0.48
         },
@@ -13249,7 +13194,7 @@
           "high": 8.69,
           "low": 8.52,
           "volume": 781552,
-          "amount": 788019058,
+          "amount": 788019058.61,
           "changePercent": 0.93,
           "turnoverRate": 0.4
         },
@@ -13260,7 +13205,7 @@
           "high": 8.68,
           "low": 8.58,
           "volume": 613268,
-          "amount": 618056610,
+          "amount": 618056610.32,
           "changePercent": -0.35,
           "turnoverRate": 0.32
         },
@@ -13271,7 +13216,7 @@
           "high": 8.83,
           "low": 8.62,
           "volume": 1096906,
-          "amount": 1117768674,
+          "amount": 1117768674.7,
           "changePercent": 2.2,
           "turnoverRate": 0.57
         },
@@ -13293,7 +13238,7 @@
           "high": 8.8,
           "low": 8.68,
           "volume": 590229,
-          "amount": 601173370,
+          "amount": 601173370.84,
           "changePercent": -1.47,
           "turnoverRate": 0.3
         },
@@ -13304,7 +13249,7 @@
           "high": 8.77,
           "low": 8.6,
           "volume": 758979,
-          "amount": 768980624,
+          "amount": 768980624.53,
           "changePercent": -1.04,
           "turnoverRate": 0.39
         },
@@ -13315,7 +13260,7 @@
           "high": 8.67,
           "low": 8.44,
           "volume": 1265537,
-          "amount": 1261997756,
+          "amount": 1261997756.88,
           "changePercent": -1.4,
           "turnoverRate": 0.65
         },
@@ -13326,7 +13271,7 @@
           "high": 8.53,
           "low": 8.46,
           "volume": 517608,
-          "amount": 514848813,
+          "amount": 514848813.1,
           "changePercent": 0,
           "turnoverRate": 0.27
         },
@@ -13337,7 +13282,7 @@
           "high": 8.53,
           "low": 8.45,
           "volume": 500411,
-          "amount": 497548149,
+          "amount": 497548149.01,
           "changePercent": 0.12,
           "turnoverRate": 0.26
         },
@@ -13348,7 +13293,7 @@
           "high": 8.65,
           "low": 8.49,
           "volume": 730274,
-          "amount": 732886455,
+          "amount": 732886455.92,
           "changePercent": 1.18,
           "turnoverRate": 0.38
         },
@@ -13359,7 +13304,7 @@
           "high": 8.6,
           "low": 8.53,
           "volume": 353013,
-          "amount": 353251351,
+          "amount": 353251351.4,
           "changePercent": -0.35,
           "turnoverRate": 0.18
         },
@@ -13370,7 +13315,7 @@
           "high": 8.58,
           "low": 8.47,
           "volume": 622077,
-          "amount": 620061491,
+          "amount": 620061491.92,
           "changePercent": -0.7,
           "turnoverRate": 0.32
         },
@@ -13381,7 +13326,7 @@
           "high": 8.53,
           "low": 8.46,
           "volume": 436380,
-          "amount": 433380446,
+          "amount": 433380446.81,
           "changePercent": -0.35,
           "turnoverRate": 0.22
         },
@@ -13392,7 +13337,7 @@
           "high": 8.61,
           "low": 8.42,
           "volume": 776247,
-          "amount": 775851460,
+          "amount": 775851460.98,
           "changePercent": 1.3,
           "turnoverRate": 0.4
         },
@@ -13403,7 +13348,7 @@
           "high": 8.76,
           "low": 8.6,
           "volume": 1260368,
-          "amount": 1277042000,
+          "amount": 1277042000.97,
           "changePercent": 1.17,
           "turnoverRate": 0.65
         },
@@ -13414,7 +13359,7 @@
           "high": 8.85,
           "low": 8.67,
           "volume": 1482985,
-          "amount": 1520594687,
+          "amount": 1520594687.55,
           "changePercent": 1.84,
           "turnoverRate": 0.76
         },
@@ -13425,7 +13370,7 @@
           "high": 8.98,
           "low": 8.83,
           "volume": 1569187,
-          "amount": 1623147686,
+          "amount": 1623147686.36,
           "changePercent": 0.57,
           "turnoverRate": 0.81
         },
@@ -13436,7 +13381,7 @@
           "high": 8.93,
           "low": 8.76,
           "volume": 1034888,
-          "amount": 1068207868,
+          "amount": 1068207868.15,
           "changePercent": 0.11,
           "turnoverRate": 0.53
         },
@@ -13447,7 +13392,7 @@
           "high": 9,
           "low": 8.87,
           "volume": 1109030,
-          "amount": 1153871815,
+          "amount": 1153871815.8,
           "changePercent": 0.34,
           "turnoverRate": 0.57
         },
@@ -13458,7 +13403,7 @@
           "high": 9.05,
           "low": 8.87,
           "volume": 1071906,
-          "amount": 1117475768,
+          "amount": 1117475768.18,
           "changePercent": 1.01,
           "turnoverRate": 0.55
         },
@@ -13469,7 +13414,7 @@
           "high": 9.1,
           "low": 8.97,
           "volume": 740675,
-          "amount": 775921848,
+          "amount": 775921848.78,
           "changePercent": 0.22,
           "turnoverRate": 0.38
         },
@@ -13480,7 +13425,7 @@
           "high": 9.07,
           "low": 8.92,
           "volume": 723137,
-          "amount": 755583764,
+          "amount": 755583764.04,
           "changePercent": -0.66,
           "turnoverRate": 0.37
         },
@@ -13491,7 +13436,7 @@
           "high": 8.98,
           "low": 8.83,
           "volume": 942548,
-          "amount": 973872155,
+          "amount": 973872155.01,
           "changePercent": -1.11,
           "turnoverRate": 0.49
         },
@@ -13502,7 +13447,7 @@
           "high": 8.93,
           "low": 8.66,
           "volume": 1197676,
-          "amount": 1221351092,
+          "amount": 1221351092.13,
           "changePercent": -2.25,
           "turnoverRate": 0.62
         },
@@ -13513,7 +13458,7 @@
           "high": 8.81,
           "low": 8.66,
           "volume": 1294059,
-          "amount": 1318858687,
+          "amount": 1318858687.52,
           "changePercent": 0.35,
           "turnoverRate": 0.67
         },
@@ -13524,7 +13469,7 @@
           "high": 8.76,
           "low": 8.64,
           "volume": 968836,
-          "amount": 983898750,
+          "amount": 983898750.95,
           "changePercent": -0.57,
           "turnoverRate": 0.5
         },
@@ -13535,7 +13480,7 @@
           "high": 8.68,
           "low": 8.55,
           "volume": 916581,
-          "amount": 920884663,
+          "amount": 920884663.15,
           "changePercent": -0.35,
           "turnoverRate": 0.47
         },
@@ -13546,7 +13491,7 @@
           "high": 8.7,
           "low": 8.55,
           "volume": 847992,
-          "amount": 852224669,
+          "amount": 852224669.89,
           "changePercent": -0.7,
           "turnoverRate": 0.44
         },
@@ -13557,7 +13502,7 @@
           "high": 8.63,
           "low": 8.53,
           "volume": 594209,
-          "amount": 595845842,
+          "amount": 595845842.53,
           "changePercent": 0.58,
           "turnoverRate": 0.31
         },
@@ -13568,7 +13513,7 @@
           "high": 8.76,
           "low": 8.6,
           "volume": 878865,
-          "amount": 891507833,
+          "amount": 891507833.61,
           "changePercent": 0.12,
           "turnoverRate": 0.45
         },
@@ -13579,7 +13524,7 @@
           "high": 8.62,
           "low": 8.39,
           "volume": 1639175,
-          "amount": 1624857668,
+          "amount": 1624857668.46,
           "changePercent": -2.67,
           "turnoverRate": 0.84
         },
@@ -13590,7 +13535,7 @@
           "high": 8.47,
           "low": 8.33,
           "volume": 767901,
-          "amount": 756124763,
+          "amount": 756124763.92,
           "changePercent": 0.6,
           "turnoverRate": 0.4
         },
@@ -13601,7 +13546,7 @@
           "high": 8.43,
           "low": 8.18,
           "volume": 1108727,
-          "amount": 1078602467,
+          "amount": 1078602467.68,
           "changePercent": -2.96,
           "turnoverRate": 0.57
         },
@@ -13612,7 +13557,7 @@
           "high": 8.32,
           "low": 8.16,
           "volume": 581834,
-          "amount": 564923215,
+          "amount": 564923215.58,
           "changePercent": 1.1,
           "turnoverRate": 0.3
         },
@@ -13623,7 +13568,7 @@
           "high": 8.37,
           "low": 8.25,
           "volume": 566462,
-          "amount": 553269703,
+          "amount": 553269703.6,
           "changePercent": -0.48,
           "turnoverRate": 0.29
         },
@@ -13634,7 +13579,7 @@
           "high": 8.33,
           "low": 8.21,
           "volume": 443611,
-          "amount": 431665627,
+          "amount": 431665627.32,
           "changePercent": 0.85,
           "turnoverRate": 0.23
         },
@@ -13645,7 +13590,7 @@
           "high": 8.39,
           "low": 8.23,
           "volume": 684293,
-          "amount": 669341181,
+          "amount": 669341181.7,
           "changePercent": 0.48,
           "turnoverRate": 0.35
         },
@@ -13656,7 +13601,7 @@
           "high": 8.45,
           "low": 8.33,
           "volume": 797297,
-          "amount": 785121198,
+          "amount": 785121198.91,
           "changePercent": 1.08,
           "turnoverRate": 0.41
         },
@@ -13667,7 +13612,7 @@
           "high": 8.64,
           "low": 8.42,
           "volume": 896908,
-          "amount": 897428029,
+          "amount": 897428029.52,
           "changePercent": 1.66,
           "turnoverRate": 0.46
         },
@@ -13678,7 +13623,7 @@
           "high": 8.92,
           "low": 8.63,
           "volume": 1638213,
-          "amount": 1678174481,
+          "amount": 1678174481.91,
           "changePercent": 3.84,
           "turnoverRate": 0.84
         },
@@ -13689,7 +13634,7 @@
           "high": 9.25,
           "low": 9,
           "volume": 2160694,
-          "amount": 2285995369,
+          "amount": 2285995369.39,
           "changePercent": 1.46,
           "turnoverRate": 1.11
         },
@@ -13700,7 +13645,7 @@
           "high": 9.7,
           "low": 9.05,
           "volume": 3086457,
-          "amount": 3341759455,
+          "amount": 3341759455.52,
           "changePercent": 7.18,
           "turnoverRate": 1.59
         },
@@ -13711,7 +13656,7 @@
           "high": 10.11,
           "low": 9.58,
           "volume": 3840016,
-          "amount": 4337985142,
+          "amount": 4337985142.5,
           "changePercent": 2.78,
           "turnoverRate": 1.98
         },
@@ -13722,7 +13667,7 @@
           "high": 10.85,
           "low": 10.11,
           "volume": 5430284,
-          "amount": 6467438837,
+          "amount": 6467438837.7,
           "changePercent": 7.92,
           "turnoverRate": 2.8
         },
@@ -13733,7 +13678,7 @@
           "high": 11.98,
           "low": 10.89,
           "volume": 5888978,
-          "amount": 7602664023,
+          "amount": 7602664023.92,
           "changePercent": 6.23,
           "turnoverRate": 3.03
         },
@@ -13744,7 +13689,7 @@
           "high": 11.18,
           "low": 10.21,
           "volume": 4269345,
-          "amount": 5172049702,
+          "amount": 5172049702.23,
           "changePercent": -10.5,
           "turnoverRate": 2.2
         },
@@ -13755,7 +13700,7 @@
           "high": 11.05,
           "low": 10.39,
           "volume": 3426422,
-          "amount": 4095573500,
+          "amount": 4095573500.64,
           "changePercent": 5.28,
           "turnoverRate": 1.77
         },
@@ -13766,7 +13711,7 @@
           "high": 10.96,
           "low": 10.37,
           "volume": 2070891,
-          "amount": 2455848197,
+          "amount": 2455848197.41,
           "changePercent": -2.41,
           "turnoverRate": 1.07
         },
@@ -13777,7 +13722,7 @@
           "high": 10.97,
           "low": 10.58,
           "volume": 2400595,
-          "amount": 2881934271,
+          "amount": 2881934271.85,
           "changePercent": 2.85,
           "turnoverRate": 1.24
         },
@@ -13788,7 +13733,7 @@
           "high": 11.02,
           "low": 10.67,
           "volume": 2072841,
-          "amount": 2500974426,
+          "amount": 2500974426.85,
           "changePercent": -1.11,
           "turnoverRate": 1.07
         },
@@ -13799,7 +13744,7 @@
           "high": 10.97,
           "low": 10.56,
           "volume": 1914494,
-          "amount": 2301340929,
+          "amount": 2301340929.27,
           "changePercent": 1.5,
           "turnoverRate": 0.99
         },
@@ -13810,7 +13755,7 @@
           "high": 11.02,
           "low": 10.72,
           "volume": 1653708,
-          "amount": 1993261646,
+          "amount": 1993261646.25,
           "changePercent": -1.01,
           "turnoverRate": 0.85
         },
@@ -13821,7 +13766,7 @@
           "high": 10.97,
           "low": 10.47,
           "volume": 2604654,
-          "amount": 3105820972,
+          "amount": 3105820972.95,
           "changePercent": 0.84,
           "turnoverRate": 1.34
         },
@@ -13832,7 +13777,7 @@
           "high": 10.73,
           "low": 10.42,
           "volume": 2806655,
-          "amount": 3302020181,
+          "amount": 3302020181.42,
           "changePercent": -2.12,
           "turnoverRate": 1.45
         },
@@ -13843,7 +13788,7 @@
           "high": 10.72,
           "low": 10.51,
           "volume": 1617787,
-          "amount": 1908438724,
+          "amount": 1908438724.93,
           "changePercent": -0.19,
           "turnoverRate": 0.83
         },
@@ -13854,7 +13799,7 @@
           "high": 10.68,
           "low": 10.54,
           "volume": 1511866,
-          "amount": 1787236762,
+          "amount": 1787236762.42,
           "changePercent": 0.66,
           "turnoverRate": 0.78
         },
@@ -13865,7 +13810,7 @@
           "high": 10.65,
           "low": 10.51,
           "volume": 885299,
-          "amount": 1042818619,
+          "amount": 1042818619.09,
           "changePercent": -1.03,
           "turnoverRate": 0.46
         },
@@ -13876,7 +13821,7 @@
           "high": 10.57,
           "low": 10.48,
           "volume": 1105755,
-          "amount": 1296844369,
+          "amount": 1296844369.04,
           "changePercent": -0.38,
           "turnoverRate": 0.57
         },
@@ -13887,7 +13832,7 @@
           "high": 10.47,
           "low": 10.32,
           "volume": 1169487,
-          "amount": 1356008963,
+          "amount": 1356008963.4,
           "changePercent": -0.67,
           "turnoverRate": 0.6
         },
@@ -13898,7 +13843,7 @@
           "high": 10.53,
           "low": 10.32,
           "volume": 1198025,
-          "amount": 1391150258,
+          "amount": 1391150258.93,
           "changePercent": -0.96,
           "turnoverRate": 0.62
         },
@@ -13909,7 +13854,7 @@
           "high": 10.37,
           "low": 10.06,
           "volume": 1482403,
-          "amount": 1686501657,
+          "amount": 1686501657.86,
           "changePercent": -2.13,
           "turnoverRate": 0.76
         },
@@ -13920,7 +13865,7 @@
           "high": 10.23,
           "low": 10.03,
           "volume": 1250205,
-          "amount": 1419624319,
+          "amount": 1419624319.27,
           "changePercent": 0.59,
           "turnoverRate": 0.64
         },
@@ -13931,7 +13876,7 @@
           "high": 10.34,
           "low": 10.13,
           "volume": 1589811,
-          "amount": 1821423447,
+          "amount": 1821423447.06,
           "changePercent": 0.49,
           "turnoverRate": 0.82
         },
@@ -13942,7 +13887,7 @@
           "high": 10.25,
           "low": 10.05,
           "volume": 1131516,
-          "amount": 1285874126,
+          "amount": 1285874126.16,
           "changePercent": 0.29,
           "turnoverRate": 0.58
         },
@@ -13953,7 +13898,7 @@
           "high": 10.45,
           "low": 10.18,
           "volume": 1665418,
-          "amount": 1925260700,
+          "amount": 1925260700.35,
           "changePercent": 1.85,
           "turnoverRate": 0.86
         },
@@ -13964,7 +13909,7 @@
           "high": 10.43,
           "low": 10.26,
           "volume": 1462286,
-          "amount": 1689977500,
+          "amount": 1689977500.77,
           "changePercent": -0.96,
           "turnoverRate": 0.75
         },
@@ -13975,7 +13920,7 @@
           "high": 10.72,
           "low": 10.27,
           "volume": 2242844,
-          "amount": 2627007560,
+          "amount": 2627007560.71,
           "changePercent": 3.48,
           "turnoverRate": 1.16
         },
@@ -13986,7 +13931,7 @@
           "high": 10.8,
           "low": 10.49,
           "volume": 1895104,
-          "amount": 2239060533,
+          "amount": 2239060533.97,
           "changePercent": -1.78,
           "turnoverRate": 0.98
         },
@@ -13997,7 +13942,7 @@
           "high": 10.47,
           "low": 10.26,
           "volume": 1486952,
-          "amount": 1717961561,
+          "amount": 1717961561.94,
           "changePercent": -1.14,
           "turnoverRate": 0.77
         },
@@ -14008,7 +13953,7 @@
           "high": 10.63,
           "low": 10.3,
           "volume": 1717663,
-          "amount": 2005791407,
+          "amount": 2005791407.67,
           "changePercent": -0.58,
           "turnoverRate": 0.89
         },
@@ -14019,7 +13964,7 @@
           "high": 10.49,
           "low": 10.27,
           "volume": 1086263,
-          "amount": 1260161857,
+          "amount": 1260161857.32,
           "changePercent": 0.68,
           "turnoverRate": 0.56
         },
@@ -14030,7 +13975,7 @@
           "high": 10.49,
           "low": 10.32,
           "volume": 1159783,
-          "amount": 1348378228,
+          "amount": 1348378228.97,
           "changePercent": -0.67,
           "turnoverRate": 0.6
         },
@@ -14041,7 +13986,7 @@
           "high": 10.4,
           "low": 10.21,
           "volume": 1215784,
-          "amount": 1399308729,
+          "amount": 1399308729.48,
           "changePercent": -0.97,
           "turnoverRate": 0.63
         },
@@ -14052,7 +13997,7 @@
           "high": 10.83,
           "low": 10.41,
           "volume": 3797324,
-          "amount": 4493249093,
+          "amount": 4493249093.24,
           "changePercent": 3.03,
           "turnoverRate": 1.96
         },
@@ -14063,7 +14008,7 @@
           "high": 10.75,
           "low": 10.34,
           "volume": 2430037,
-          "amount": 2849661696,
+          "amount": 2849661696.39,
           "changePercent": -0.66,
           "turnoverRate": 1.25
         },
@@ -14074,7 +14019,7 @@
           "high": 10.54,
           "low": 10.4,
           "volume": 1286572,
-          "amount": 1498818033,
+          "amount": 1498818033.91,
           "changePercent": -0.38,
           "turnoverRate": 0.66
         },
@@ -14085,7 +14030,7 @@
           "high": 10.44,
           "low": 10.35,
           "volume": 883408,
-          "amount": 1023998431,
+          "amount": 1023998431.68,
           "changePercent": -0.48,
           "turnoverRate": 0.46
         },
@@ -14096,7 +14041,7 @@
           "high": 10.4,
           "low": 10.07,
           "volume": 1625317,
-          "amount": 1858071592,
+          "amount": 1858071592.39,
           "changePercent": -2.99,
           "turnoverRate": 0.84
         },
@@ -14107,7 +14052,7 @@
           "high": 10.13,
           "low": 9.93,
           "volume": 1166020,
-          "amount": 1310130629,
+          "amount": 1310130629.11,
           "changePercent": -0.99,
           "turnoverRate": 0.6
         },
@@ -14118,7 +14063,7 @@
           "high": 10.1,
           "low": 9.93,
           "volume": 831078,
-          "amount": 933733854,
+          "amount": 933733854.73,
           "changePercent": 0.9,
           "turnoverRate": 0.43
         },
@@ -14129,7 +14074,7 @@
           "high": 10.18,
           "low": 9.94,
           "volume": 895178,
-          "amount": 1010001963,
+          "amount": 1010001963.81,
           "changePercent": 1.19,
           "turnoverRate": 0.46
         },
@@ -14140,7 +14085,7 @@
           "high": 10.21,
           "low": 10.11,
           "volume": 733169,
-          "amount": 833121339,
+          "amount": 833121339.08,
           "changePercent": -0.49,
           "turnoverRate": 0.38
         },
@@ -14151,7 +14096,7 @@
           "high": 10.25,
           "low": 10.13,
           "volume": 1028488,
-          "amount": 1173316153,
+          "amount": 1173316153.6,
           "changePercent": 0.39,
           "turnoverRate": 0.53
         },
@@ -14162,7 +14107,7 @@
           "high": 10.19,
           "low": 10.1,
           "volume": 975434,
-          "amount": 1108785597,
+          "amount": 1108785597.4,
           "changePercent": 0.1,
           "turnoverRate": 0.5
         },
@@ -14173,7 +14118,7 @@
           "high": 10.29,
           "low": 10.14,
           "volume": 1082559,
-          "amount": 1236992678,
+          "amount": 1236992678.1,
           "changePercent": 0.98,
           "turnoverRate": 0.56
         },
@@ -14184,7 +14129,7 @@
           "high": 10.32,
           "low": 10.16,
           "volume": 1007471,
-          "amount": 1154623369,
+          "amount": 1154623369.68,
           "changePercent": -0.29,
           "turnoverRate": 0.52
         },
@@ -14195,7 +14140,7 @@
           "high": 10.29,
           "low": 10.2,
           "volume": 687109,
-          "amount": 786137963,
+          "amount": 786137963.74,
           "changePercent": -0.2,
           "turnoverRate": 0.35
         },
@@ -14206,7 +14151,7 @@
           "high": 10.49,
           "low": 10.22,
           "volume": 1726269,
-          "amount": 2004270465,
+          "amount": 2004270465.79,
           "changePercent": 2.15,
           "turnoverRate": 0.89
         },
@@ -14217,7 +14162,7 @@
           "high": 10.51,
           "low": 10.38,
           "volume": 964063,
-          "amount": 1123441854,
+          "amount": 1123441854.9,
           "changePercent": 0.1,
           "turnoverRate": 0.5
         },
@@ -14228,7 +14173,7 @@
           "high": 10.74,
           "low": 10.54,
           "volume": 2167807,
-          "amount": 2564600676,
+          "amount": 2564600676.79,
           "changePercent": 1.15,
           "turnoverRate": 1.12
         },
@@ -14239,7 +14184,7 @@
           "high": 10.62,
           "low": 10.51,
           "volume": 967691,
-          "amount": 1138374174,
+          "amount": 1138374174.98,
           "changePercent": -0.57,
           "turnoverRate": 0.5
         },
@@ -14250,7 +14195,7 @@
           "high": 10.66,
           "low": 10.5,
           "volume": 986235,
-          "amount": 1164062448,
+          "amount": 1164062448.23,
           "changePercent": 1.14,
           "turnoverRate": 0.51
         },
@@ -14261,7 +14206,7 @@
           "high": 10.59,
           "low": 10.35,
           "volume": 1343793,
-          "amount": 1565589089,
+          "amount": 1565589089.36,
           "changePercent": -2.73,
           "turnoverRate": 0.69
         },
@@ -14272,7 +14217,7 @@
           "high": 10.45,
           "low": 10.32,
           "volume": 805718,
-          "amount": 934226189,
+          "amount": 934226189.29,
           "changePercent": 0.1,
           "turnoverRate": 0.42
         },
@@ -14283,7 +14228,7 @@
           "high": 10.44,
           "low": 10.31,
           "volume": 802120,
-          "amount": 929225455,
+          "amount": 929225455.3,
           "changePercent": -0.39,
           "turnoverRate": 0.41
         },
@@ -14294,7 +14239,7 @@
           "high": 10.53,
           "low": 10.36,
           "volume": 1016590,
-          "amount": 1186285805,
+          "amount": 1186285805.48,
           "changePercent": 1.16,
           "turnoverRate": 0.52
         },
@@ -14305,7 +14250,7 @@
           "high": 10.43,
           "low": 10.33,
           "volume": 697379,
-          "amount": 808465663,
+          "amount": 808465663.92,
           "changePercent": -0.57,
           "turnoverRate": 0.36
         },
@@ -14316,7 +14261,7 @@
           "high": 10.49,
           "low": 10.37,
           "volume": 714646,
-          "amount": 831437460,
+          "amount": 831437460.3,
           "changePercent": 0.29,
           "turnoverRate": 0.37
         },
@@ -14327,7 +14272,7 @@
           "high": 10.63,
           "low": 10.43,
           "volume": 1659405,
-          "amount": 1953519499,
+          "amount": 1953519499.07,
           "changePercent": 1.06,
           "turnoverRate": 0.86
         },
@@ -14338,7 +14283,7 @@
           "high": 10.66,
           "low": 10.51,
           "volume": 1350837,
-          "amount": 1595698790,
+          "amount": 1595698790.02,
           "changePercent": 1.24,
           "turnoverRate": 0.7
         },
@@ -14349,7 +14294,7 @@
           "high": 10.81,
           "low": 10.63,
           "volume": 1475283,
-          "amount": 1759956630,
+          "amount": 1759956630.34,
           "changePercent": 0.56,
           "turnoverRate": 0.76
         },
@@ -14360,7 +14305,7 @@
           "high": 10.72,
           "low": 10.57,
           "volume": 1000075,
-          "amount": 1183745518,
+          "amount": 1183745518.53,
           "changePercent": -0.56,
           "turnoverRate": 0.52
         },
@@ -14371,7 +14316,7 @@
           "high": 10.69,
           "low": 10.45,
           "volume": 1290012,
-          "amount": 1518383345,
+          "amount": 1518383345.11,
           "changePercent": -0.28,
           "turnoverRate": 0.66
         },
@@ -14382,7 +14327,7 @@
           "high": 10.76,
           "low": 10.57,
           "volume": 1351846,
-          "amount": 1610892096,
+          "amount": 1610892096.25,
           "changePercent": 1.13,
           "turnoverRate": 0.7
         },
@@ -14393,7 +14338,7 @@
           "high": 10.78,
           "low": 10.49,
           "volume": 1475367,
-          "amount": 1747242074,
+          "amount": 1747242074.23,
           "changePercent": -2.33,
           "turnoverRate": 0.76
         },
@@ -14404,7 +14349,7 @@
           "high": 10.56,
           "low": 10.18,
           "volume": 1819597,
-          "amount": 2102923078,
+          "amount": 2102923078.11,
           "changePercent": -2.57,
           "turnoverRate": 0.94
         },
@@ -14415,7 +14360,7 @@
           "high": 10.33,
           "low": 10.15,
           "volume": 1154680,
-          "amount": 1320520977,
+          "amount": 1320520977.59,
           "changePercent": -0.49,
           "turnoverRate": 0.6
         },
@@ -14426,7 +14371,7 @@
           "high": 10.27,
           "low": 10.01,
           "volume": 1085536,
-          "amount": 1234305778,
+          "amount": 1234305778.04,
           "changePercent": 0.59,
           "turnoverRate": 0.56
         },
@@ -14437,7 +14382,7 @@
           "high": 10.32,
           "low": 10.16,
           "volume": 747863,
-          "amount": 858329048,
+          "amount": 858329048.54,
           "changePercent": 0.68,
           "turnoverRate": 0.39
         },
@@ -14448,7 +14393,7 @@
           "high": 10.42,
           "low": 10.19,
           "volume": 1062386,
-          "amount": 1223598996,
+          "amount": 1223598996.56,
           "changePercent": -0.1,
           "turnoverRate": 0.55
         },
@@ -14459,7 +14404,7 @@
           "high": 10.29,
           "low": 10.14,
           "volume": 751483,
-          "amount": 857836086,
+          "amount": 857836086.08,
           "changePercent": -0.97,
           "turnoverRate": 0.39
         },
@@ -14470,7 +14415,7 @@
           "high": 10.25,
           "low": 10.07,
           "volume": 798134,
-          "amount": 905005040,
+          "amount": 905005040.97,
           "changePercent": -0.98,
           "turnoverRate": 0.41
         },
@@ -14481,7 +14426,7 @@
           "high": 10.05,
           "low": 9.87,
           "volume": 934966,
-          "amount": 1044904415,
+          "amount": 1044904415.84,
           "changePercent": -0.99,
           "turnoverRate": 0.48
         },
@@ -14492,7 +14437,7 @@
           "high": 10.19,
           "low": 9.98,
           "volume": 824629,
-          "amount": 934467766,
+          "amount": 934467766.39,
           "changePercent": 1.8,
           "turnoverRate": 0.42
         },
@@ -14503,7 +14448,7 @@
           "high": 10.37,
           "low": 10.15,
           "volume": 1031631,
-          "amount": 1185403653,
+          "amount": 1185403653.43,
           "changePercent": 0.98,
           "turnoverRate": 0.53
         },
@@ -14514,7 +14459,7 @@
           "high": 10.38,
           "low": 10.26,
           "volume": 872964,
-          "amount": 1007689273,
+          "amount": 1007689273.66,
           "changePercent": 0.88,
           "turnoverRate": 0.45
         },
@@ -14525,7 +14470,7 @@
           "high": 10.34,
           "low": 10.21,
           "volume": 689765,
-          "amount": 791230418,
+          "amount": 791230418.64,
           "changePercent": -1.16,
           "turnoverRate": 0.36
         },
@@ -14536,7 +14481,7 @@
           "high": 10.31,
           "low": 10.19,
           "volume": 832029,
-          "amount": 953092179,
+          "amount": 953092179.17,
           "changePercent": -0.29,
           "turnoverRate": 0.43
         },
@@ -14547,7 +14492,7 @@
           "high": 10.24,
           "low": 10.11,
           "volume": 902069,
-          "amount": 1024879174,
+          "amount": 1024879174.22,
           "changePercent": -0.88,
           "turnoverRate": 0.46
         },
@@ -14558,7 +14503,7 @@
           "high": 10.12,
           "low": 9.87,
           "volume": 1347129,
-          "amount": 1504818607,
+          "amount": 1504818607.18,
           "changePercent": -2.37,
           "turnoverRate": 0.69
         },
@@ -14569,7 +14514,7 @@
           "high": 10.19,
           "low": 9.96,
           "volume": 1514920,
-          "amount": 1715172472,
+          "amount": 1715172472.47,
           "changePercent": 2.33,
           "turnoverRate": 0.78
         },
@@ -14580,7 +14525,7 @@
           "high": 10.18,
           "low": 10.01,
           "volume": 944944,
-          "amount": 1069899088,
+          "amount": 1069899088.28,
           "changePercent": 0.2,
           "turnoverRate": 0.49
         },
@@ -14591,7 +14536,7 @@
           "high": 10.34,
           "low": 10.17,
           "volume": 1151935,
-          "amount": 1324270606,
+          "amount": 1324270606.55,
           "changePercent": 1.28,
           "turnoverRate": 0.59
         },
@@ -14602,7 +14547,7 @@
           "high": 10.31,
           "low": 10.12,
           "volume": 843434,
-          "amount": 961193578,
+          "amount": 961193578.9,
           "changePercent": -0.97,
           "turnoverRate": 0.43
         },
@@ -14613,7 +14558,7 @@
           "high": 10.24,
           "low": 10.09,
           "volume": 955603,
-          "amount": 1084793176,
+          "amount": 1084793176.26,
           "changePercent": -0.1,
           "turnoverRate": 0.49
         },
@@ -14624,7 +14569,7 @@
           "high": 10.24,
           "low": 10.1,
           "volume": 1407493,
-          "amount": 1601621979,
+          "amount": 1601621979.76,
           "changePercent": 0.2,
           "turnoverRate": 0.73
         },
@@ -14635,7 +14580,7 @@
           "high": 10.29,
           "low": 10.15,
           "volume": 1026591,
-          "amount": 1174044624,
+          "amount": 1174044624.14,
           "changePercent": 0.49,
           "turnoverRate": 0.53
         },
@@ -14646,7 +14591,7 @@
           "high": 10.26,
           "low": 10.16,
           "volume": 844520,
-          "amount": 963865614,
+          "amount": 963865614.95,
           "changePercent": -0.1,
           "turnoverRate": 0.44
         },
@@ -14657,7 +14602,7 @@
           "high": 10.22,
           "low": 10.13,
           "volume": 988807,
-          "amount": 1125323632,
+          "amount": 1125323632.69,
           "changePercent": 0,
           "turnoverRate": 0.51
         },
@@ -14668,7 +14613,7 @@
           "high": 10.34,
           "low": 10.19,
           "volume": 1358639,
-          "amount": 1560709510,
+          "amount": 1560709510.83,
           "changePercent": 0.78,
           "turnoverRate": 0.7
         },
@@ -14679,7 +14624,7 @@
           "high": 10.34,
           "low": 10.22,
           "volume": 973058,
-          "amount": 1118355996,
+          "amount": 1118355996.56,
           "changePercent": 0.49,
           "turnoverRate": 0.5
         },
@@ -14690,7 +14635,7 @@
           "high": 10.59,
           "low": 10.34,
           "volume": 2061965,
-          "amount": 2413146066,
+          "amount": 2413146066.57,
           "changePercent": 2.22,
           "turnoverRate": 1.06
         },
@@ -14701,7 +14646,7 @@
           "high": 10.75,
           "low": 10.55,
           "volume": 1996610,
-          "amount": 2371071466,
+          "amount": 2371071466.89,
           "changePercent": 0.28,
           "turnoverRate": 1.03
         },
@@ -14712,7 +14657,7 @@
           "high": 10.6,
           "low": 10.47,
           "volume": 1177749,
-          "amount": 1382467174,
+          "amount": 1382467174.27,
           "changePercent": -0.94,
           "turnoverRate": 0.61
         },
@@ -14723,7 +14668,7 @@
           "high": 10.55,
           "low": 10.44,
           "volume": 784396,
-          "amount": 917231443,
+          "amount": 917231443.37,
           "changePercent": -0.48,
           "turnoverRate": 0.4
         },
@@ -14734,7 +14679,7 @@
           "high": 10.5,
           "low": 10.34,
           "volume": 973969,
-          "amount": 1131033823,
+          "amount": 1131033823.93,
           "changePercent": -0.19,
           "turnoverRate": 0.5
         },
@@ -14745,7 +14690,7 @@
           "high": 10.48,
           "low": 10.35,
           "volume": 949956,
-          "amount": 1103548964,
+          "amount": 1103548964.32,
           "changePercent": -0.48,
           "turnoverRate": 0.49
         },
@@ -14756,7 +14701,7 @@
           "high": 10.37,
           "low": 10.25,
           "volume": 917156,
-          "amount": 1055685157,
+          "amount": 1055685157.06,
           "changePercent": -1.16,
           "turnoverRate": 0.47
         },
@@ -14767,7 +14712,7 @@
           "high": 10.39,
           "low": 10.26,
           "volume": 841646,
-          "amount": 970641211,
+          "amount": 970641211.48,
           "changePercent": 0.49,
           "turnoverRate": 0.43
         },
@@ -14778,7 +14723,7 @@
           "high": 10.42,
           "low": 10.25,
           "volume": 977310,
-          "amount": 1130386662,
+          "amount": 1130386662.02,
           "changePercent": 0.97,
           "turnoverRate": 0.5
         },
@@ -14789,7 +14734,7 @@
           "high": 10.47,
           "low": 10.29,
           "volume": 949088,
-          "amount": 1100335054,
+          "amount": 1100335054.08,
           "changePercent": -0.86,
           "turnoverRate": 0.49
         },
@@ -14800,7 +14745,7 @@
           "high": 10.35,
           "low": 10.24,
           "volume": 830457,
-          "amount": 955266366,
+          "amount": 955266366.31,
           "changePercent": -0.19,
           "turnoverRate": 0.43
         },
@@ -14811,7 +14756,7 @@
           "high": 10.34,
           "low": 10.23,
           "volume": 683179,
-          "amount": 785447989,
+          "amount": 785447989.45,
           "changePercent": 0,
           "turnoverRate": 0.35
         },
@@ -14822,7 +14767,7 @@
           "high": 10.46,
           "low": 10.27,
           "volume": 1080645,
-          "amount": 1254892073,
+          "amount": 1254892073.93,
           "changePercent": 1.46,
           "turnoverRate": 0.56
         },
@@ -14833,7 +14778,7 @@
           "high": 10.49,
           "low": 10.39,
           "volume": 877408,
-          "amount": 1021780609,
+          "amount": 1021780609.28,
           "changePercent": -0.29,
           "turnoverRate": 0.45
         },
@@ -14844,7 +14789,7 @@
           "high": 10.48,
           "low": 10.39,
           "volume": 835537,
-          "amount": 973236689,
+          "amount": 973236689.8,
           "changePercent": 0.38,
           "turnoverRate": 0.43
         },
@@ -14855,7 +14800,7 @@
           "high": 10.46,
           "low": 10.34,
           "volume": 663834,
-          "amount": 769261385,
+          "amount": 769261385.33,
           "changePercent": -0.76,
           "turnoverRate": 0.34
         },
@@ -14866,7 +14811,7 @@
           "high": 10.4,
           "low": 10.31,
           "volume": 608975,
-          "amount": 704240463,
+          "amount": 704240463.95,
           "changePercent": 0.19,
           "turnoverRate": 0.31
         },
@@ -14877,7 +14822,7 @@
           "high": 10.66,
           "low": 10.35,
           "volume": 1877318,
-          "amount": 2210904482,
+          "amount": 2210904482.32,
           "changePercent": 2.31,
           "turnoverRate": 0.97
         },
@@ -14888,7 +14833,7 @@
           "high": 10.7,
           "low": 10.57,
           "volume": 1312371,
-          "amount": 1555123173,
+          "amount": 1555123173.93,
           "changePercent": -0.09,
           "turnoverRate": 0.68
         },
@@ -14899,7 +14844,7 @@
           "high": 10.79,
           "low": 10.61,
           "volume": 1722418,
-          "amount": 2057970454,
+          "amount": 2057970454.4,
           "changePercent": 1.22,
           "turnoverRate": 0.89
         },
@@ -14910,7 +14855,7 @@
           "high": 10.46,
           "low": 10.25,
           "volume": 4603612,
-          "amount": 5315522816,
+          "amount": 5315522816.99,
           "changePercent": -4.37,
           "turnoverRate": 2.37
         },
@@ -14921,7 +14866,7 @@
           "high": 10.33,
           "low": 10.27,
           "volume": 1605290,
-          "amount": 1846500421,
+          "amount": 1846500421.28,
           "changePercent": -0.1,
           "turnoverRate": 0.83
         },
@@ -14932,7 +14877,7 @@
           "high": 10.32,
           "low": 10.25,
           "volume": 1362455,
-          "amount": 1566452160,
+          "amount": 1566452160.69,
           "changePercent": 0.29,
           "turnoverRate": 0.7
         },
@@ -14943,7 +14888,7 @@
           "high": 10.4,
           "low": 10.28,
           "volume": 1101157,
-          "amount": 1268849139,
+          "amount": 1268849139.57,
           "changePercent": -0.29,
           "turnoverRate": 0.57
         },
@@ -14954,7 +14899,7 @@
           "high": 10.31,
           "low": 10.18,
           "volume": 1376389,
-          "amount": 1576151833,
+          "amount": 1576151833.21,
           "changePercent": -0.68,
           "turnoverRate": 0.71
         },
@@ -14965,7 +14910,7 @@
           "high": 10.23,
           "low": 10.13,
           "volume": 1164577,
-          "amount": 1325564001,
+          "amount": 1325564001.84,
           "changePercent": -0.39,
           "turnoverRate": 0.6
         },
@@ -14976,7 +14921,7 @@
           "high": 10.22,
           "low": 10.15,
           "volume": 735609,
-          "amount": 839142044,
+          "amount": 839142044.46,
           "changePercent": 0.49,
           "turnoverRate": 0.38
         },
@@ -14987,7 +14932,7 @@
           "high": 10.22,
           "low": 10.16,
           "volume": 740863,
-          "amount": 843536936,
+          "amount": 843536936.19,
           "changePercent": -0.49,
           "turnoverRate": 0.38
         },
@@ -14998,7 +14943,7 @@
           "high": 10.2,
           "low": 10.14,
           "volume": 553349,
-          "amount": 629863382,
+          "amount": 629863382.77,
           "changePercent": 0.1,
           "turnoverRate": 0.29
         },
@@ -15009,7 +14954,7 @@
           "high": 10.19,
           "low": 10.13,
           "volume": 644946,
-          "amount": 732420873,
+          "amount": 732420873.55,
           "changePercent": -0.39,
           "turnoverRate": 0.33
         },
@@ -15020,7 +14965,7 @@
           "high": 10.17,
           "low": 10.05,
           "volume": 1116126,
-          "amount": 1262598263,
+          "amount": 1262598263.31,
           "changePercent": -0.89,
           "turnoverRate": 0.58
         },
@@ -15031,7 +14976,7 @@
           "high": 10.09,
           "low": 10.01,
           "volume": 681470,
-          "amount": 767424131,
+          "amount": 767424131.4,
           "changePercent": 0.1,
           "turnoverRate": 0.35
         },
@@ -15042,7 +14987,7 @@
           "high": 10.2,
           "low": 10.04,
           "volume": 932642,
-          "amount": 1058747240,
+          "amount": 1058747240.7,
           "changePercent": 0.99,
           "turnoverRate": 0.48
         },
@@ -15053,7 +14998,7 @@
           "high": 10.18,
           "low": 10.09,
           "volume": 643914,
-          "amount": 730375807,
+          "amount": 730375807.93,
           "changePercent": -0.3,
           "turnoverRate": 0.33
         },
@@ -15064,7 +15009,7 @@
           "high": 9.84,
           "low": 9.27,
           "volume": 2545560,
-          "amount": 2751055412,
+          "amount": 2751055412.06,
           "changePercent": -6.32,
           "turnoverRate": 1.31
         },
@@ -15075,7 +15020,7 @@
           "high": 9.64,
           "low": 9.45,
           "volume": 1463988,
-          "amount": 1576590039,
+          "amount": 1576590039.86,
           "changePercent": 1.26,
           "turnoverRate": 0.75
         },
@@ -15086,7 +15031,7 @@
           "high": 9.62,
           "low": 9.45,
           "volume": 1064394,
-          "amount": 1145238957,
+          "amount": 1145238957.67,
           "changePercent": -0.21,
           "turnoverRate": 0.55
         },
@@ -15097,7 +15042,7 @@
           "high": 9.72,
           "low": 9.61,
           "volume": 866548,
-          "amount": 943352301,
+          "amount": 943352301.94,
           "changePercent": 1.04,
           "turnoverRate": 0.45
         },
@@ -15108,7 +15053,7 @@
           "high": 9.69,
           "low": 9.62,
           "volume": 583879,
-          "amount": 634311779,
+          "amount": 634311779.86,
           "changePercent": -0.1,
           "turnoverRate": 0.3
         },
@@ -15119,7 +15064,7 @@
           "high": 9.83,
           "low": 9.71,
           "volume": 785993,
-          "amount": 862557143,
+          "amount": 862557143.66,
           "changePercent": 0.41,
           "turnoverRate": 0.41
         },
@@ -15130,7 +15075,7 @@
           "high": 9.76,
           "low": 9.69,
           "volume": 722754,
-          "amount": 790139077,
+          "amount": 790139077.1,
           "changePercent": 0.21,
           "turnoverRate": 0.37
         },
@@ -15141,7 +15086,7 @@
           "high": 9.8,
           "low": 9.7,
           "volume": 842822,
-          "amount": 923316062,
+          "amount": 923316062.54,
           "changePercent": 0.51,
           "turnoverRate": 0.43
         },
@@ -15152,7 +15097,7 @@
           "high": 9.87,
           "low": 9.72,
           "volume": 823919,
-          "amount": 907597513,
+          "amount": 907597513.1,
           "changePercent": 0.61,
           "turnoverRate": 0.42
         },
@@ -15163,7 +15108,7 @@
           "high": 9.98,
           "low": 9.82,
           "volume": 727098,
-          "amount": 810031605,
+          "amount": 810031605.1,
           "changePercent": 1.22,
           "turnoverRate": 0.37
         },
@@ -15174,7 +15119,7 @@
           "high": 9.92,
           "low": 9.76,
           "volume": 1114184,
-          "amount": 1230804536,
+          "amount": 1230804536.03,
           "changePercent": -1.6,
           "turnoverRate": 0.57
         },
@@ -15185,7 +15130,7 @@
           "high": 9.85,
           "low": 9.77,
           "volume": 831129,
-          "amount": 915967678,
+          "amount": 915967678.28,
           "changePercent": 0.2,
           "turnoverRate": 0.43
         },
@@ -15196,7 +15141,7 @@
           "high": 9.84,
           "low": 9.76,
           "volume": 586383,
-          "amount": 645842400,
+          "amount": 645842400.13,
           "changePercent": -0.31,
           "turnoverRate": 0.3
         },
@@ -15207,7 +15152,7 @@
           "high": 9.85,
           "low": 9.78,
           "volume": 689256,
-          "amount": 760348555,
+          "amount": 760348555.36,
           "changePercent": 0.2,
           "turnoverRate": 0.36
         },
@@ -15218,7 +15163,7 @@
           "high": 9.84,
           "low": 9.78,
           "volume": 637547,
-          "amount": 702315255,
+          "amount": 702315255.47,
           "changePercent": -0.2,
           "turnoverRate": 0.33
         },
@@ -15229,7 +15174,7 @@
           "high": 9.83,
           "low": 9.75,
           "volume": 642018,
-          "amount": 706520175,
+          "amount": 706520175.92,
           "changePercent": -0.1,
           "turnoverRate": 0.33
         },
@@ -15240,7 +15185,7 @@
           "high": 9.81,
           "low": 9.74,
           "volume": 649045,
-          "amount": 712792543,
+          "amount": 712792543.41,
           "changePercent": -0.2,
           "turnoverRate": 0.33
         },
@@ -15251,7 +15196,7 @@
           "high": 9.76,
           "low": 9.68,
           "volume": 869835,
-          "amount": 949911030,
+          "amount": 949911030.4,
           "changePercent": -0.72,
           "turnoverRate": 0.45
         },
@@ -15262,7 +15207,7 @@
           "high": 9.79,
           "low": 9.68,
           "volume": 854671,
-          "amount": 935212114,
+          "amount": 935212114.49,
           "changePercent": 0.52,
           "turnoverRate": 0.44
         },
@@ -15273,7 +15218,7 @@
           "high": 9.83,
           "low": 9.76,
           "volume": 1126270,
-          "amount": 1240098147,
+          "amount": 1240098147.39,
           "changePercent": 0.72,
           "turnoverRate": 0.58
         },
@@ -15284,7 +15229,7 @@
           "high": 9.87,
           "low": 9.78,
           "volume": 1056614,
-          "amount": 1167913497,
+          "amount": 1167913497.88,
           "changePercent": 0.51,
           "turnoverRate": 0.54
         },
@@ -15295,7 +15240,7 @@
           "high": 9.96,
           "low": 9.85,
           "volume": 999897,
-          "amount": 1113688152,
+          "amount": 1113688152.8,
           "changePercent": 0.71,
           "turnoverRate": 0.52
         },
@@ -15306,7 +15251,7 @@
           "high": 10.01,
           "low": 9.92,
           "volume": 895605,
-          "amount": 1000478411,
+          "amount": 1000478411.18,
           "changePercent": 0.1,
           "turnoverRate": 0.46
         },
@@ -15317,7 +15262,7 @@
           "high": 10.12,
           "low": 9.94,
           "volume": 1261031,
-          "amount": 1420501315,
+          "amount": 1420501315.06,
           "changePercent": 1.31,
           "turnoverRate": 0.65
         },
@@ -15328,7 +15273,7 @@
           "high": 10.26,
           "low": 10.04,
           "volume": 1683514,
-          "amount": 1912995432,
+          "amount": 1912995432.64,
           "changePercent": 1.39,
           "turnoverRate": 0.87
         },
@@ -15339,7 +15284,7 @@
           "high": 10.29,
           "low": 10.17,
           "volume": 1035460,
-          "amount": 1183732832,
+          "amount": 1183732832.12,
           "changePercent": -0.39,
           "turnoverRate": 0.53
         },
@@ -15350,7 +15295,7 @@
           "high": 10.22,
           "low": 10.1,
           "volume": 914744,
-          "amount": 1039223622,
+          "amount": 1039223622.85,
           "changePercent": -0.1,
           "turnoverRate": 0.47
         },
@@ -15361,7 +15306,7 @@
           "high": 10.26,
           "low": 10.15,
           "volume": 831391,
-          "amount": 949883545,
+          "amount": 949883545.33,
           "changePercent": -0.1,
           "turnoverRate": 0.43
         },
@@ -15372,7 +15317,7 @@
           "high": 10.26,
           "low": 10.16,
           "volume": 643635,
-          "amount": 734455265,
+          "amount": 734455265.82,
           "changePercent": 0.2,
           "turnoverRate": 0.33
         },
@@ -15383,7 +15328,7 @@
           "high": 10.38,
           "low": 10.18,
           "volume": 1328278,
-          "amount": 1528350367,
+          "amount": 1528350367.92,
           "changePercent": 0.88,
           "turnoverRate": 0.68
         },
@@ -15394,7 +15339,7 @@
           "high": 10.35,
           "low": 10.23,
           "volume": 1002968,
-          "amount": 1155265063,
+          "amount": 1155265063.51,
           "changePercent": 0.68,
           "turnoverRate": 0.52
         },
@@ -15405,7 +15350,7 @@
           "high": 10.39,
           "low": 10.22,
           "volume": 962643,
-          "amount": 1108636100,
+          "amount": 1108636100.57,
           "changePercent": -0.87,
           "turnoverRate": 0.5
         },
@@ -15416,7 +15361,7 @@
           "high": 10.29,
           "low": 10.19,
           "volume": 699159,
-          "amount": 800495684,
+          "amount": 800495684.57,
           "changePercent": -0.39,
           "turnoverRate": 0.36
         },
@@ -15427,7 +15372,7 @@
           "high": 10.33,
           "low": 10.21,
           "volume": 801915,
-          "amount": 921912281,
+          "amount": 921912281.33,
           "changePercent": 0.69,
           "turnoverRate": 0.41
         },
@@ -15438,7 +15383,7 @@
           "high": 10.34,
           "low": 10.23,
           "volume": 658179,
-          "amount": 757571318,
+          "amount": 757571318.99,
           "changePercent": 0.39,
           "turnoverRate": 0.34
         },
@@ -15449,7 +15394,7 @@
           "high": 10.34,
           "low": 10.24,
           "volume": 919807,
-          "amount": 1056726384,
+          "amount": 1056726384.22,
           "changePercent": -0.68,
           "turnoverRate": 0.47
         },
@@ -15460,7 +15405,7 @@
           "high": 10.37,
           "low": 10.23,
           "volume": 1130849,
-          "amount": 1303433716,
+          "amount": 1303433716.38,
           "changePercent": 0.98,
           "turnoverRate": 0.58
         },
@@ -15471,7 +15416,7 @@
           "high": 10.7,
           "low": 10.32,
           "volume": 2192480,
-          "amount": 2580962600,
+          "amount": 2580962600.64,
           "changePercent": 2.42,
           "turnoverRate": 1.13
         },
@@ -15482,7 +15427,7 @@
           "high": 10.67,
           "low": 10.57,
           "volume": 1167960,
-          "amount": 1383019682,
+          "amount": 1383019682.25,
           "changePercent": 0.28,
           "turnoverRate": 0.6
         },
@@ -15493,7 +15438,7 @@
           "high": 10.7,
           "low": 10.45,
           "volume": 1166803,
-          "amount": 1369212336,
+          "amount": 1369212336.43,
           "changePercent": -1.6,
           "turnoverRate": 0.6
         },
@@ -15504,7 +15449,7 @@
           "high": 10.58,
           "low": 10.47,
           "volume": 682353,
-          "amount": 799900023,
+          "amount": 799900023.53,
           "changePercent": 0.29,
           "turnoverRate": 0.35
         },
@@ -15515,7 +15460,7 @@
           "high": 10.54,
           "low": 10.44,
           "volume": 773255,
-          "amount": 905092604,
+          "amount": 905092604.93,
           "changePercent": 0.1,
           "turnoverRate": 0.4
         },
@@ -15526,7 +15471,7 @@
           "high": 10.68,
           "low": 10.5,
           "volume": 1428132,
-          "amount": 1689018780,
+          "amount": 1689018780.13,
           "changePercent": 0.95,
           "turnoverRate": 0.74
         },
@@ -15537,7 +15482,7 @@
           "high": 10.72,
           "low": 10.58,
           "volume": 1094667,
-          "amount": 1298656315,
+          "amount": 1298656315.35,
           "changePercent": 0.38,
           "turnoverRate": 0.56
         },
@@ -15548,7 +15493,7 @@
           "high": 10.86,
           "low": 10.68,
           "volume": 1290220,
-          "amount": 1500287176,
+          "amount": 1500287176.22,
           "changePercent": 1.88,
           "turnoverRate": 0.66
         },
@@ -15559,7 +15504,7 @@
           "high": 10.9,
           "low": 10.72,
           "volume": 1095494,
-          "amount": 1272773100,
+          "amount": 1272773100.57,
           "changePercent": -0.92,
           "turnoverRate": 0.56
         },
@@ -15570,7 +15515,7 @@
           "high": 10.95,
           "low": 10.69,
           "volume": 1174438,
-          "amount": 1371041708,
+          "amount": 1371041708.41,
           "changePercent": 1.96,
           "turnoverRate": 0.61
         },
@@ -15581,7 +15526,7 @@
           "high": 11.04,
           "low": 10.87,
           "volume": 890027,
-          "amount": 1048960748,
+          "amount": 1048960748.8,
           "changePercent": -0.27,
           "turnoverRate": 0.46
         },
@@ -15592,7 +15537,7 @@
           "high": 10.97,
           "low": 10.82,
           "volume": 683521,
-          "amount": 802908097,
+          "amount": 802908097.73,
           "changePercent": 0.09,
           "turnoverRate": 0.35
         },
@@ -15603,7 +15548,7 @@
           "high": 10.94,
           "low": 10.81,
           "volume": 832247,
-          "amount": 974127330,
+          "amount": 974127330.84,
           "changePercent": -0.64,
           "turnoverRate": 0.43
         },
@@ -15625,7 +15570,7 @@
           "high": 11.13,
           "low": 10.83,
           "volume": 1389170,
-          "amount": 1646476917,
+          "amount": 1646476917.07,
           "changePercent": 0.82,
           "turnoverRate": 0.72
         },
@@ -15636,7 +15581,7 @@
           "high": 11.17,
           "low": 11,
           "volume": 1308525,
-          "amount": 1560621893,
+          "amount": 1560621893.02,
           "changePercent": 0,
           "turnoverRate": 0.67
         },
@@ -15647,7 +15592,7 @@
           "high": 11.24,
           "low": 10.99,
           "volume": 1675116,
-          "amount": 2007989726,
+          "amount": 2007989726.91,
           "changePercent": 1.17,
           "turnoverRate": 0.86
         },
@@ -15658,7 +15603,7 @@
           "high": 11.64,
           "low": 11.17,
           "volume": 2174578,
-          "amount": 2672207528,
+          "amount": 2672207528.88,
           "changePercent": 3.12,
           "turnoverRate": 1.12
         },
@@ -15669,7 +15614,7 @@
           "high": 11.74,
           "low": 11.29,
           "volume": 2377600,
-          "amount": 2937865058,
+          "amount": 2937865058.47,
           "changePercent": -1.82,
           "turnoverRate": 1.23
         },
@@ -15680,7 +15625,7 @@
           "high": 11.33,
           "low": 11.12,
           "volume": 1504820,
-          "amount": 1812492376,
+          "amount": 1812492376.93,
           "changePercent": -1.14,
           "turnoverRate": 0.78
         },
@@ -15691,7 +15636,7 @@
           "high": 11.49,
           "low": 11.22,
           "volume": 1354341,
-          "amount": 1653806750,
+          "amount": 1653806750.47,
           "changePercent": 2.05,
           "turnoverRate": 0.7
         },
@@ -15702,7 +15647,7 @@
           "high": 11.57,
           "low": 11.39,
           "volume": 1200412,
-          "amount": 1481842212,
+          "amount": 1481842212.5,
           "changePercent": 0.17,
           "turnoverRate": 0.62
         },
@@ -15713,7 +15658,7 @@
           "high": 11.58,
           "low": 11.44,
           "volume": 794086,
-          "amount": 980546007,
+          "amount": 980546007.28,
           "changePercent": 0.26,
           "turnoverRate": 0.41
         },
@@ -15724,7 +15669,7 @@
           "high": 11.88,
           "low": 11.46,
           "volume": 1775333,
-          "amount": 2224874055,
+          "amount": 2224874055.62,
           "changePercent": 2.17,
           "turnoverRate": 0.91
         },
@@ -15735,7 +15680,7 @@
           "high": 11.98,
           "low": 11.76,
           "volume": 1495407,
-          "amount": 1901755851,
+          "amount": 1901755851.27,
           "changePercent": 1.53,
           "turnoverRate": 0.77
         },
@@ -15746,7 +15691,7 @@
           "high": 12,
           "low": 11.81,
           "volume": 1090986,
-          "amount": 1387093602,
+          "amount": 1387093602.06,
           "changePercent": -0.75,
           "turnoverRate": 0.56
         },
@@ -15757,7 +15702,7 @@
           "high": 12.06,
           "low": 11.82,
           "volume": 1205963,
-          "amount": 1542699034,
+          "amount": 1542699034.65,
           "changePercent": 1.27,
           "turnoverRate": 0.62
         },
@@ -15768,7 +15713,7 @@
           "high": 12.49,
           "low": 11.95,
           "volume": 2481416,
-          "amount": 3249454028,
+          "amount": 3249454028.73,
           "changePercent": 2.83,
           "turnoverRate": 1.28
         },
@@ -15779,7 +15724,7 @@
           "high": 12.46,
           "low": 12.05,
           "volume": 2443744,
-          "amount": 3200219566,
+          "amount": 3200219566.16,
           "changePercent": -2.19,
           "turnoverRate": 1.26
         },
@@ -15790,7 +15735,7 @@
           "high": 12.33,
           "low": 12.02,
           "volume": 1872896,
-          "amount": 2440924105,
+          "amount": 2440924105.22,
           "changePercent": 0.58,
           "turnoverRate": 0.97
         },
@@ -15801,7 +15746,7 @@
           "high": 12.2,
           "low": 11.87,
           "volume": 1810531,
-          "amount": 2322277284,
+          "amount": 2322277284.93,
           "changePercent": -2.06,
           "turnoverRate": 0.93
         },
@@ -15812,7 +15757,7 @@
           "high": 11.92,
           "low": 11.66,
           "volume": 1927864,
-          "amount": 2424983973,
+          "amount": 2424983973.27,
           "changePercent": -0.76,
           "turnoverRate": 0.99
         },
@@ -15823,7 +15768,7 @@
           "high": 11.86,
           "low": 11.7,
           "volume": 944641,
-          "amount": 1189666226,
+          "amount": 1189666226.65,
           "changePercent": -0.42,
           "turnoverRate": 0.49
         },
@@ -15834,7 +15779,7 @@
           "high": 11.91,
           "low": 11.76,
           "volume": 1241206,
-          "amount": 1574176824,
+          "amount": 1574176824.24,
           "changePercent": 0.94,
           "turnoverRate": 0.64
         },
@@ -15845,7 +15790,7 @@
           "high": 11.87,
           "low": 11.71,
           "volume": 1079027,
-          "amount": 1360155718,
+          "amount": 1360155718.72,
           "changePercent": -0.76,
           "turnoverRate": 0.56
         },
@@ -15856,7 +15801,7 @@
           "high": 11.76,
           "low": 11.48,
           "volume": 1935229,
-          "amount": 2408337285,
+          "amount": 2408337285.96,
           "changePercent": -1.02,
           "turnoverRate": 1
         },
@@ -15867,7 +15812,7 @@
           "high": 11.79,
           "low": 11.61,
           "volume": 1370520,
-          "amount": 1719158802,
+          "amount": 1719158802.83,
           "changePercent": 0.34,
           "turnoverRate": 0.71
         },
@@ -15878,7 +15823,7 @@
           "high": 11.69,
           "low": 11.49,
           "volume": 1959351,
-          "amount": 2426175235,
+          "amount": 2426175235.74,
           "changePercent": -1.54,
           "turnoverRate": 1.01
         },
@@ -15900,7 +15845,7 @@
           "high": 11.69,
           "low": 11.48,
           "volume": 1238243,
-          "amount": 1541317046,
+          "amount": 1541317046.96,
           "changePercent": 0.96,
           "turnoverRate": 0.64
         },
@@ -15911,7 +15856,7 @@
           "high": 11.67,
           "low": 11.5,
           "volume": 1012818,
-          "amount": 1255113972,
+          "amount": 1255113972.39,
           "changePercent": -1.03,
           "turnoverRate": 0.52
         },
@@ -15922,7 +15867,7 @@
           "high": 11.8,
           "low": 11.5,
           "volume": 1715164,
-          "amount": 2149934404,
+          "amount": 2149934404.53,
           "changePercent": 1.3,
           "turnoverRate": 0.88
         },
@@ -15933,7 +15878,7 @@
           "high": 11.71,
           "low": 11.38,
           "volume": 1690081,
-          "amount": 2079630602,
+          "amount": 2079630602.38,
           "changePercent": -2.23,
           "turnoverRate": 0.87
         },
@@ -15944,7 +15889,7 @@
           "high": 11.49,
           "low": 11.31,
           "volume": 1012187,
-          "amount": 1240239179,
+          "amount": 1240239179.62,
           "changePercent": 0.44,
           "turnoverRate": 0.52
         },
@@ -15955,7 +15900,7 @@
           "high": 11.54,
           "low": 11.37,
           "volume": 1032690,
-          "amount": 1271376406,
+          "amount": 1271376406.58,
           "changePercent": 0.17,
           "turnoverRate": 0.53
         },
@@ -15966,7 +15911,7 @@
           "high": 11.66,
           "low": 11.44,
           "volume": 1132078,
-          "amount": 1405152349,
+          "amount": 1405152349.43,
           "changePercent": 1.48,
           "turnoverRate": 0.58
         },
@@ -15977,7 +15922,7 @@
           "high": 11.68,
           "low": 11.56,
           "volume": 690448,
-          "amount": 859684675,
+          "amount": 859684675.49,
           "changePercent": -0.09,
           "turnoverRate": 0.36
         },
@@ -15988,7 +15933,7 @@
           "high": 11.69,
           "low": 11.55,
           "volume": 722053,
-          "amount": 900760012,
+          "amount": 900760012.96,
           "changePercent": 0.09,
           "turnoverRate": 0.37
         },
@@ -15999,7 +15944,7 @@
           "high": 11.69,
           "low": 11.55,
           "volume": 829796,
-          "amount": 1032586758,
+          "amount": 1032586758.9,
           "changePercent": -0.6,
           "turnoverRate": 0.43
         },
@@ -16010,7 +15955,7 @@
           "high": 11.58,
           "low": 11.43,
           "volume": 934353,
-          "amount": 1150305112,
+          "amount": 1150305112.61,
           "changePercent": -0.87,
           "turnoverRate": 0.48
         },
@@ -16021,7 +15966,7 @@
           "high": 11.56,
           "low": 11.46,
           "volume": 680056,
-          "amount": 839635630,
+          "amount": 839635630.05,
           "changePercent": 0.26,
           "turnoverRate": 0.35
         },
@@ -16032,7 +15977,7 @@
           "high": 11.56,
           "low": 11.39,
           "volume": 1119813,
-          "amount": 1376777908,
+          "amount": 1376777908.92,
           "changePercent": -0.61,
           "turnoverRate": 0.58
         },
@@ -16043,7 +15988,7 @@
           "high": 11.5,
           "low": 11.35,
           "volume": 1241041,
-          "amount": 1523447931,
+          "amount": 1523447931.74,
           "changePercent": -0.53,
           "turnoverRate": 0.64
         },
@@ -16054,7 +15999,7 @@
           "high": 11.39,
           "low": 11.1,
           "volume": 1948503,
-          "amount": 2344073499,
+          "amount": 2344073499.27,
           "changePercent": -1.06,
           "turnoverRate": 1
         },
@@ -16065,7 +16010,7 @@
           "high": 11.31,
           "low": 11.19,
           "volume": 1239058,
-          "amount": 1496527038,
+          "amount": 1496527038.59,
           "changePercent": 0,
           "turnoverRate": 0.64
         },
@@ -16076,7 +16021,7 @@
           "high": 11.28,
           "low": 11.18,
           "volume": 892860,
-          "amount": 1077380172,
+          "amount": 1077380172.82,
           "changePercent": -0.18,
           "turnoverRate": 0.46
         },
@@ -16087,7 +16032,7 @@
           "high": 11.28,
           "low": 11.14,
           "volume": 1048739,
-          "amount": 1265435773,
+          "amount": 1265435773.22,
           "changePercent": 0.09,
           "turnoverRate": 0.54
         },
@@ -16098,7 +16043,7 @@
           "high": 11.35,
           "low": 11.19,
           "volume": 1217418,
-          "amount": 1477053291,
+          "amount": 1477053291.9,
           "changePercent": 0.71,
           "turnoverRate": 0.63
         },
@@ -16109,7 +16054,7 @@
           "high": 11.33,
           "low": 11.14,
           "volume": 1644260,
-          "amount": 1979461310,
+          "amount": 1979461310.91,
           "changePercent": -0.8,
           "turnoverRate": 0.85
         },
@@ -16120,7 +16065,7 @@
           "high": 11.69,
           "low": 11.26,
           "volume": 3045088,
-          "amount": 3761289075,
+          "amount": 3761289075.87,
           "changePercent": 3.48,
           "turnoverRate": 1.57
         },
@@ -16131,7 +16076,7 @@
           "high": 11.66,
           "low": 11.46,
           "volume": 1383599,
-          "amount": 1709560922,
+          "amount": 1709560922.86,
           "changePercent": -0.78,
           "turnoverRate": 0.71
         },
@@ -16142,7 +16087,7 @@
           "high": 11.52,
           "low": 11.21,
           "volume": 1860050,
-          "amount": 2268070720,
+          "amount": 2268070720.55,
           "changePercent": -2.6,
           "turnoverRate": 0.96
         },
@@ -16153,7 +16098,7 @@
           "high": 11.3,
           "low": 11.13,
           "volume": 1653588,
-          "amount": 1991723373,
+          "amount": 1991723373.76,
           "changePercent": 0.18,
           "turnoverRate": 0.85
         },
@@ -16164,7 +16109,7 @@
           "high": 11.38,
           "low": 11.19,
           "volume": 1805126,
-          "amount": 2186232853,
+          "amount": 2186232853.05,
           "changePercent": -0.27,
           "turnoverRate": 0.93
         },
@@ -16175,7 +16120,7 @@
           "high": 11.21,
           "low": 11.01,
           "volume": 1858459,
-          "amount": 2214306331,
+          "amount": 2214306331.71,
           "changePercent": -1.43,
           "turnoverRate": 0.96
         },
@@ -16186,7 +16131,7 @@
           "high": 11.15,
           "low": 11,
           "volume": 1492716,
-          "amount": 1780010208,
+          "amount": 1780010208.88,
           "changePercent": 0.81,
           "turnoverRate": 0.77
         },
@@ -16197,7 +16142,7 @@
           "high": 11.17,
           "low": 10.9,
           "volume": 1367232,
-          "amount": 1619322977,
+          "amount": 1619322977.46,
           "changePercent": -2.06,
           "turnoverRate": 0.7
         },
@@ -16208,7 +16153,7 @@
           "high": 10.93,
           "low": 10.76,
           "volume": 1295300,
-          "amount": 1513956779,
+          "amount": 1513956779.44,
           "changePercent": -0.09,
           "turnoverRate": 0.67
         },
@@ -16219,7 +16164,7 @@
           "high": 10.9,
           "low": 10.79,
           "volume": 819662,
-          "amount": 957547462,
+          "amount": 957547462.67,
           "changePercent": -0.18,
           "turnoverRate": 0.42
         },
@@ -16230,7 +16175,7 @@
           "high": 10.94,
           "low": 10.83,
           "volume": 924431,
-          "amount": 1083054608,
+          "amount": 1083054608.28,
           "changePercent": -0.18,
           "turnoverRate": 0.48
         },
@@ -16241,7 +16186,7 @@
           "high": 10.94,
           "low": 10.84,
           "volume": 860539,
-          "amount": 1009279728,
+          "amount": 1009279728.78,
           "changePercent": 0.46,
           "turnoverRate": 0.44
         },
@@ -16252,7 +16197,7 @@
           "high": 10.95,
           "low": 10.87,
           "volume": 792668,
-          "amount": 932170200,
+          "amount": 932170200.65,
           "changePercent": 0.18,
           "turnoverRate": 0.41
         },
@@ -16263,7 +16208,7 @@
           "high": 11.01,
           "low": 10.87,
           "volume": 963932,
-          "amount": 1134234366,
+          "amount": 1134234366.9,
           "changePercent": 0.73,
           "turnoverRate": 0.5
         },
@@ -16274,7 +16219,7 @@
           "high": 11.04,
           "low": 10.86,
           "volume": 940385,
-          "amount": 1107449056,
+          "amount": 1107449056.76,
           "changePercent": -1.18,
           "turnoverRate": 0.48
         },
@@ -16285,7 +16230,7 @@
           "high": 10.88,
           "low": 10.79,
           "volume": 840387,
-          "amount": 980347616,
+          "amount": 980347616.84,
           "changePercent": -0.64,
           "turnoverRate": 0.43
         },
@@ -16296,7 +16241,7 @@
           "high": 10.87,
           "low": 10.77,
           "volume": 708048,
-          "amount": 825169463,
+          "amount": 825169463.93,
           "changePercent": -0.09,
           "turnoverRate": 0.36
         },
@@ -16307,7 +16252,7 @@
           "high": 10.83,
           "low": 10.74,
           "volume": 771129,
-          "amount": 896750270,
+          "amount": 896750270.44,
           "changePercent": 0,
           "turnoverRate": 0.4
         },
@@ -16318,7 +16263,7 @@
           "high": 10.82,
           "low": 10.54,
           "volume": 1386160,
-          "amount": 1594827200,
+          "amount": 1594827200.16,
           "changePercent": -2.13,
           "turnoverRate": 0.71
         },
@@ -16329,7 +16274,7 @@
           "high": 10.67,
           "low": 10.53,
           "volume": 834651,
-          "amount": 955004096,
+          "amount": 955004096.91,
           "changePercent": 0.38,
           "turnoverRate": 0.43
         },
@@ -16340,7 +16285,7 @@
           "high": 10.63,
           "low": 10.53,
           "volume": 596402,
-          "amount": 680158438,
+          "amount": 680158438.95,
           "changePercent": -0.66,
           "turnoverRate": 0.31
         },
@@ -16351,7 +16296,7 @@
           "high": 10.74,
           "low": 10.48,
           "volume": 1341430,
-          "amount": 1543271184,
+          "amount": 1543271184.51,
           "changePercent": 1.33,
           "turnoverRate": 0.69
         },
@@ -16362,7 +16307,7 @@
           "high": 10.78,
           "low": 10.59,
           "volume": 1139583,
-          "amount": 1310214181,
+          "amount": 1310214181.06,
           "changePercent": -0.56,
           "turnoverRate": 0.59
         },
@@ -16373,7 +16318,7 @@
           "high": 10.63,
           "low": 10.52,
           "volume": 773276,
-          "amount": 881943147,
+          "amount": 881943147.97,
           "changePercent": -0.56,
           "turnoverRate": 0.4
         },
@@ -16384,7 +16329,7 @@
           "high": 10.6,
           "low": 10.48,
           "volume": 753239,
-          "amount": 856917687,
+          "amount": 856917687.88,
           "changePercent": 0,
           "turnoverRate": 0.39
         },
@@ -16395,7 +16340,7 @@
           "high": 10.64,
           "low": 10.43,
           "volume": 1176012,
-          "amount": 1334456973,
+          "amount": 1334456973.74,
           "changePercent": -0.28,
           "turnoverRate": 0.61
         },
@@ -16406,7 +16351,7 @@
           "high": 10.53,
           "low": 10.45,
           "volume": 832479,
-          "amount": 942224081,
+          "amount": 942224081.28,
           "changePercent": -0.28,
           "turnoverRate": 0.43
         },
@@ -16417,7 +16362,7 @@
           "high": 10.57,
           "low": 10.43,
           "volume": 1047469,
-          "amount": 1187061682,
+          "amount": 1187061682.96,
           "changePercent": 0.57,
           "turnoverRate": 0.54
         },
@@ -16428,7 +16373,7 @@
           "high": 10.65,
           "low": 10.52,
           "volume": 1087948,
-          "amount": 1244213512,
+          "amount": 1244213512.59,
           "changePercent": 0.28,
           "turnoverRate": 0.56
         },
@@ -16439,7 +16384,7 @@
           "high": 10.62,
           "low": 10.44,
           "volume": 1168802,
-          "amount": 1328180363,
+          "amount": 1328180363.51,
           "changePercent": -0.28,
           "turnoverRate": 0.6
         },
@@ -16450,7 +16395,7 @@
           "high": 10.76,
           "low": 10.52,
           "volume": 1843428,
-          "amount": 2124120304,
+          "amount": 2124120304.48,
           "changePercent": 1.61,
           "turnoverRate": 0.95
         },
@@ -16461,7 +16406,7 @@
           "high": 10.81,
           "low": 10.65,
           "volume": 1271061,
-          "amount": 1443458104,
+          "amount": 1443458104.69,
           "changePercent": 0.56,
           "turnoverRate": 0.65
         },
@@ -16472,7 +16417,7 @@
           "high": 10.94,
           "low": 10.75,
           "volume": 1261937,
-          "amount": 1447841584,
+          "amount": 1447841584.81,
           "changePercent": 1.3,
           "turnoverRate": 0.65
         },
@@ -16483,7 +16428,7 @@
           "high": 10.97,
           "low": 10.77,
           "volume": 1039666,
-          "amount": 1193518554,
+          "amount": 1193518554.56,
           "changePercent": -1.28,
           "turnoverRate": 0.54
         },
@@ -16494,7 +16439,7 @@
           "high": 10.84,
           "low": 10.66,
           "volume": 952641,
-          "amount": 1081829699,
+          "amount": 1081829699.98,
           "changePercent": 0.19,
           "turnoverRate": 0.49
         },
@@ -16505,7 +16450,7 @@
           "high": 10.86,
           "low": 10.78,
           "volume": 761165,
-          "amount": 869658079,
+          "amount": 869658079.64,
           "changePercent": 0.09,
           "turnoverRate": 0.39
         },
@@ -16516,7 +16461,7 @@
           "high": 10.93,
           "low": 10.79,
           "volume": 833703,
-          "amount": 957661635,
+          "amount": 957661635.9,
           "changePercent": 0.83,
           "turnoverRate": 0.43
         },
@@ -16538,7 +16483,7 @@
           "high": 11.07,
           "low": 10.94,
           "volume": 980475,
-          "amount": 1138026681,
+          "amount": 1138026681.09,
           "changePercent": -0.64,
           "turnoverRate": 0.51
         },
@@ -16549,7 +16494,7 @@
           "high": 11,
           "low": 10.83,
           "volume": 1239485,
-          "amount": 1428199707,
+          "amount": 1428199707.19,
           "changePercent": -0.37,
           "turnoverRate": 0.64
         },
@@ -16560,7 +16505,7 @@
           "high": 10.97,
           "low": 10.81,
           "volume": 821568,
-          "amount": 943626835,
+          "amount": 943626835.3,
           "changePercent": -0.46,
           "turnoverRate": 0.42
         },
@@ -16571,7 +16516,7 @@
           "high": 10.85,
           "low": 10.75,
           "volume": 966214,
-          "amount": 1100783363,
+          "amount": 1100783363.08,
           "changePercent": -0.74,
           "turnoverRate": 0.5
         },
@@ -16582,7 +16527,7 @@
           "high": 10.86,
           "low": 10.75,
           "volume": 943770,
-          "amount": 1077182643,
+          "amount": 1077182643.3,
           "changePercent": -0.09,
           "turnoverRate": 0.49
         },
@@ -16593,7 +16538,7 @@
           "high": 10.79,
           "low": 10.69,
           "volume": 970193,
-          "amount": 1099179193,
+          "amount": 1099179193.25,
           "changePercent": -0.56,
           "turnoverRate": 0.5
         },
@@ -16604,7 +16549,7 @@
           "high": 10.83,
           "low": 10.69,
           "volume": 952326,
-          "amount": 1084422503,
+          "amount": 1084422503.85,
           "changePercent": 1.03,
           "turnoverRate": 0.49
         },
@@ -16615,7 +16560,7 @@
           "high": 11.03,
           "low": 10.79,
           "volume": 1503007,
-          "amount": 1737289513,
+          "amount": 1737289513.56,
           "changePercent": 1.48,
           "turnoverRate": 0.77
         },
@@ -16626,7 +16571,7 @@
           "high": 10.99,
           "low": 10.89,
           "volume": 794926,
-          "amount": 918112474,
+          "amount": 918112474.29,
           "changePercent": -0.64,
           "turnoverRate": 0.41
         },
@@ -16637,7 +16582,7 @@
           "high": 10.97,
           "low": 10.86,
           "volume": 766585,
-          "amount": 882799461,
+          "amount": 882799461.59,
           "changePercent": -0.09,
           "turnoverRate": 0.4
         },
@@ -16648,7 +16593,7 @@
           "high": 10.97,
           "low": 10.89,
           "volume": 734851,
-          "amount": 848177983,
+          "amount": 848177983.52,
           "changePercent": 0.37,
           "turnoverRate": 0.38
         },
@@ -16659,7 +16604,7 @@
           "high": 11.03,
           "low": 10.84,
           "volume": 827208,
-          "amount": 957555600,
+          "amount": 957555600.77,
           "changePercent": 0.73,
           "turnoverRate": 0.43
         },
@@ -16670,7 +16615,7 @@
           "high": 11.08,
           "low": 10.96,
           "volume": 886509,
-          "amount": 1033284775,
+          "amount": 1033284775.65,
           "changePercent": 0.36,
           "turnoverRate": 0.46
         },
@@ -16681,7 +16626,7 @@
           "high": 11.18,
           "low": 11.04,
           "volume": 1141325,
-          "amount": 1337963805,
+          "amount": 1337963805.19,
           "changePercent": 0.09,
           "turnoverRate": 0.59
         },
@@ -16692,7 +16637,7 @@
           "high": 11.11,
           "low": 10.96,
           "volume": 978991,
-          "amount": 1139765204,
+          "amount": 1139765204.11,
           "changePercent": 0.18,
           "turnoverRate": 0.5
         },
@@ -16703,7 +16648,7 @@
           "high": 11.23,
           "low": 11.05,
           "volume": 1316995,
-          "amount": 1551867288,
+          "amount": 1551867288.21,
           "changePercent": 0.45,
           "turnoverRate": 0.68
         },
@@ -16714,7 +16659,7 @@
           "high": 11.14,
           "low": 11.01,
           "volume": 995233,
-          "amount": 1161416221,
+          "amount": 1161416221.76,
           "changePercent": -0.72,
           "turnoverRate": 0.51
         },
@@ -16725,7 +16670,7 @@
           "high": 11.08,
           "low": 10.96,
           "volume": 670077,
-          "amount": 778887577,
+          "amount": 778887577.92,
           "changePercent": -0.72,
           "turnoverRate": 0.35
         },
@@ -16736,7 +16681,7 @@
           "high": 11.22,
           "low": 10.96,
           "volume": 1334996,
-          "amount": 1565428546,
+          "amount": 1565428546.57,
           "changePercent": 1.91,
           "turnoverRate": 0.69
         },
@@ -16747,7 +16692,7 @@
           "high": 11.38,
           "low": 11.13,
           "volume": 1637040,
-          "amount": 1948415939,
+          "amount": 1948415939.65,
           "changePercent": 0.45,
           "turnoverRate": 0.84
         },
@@ -16758,7 +16703,7 @@
           "high": 11.27,
           "low": 11.05,
           "volume": 1465359,
-          "amount": 1721871193,
+          "amount": 1721871193.26,
           "changePercent": -1.42,
           "turnoverRate": 0.76
         },
@@ -16769,7 +16714,7 @@
           "high": 11.12,
           "low": 10.99,
           "volume": 1117119,
-          "amount": 1302444629,
+          "amount": 1302444629.51,
           "changePercent": -0.81,
           "turnoverRate": 0.58
         },
@@ -16780,7 +16725,7 @@
           "high": 11.19,
           "low": 10.97,
           "volume": 1028081,
-          "amount": 1203879796,
+          "amount": 1203879796.74,
           "changePercent": 1.82,
           "turnoverRate": 0.53
         },
@@ -16791,7 +16736,7 @@
           "high": 11.24,
           "low": 11.04,
           "volume": 821301,
-          "amount": 962935429,
+          "amount": 962935429.85,
           "changePercent": -0.98,
           "turnoverRate": 0.42
         },
@@ -16802,7 +16747,7 @@
           "high": 11.1,
           "low": 10.97,
           "volume": 1011847,
-          "amount": 1178308953,
+          "amount": 1178308953.13,
           "changePercent": 0.18,
           "turnoverRate": 0.52
         },
@@ -16813,7 +16758,7 @@
           "high": 11.07,
           "low": 10.97,
           "volume": 884358,
-          "amount": 1027933463,
+          "amount": 1027933463.87,
           "changePercent": -0.9,
           "turnoverRate": 0.46
         },
@@ -16824,7 +16769,7 @@
           "high": 11.09,
           "low": 10.92,
           "volume": 1037323,
-          "amount": 1205480322,
+          "amount": 1205480322.84,
           "changePercent": 0.73,
           "turnoverRate": 0.53
         },
@@ -16835,7 +16780,7 @@
           "high": 11.12,
           "low": 10.98,
           "volume": 768060,
-          "amount": 894720591,
+          "amount": 894720591.59,
           "changePercent": -0.45,
           "turnoverRate": 0.4
         },
@@ -16846,7 +16791,7 @@
           "high": 11.09,
           "low": 10.93,
           "volume": 944601,
-          "amount": 1099167226,
+          "amount": 1099167226.64,
           "changePercent": -0.82,
           "turnoverRate": 0.49
         },
@@ -16857,7 +16802,7 @@
           "high": 10.97,
           "low": 10.85,
           "volume": 886090,
-          "amount": 1019178990,
+          "amount": 1019178990.3,
           "changePercent": -0.55,
           "turnoverRate": 0.46
         },
@@ -16868,7 +16813,7 @@
           "high": 10.93,
           "low": 10.79,
           "volume": 890766,
-          "amount": 1022334911,
+          "amount": 1022334911.54,
           "changePercent": 0.37,
           "turnoverRate": 0.46
         },
@@ -16879,7 +16824,7 @@
           "high": 10.99,
           "low": 10.87,
           "volume": 855899,
-          "amount": 988510035,
+          "amount": 988510035.14,
           "changePercent": -0.09,
           "turnoverRate": 0.44
         },
@@ -16890,7 +16835,7 @@
           "high": 10.93,
           "low": 10.82,
           "volume": 733957,
-          "amount": 842732358,
+          "amount": 842732358.15,
           "changePercent": -0.82,
           "turnoverRate": 0.38
         },
@@ -16901,7 +16846,7 @@
           "high": 10.85,
           "low": 10.68,
           "volume": 1044065,
-          "amount": 1184087688,
+          "amount": 1184087688.01,
           "changePercent": -0.92,
           "turnoverRate": 0.54
         },
@@ -16912,7 +16857,7 @@
           "high": 10.78,
           "low": 10.69,
           "volume": 925261,
-          "amount": 1049906215,
+          "amount": 1049906215.97,
           "changePercent": 0.37,
           "turnoverRate": 0.48
         },
@@ -16923,7 +16868,7 @@
           "high": 10.82,
           "low": 10.69,
           "volume": 1191895,
-          "amount": 1357465371,
+          "amount": 1357465371.22,
           "changePercent": -0.19,
           "turnoverRate": 0.61
         },
@@ -16934,7 +16879,7 @@
           "high": 10.93,
           "low": 10.72,
           "volume": 940833,
-          "amount": 1080642231,
+          "amount": 1080642231.19,
           "changePercent": 1.49,
           "turnoverRate": 0.48
         },
@@ -16945,7 +16890,7 @@
           "high": 10.94,
           "low": 10.83,
           "volume": 647351,
-          "amount": 743389002,
+          "amount": 743389002.32,
           "changePercent": -0.28,
           "turnoverRate": 0.33
         },
@@ -16956,7 +16901,7 @@
           "high": 10.97,
           "low": 10.81,
           "volume": 701495,
-          "amount": 807135164,
+          "amount": 807135164.41,
           "changePercent": 0.46,
           "turnoverRate": 0.36
         },
@@ -16967,7 +16912,7 @@
           "high": 11.04,
           "low": 10.87,
           "volume": 790467,
-          "amount": 916247610,
+          "amount": 916247610.59,
           "changePercent": 1.01,
           "turnoverRate": 0.41
         },
@@ -16978,7 +16923,7 @@
           "high": 11.04,
           "low": 10.97,
           "volume": 649886,
-          "amount": 755106127,
+          "amount": 755106127.43,
           "changePercent": -0.18,
           "turnoverRate": 0.33
         },
@@ -16989,7 +16934,7 @@
           "high": 11,
           "low": 10.9,
           "volume": 742369,
-          "amount": 857197057,
+          "amount": 857197057.46,
           "changePercent": -0.91,
           "turnoverRate": 0.38
         },
@@ -17000,7 +16945,7 @@
           "high": 10.99,
           "low": 10.89,
           "volume": 666266,
-          "amount": 770081939,
+          "amount": 770081939.85,
           "changePercent": 0.37,
           "turnoverRate": 0.34
         },
@@ -17011,7 +16956,7 @@
           "high": 10.97,
           "low": 10.88,
           "volume": 505244,
-          "amount": 582458734,
+          "amount": 582458734.52,
           "changePercent": -0.18,
           "turnoverRate": 0.26
         },
@@ -17022,7 +16967,7 @@
           "high": 11.01,
           "low": 10.91,
           "volume": 547455,
-          "amount": 633772624,
+          "amount": 633772624.98,
           "changePercent": 0.18,
           "turnoverRate": 0.28
         },
@@ -17033,7 +16978,7 @@
           "high": 10.98,
           "low": 10.92,
           "volume": 436340,
-          "amount": 504079280,
+          "amount": 504079280.05,
           "changePercent": -0.18,
           "turnoverRate": 0.22
         },
@@ -17044,7 +16989,7 @@
           "high": 11.01,
           "low": 10.89,
           "volume": 648295,
-          "amount": 749082977,
+          "amount": 749082977.59,
           "changePercent": 0.18,
           "turnoverRate": 0.33
         },
@@ -17055,7 +17000,7 @@
           "high": 10.95,
           "low": 10.84,
           "volume": 582584,
-          "amount": 669409275,
+          "amount": 669409275.27,
           "changePercent": -0.73,
           "turnoverRate": 0.3
         },
@@ -17066,7 +17011,7 @@
           "high": 10.88,
           "low": 10.79,
           "volume": 590620,
-          "amount": 675457357,
+          "amount": 675457357.45,
           "changePercent": -0.64,
           "turnoverRate": 0.3
         },
@@ -17077,7 +17022,7 @@
           "high": 10.9,
           "low": 10.8,
           "volume": 875491,
-          "amount": 1003479224,
+          "amount": 1003479224.05,
           "changePercent": 0.83,
           "turnoverRate": 0.45
         },
@@ -17088,7 +17033,7 @@
           "high": 11.07,
           "low": 10.87,
           "volume": 1304648,
-          "amount": 1512911583,
+          "amount": 1512911583.88,
           "changePercent": 1.56,
           "turnoverRate": 0.67
         },
@@ -17099,7 +17044,7 @@
           "high": 11.21,
           "low": 11.01,
           "volume": 966236,
-          "amount": 1131165699,
+          "amount": 1131165699.04,
           "changePercent": -0.27,
           "turnoverRate": 0.5
         },
@@ -17110,7 +17055,7 @@
           "high": 11.04,
           "low": 10.88,
           "volume": 1100085,
-          "amount": 1268647294,
+          "amount": 1268647294.7,
           "changePercent": -1.18,
           "turnoverRate": 0.57
         },
@@ -17121,7 +17066,7 @@
           "high": 10.92,
           "low": 10.83,
           "volume": 983390,
-          "amount": 1128076547,
+          "amount": 1128076547.08,
           "changePercent": -0.46,
           "turnoverRate": 0.51
         },
@@ -17132,7 +17077,7 @@
           "high": 10.88,
           "low": 10.81,
           "volume": 855213,
-          "amount": 979700148,
+          "amount": 979700148.21,
           "changePercent": 0.18,
           "turnoverRate": 0.44
         },
@@ -17143,7 +17088,7 @@
           "high": 10.93,
           "low": 10.83,
           "volume": 1061541,
-          "amount": 1219755568,
+          "amount": 1219755568.52,
           "changePercent": -0.09,
           "turnoverRate": 0.55
         },
@@ -17154,7 +17099,7 @@
           "high": 10.86,
           "low": 10.74,
           "volume": 1274757,
-          "amount": 1454416591,
+          "amount": 1454416591.07,
           "changePercent": -1.01,
           "turnoverRate": 0.66
         },
@@ -17165,7 +17110,7 @@
           "high": 10.76,
           "low": 10.69,
           "volume": 884960,
-          "amount": 1002514946,
+          "amount": 1002514946.79,
           "changePercent": -0.47,
           "turnoverRate": 0.46
         },
@@ -17176,7 +17121,7 @@
           "high": 10.73,
           "low": 10.55,
           "volume": 1119473,
-          "amount": 1257713579,
+          "amount": 1257713579.29,
           "changePercent": -1.12,
           "turnoverRate": 0.58
         },
@@ -17187,7 +17132,7 @@
           "high": 10.6,
           "low": 10.5,
           "volume": 804741,
-          "amount": 896712443,
+          "amount": 896712443.28,
           "changePercent": -0.66,
           "turnoverRate": 0.41
         },
@@ -17198,7 +17143,7 @@
           "high": 10.59,
           "low": 10.5,
           "volume": 772276,
-          "amount": 861694177,
+          "amount": 861694177.62,
           "changePercent": 0.38,
           "turnoverRate": 0.4
         },
@@ -17209,7 +17154,7 @@
           "high": 10.57,
           "low": 10.45,
           "volume": 900125,
-          "amount": 1001045287,
+          "amount": 1001045287.81,
           "changePercent": -0.85,
           "turnoverRate": 0.46
         },
@@ -17220,7 +17165,7 @@
           "high": 10.54,
           "low": 10.44,
           "volume": 788635,
-          "amount": 873985784,
+          "amount": 873985784.71,
           "changePercent": 0,
           "turnoverRate": 0.41
         },
@@ -17231,7 +17176,7 @@
           "high": 10.48,
           "low": 10.37,
           "volume": 1109994,
-          "amount": 1224886435,
+          "amount": 1224886435.95,
           "changePercent": -0.76,
           "turnoverRate": 0.57
         },
@@ -17242,7 +17187,7 @@
           "high": 10.45,
           "low": 10.31,
           "volume": 1106247,
-          "amount": 1214803430,
+          "amount": 1214803430.68,
           "changePercent": -0.29,
           "turnoverRate": 0.57
         },
@@ -17253,7 +17198,7 @@
           "high": 10.42,
           "low": 10.32,
           "volume": 894091,
-          "amount": 981119837,
+          "amount": 981119837.75,
           "changePercent": -0.19,
           "turnoverRate": 0.46
         },
@@ -17264,7 +17209,7 @@
           "high": 10.38,
           "low": 10.21,
           "volume": 1438766,
-          "amount": 1570012850,
+          "amount": 1570012850.06,
           "changePercent": -0.97,
           "turnoverRate": 0.74
         },
@@ -17275,7 +17220,7 @@
           "high": 10.37,
           "low": 10.05,
           "volume": 1852994,
-          "amount": 2001845207,
+          "amount": 2001845207.96,
           "changePercent": 1.17,
           "turnoverRate": 0.95
         },
@@ -17286,7 +17231,7 @@
           "high": 10.42,
           "low": 10.22,
           "volume": 1091755,
-          "amount": 1191181198,
+          "amount": 1191181198.25,
           "changePercent": -1.26,
           "turnoverRate": 0.56
         },
@@ -17297,7 +17242,7 @@
           "high": 10.42,
           "low": 10.19,
           "volume": 1223173,
-          "amount": 1337643444,
+          "amount": 1337643444.96,
           "changePercent": 0.29,
           "turnoverRate": 0.63
         },
@@ -17308,7 +17253,7 @@
           "high": 10.29,
           "low": 10.16,
           "volume": 806628,
-          "amount": 872562155,
+          "amount": 872562155.41,
           "changePercent": -0.2,
           "turnoverRate": 0.42
         },
@@ -17319,7 +17264,7 @@
           "high": 10.37,
           "low": 10.23,
           "volume": 695415,
-          "amount": 760107689,
+          "amount": 760107689.09,
           "changePercent": 1.27,
           "turnoverRate": 0.36
         },
@@ -17330,7 +17275,7 @@
           "high": 10.5,
           "low": 10.35,
           "volume": 1177591,
-          "amount": 1301134141,
+          "amount": 1301134141.58,
           "changePercent": 1.16,
           "turnoverRate": 0.61
         },
@@ -17341,7 +17286,7 @@
           "high": 10.53,
           "low": 10.38,
           "volume": 727710,
-          "amount": 803862240,
+          "amount": 803862240.92,
           "changePercent": -0.38,
           "turnoverRate": 0.38
         },
@@ -17352,7 +17297,7 @@
           "high": 10.5,
           "low": 10.4,
           "volume": 619717,
-          "amount": 685218214,
+          "amount": 685218214.66,
           "changePercent": 0.19,
           "turnoverRate": 0.32
         },
@@ -17363,7 +17308,7 @@
           "high": 10.49,
           "low": 10.41,
           "volume": 600430,
-          "amount": 664140162,
+          "amount": 664140162.34,
           "changePercent": -0.1,
           "turnoverRate": 0.31
         },
@@ -17374,7 +17319,7 @@
           "high": 10.48,
           "low": 10.41,
           "volume": 431041,
-          "amount": 476801864,
+          "amount": 476801864.09,
           "changePercent": 0.1,
           "turnoverRate": 0.22
         },
@@ -17385,7 +17330,7 @@
           "high": 10.47,
           "low": 10.32,
           "volume": 681340,
-          "amount": 748338546,
+          "amount": 748338546.8,
           "changePercent": -1.05,
           "turnoverRate": 0.35
         },
@@ -17396,7 +17341,7 @@
           "high": 10.38,
           "low": 10.29,
           "volume": 555047,
-          "amount": 607501376,
+          "amount": 607501376.05,
           "changePercent": -0.48,
           "turnoverRate": 0.29
         },
@@ -17407,7 +17352,7 @@
           "high": 10.34,
           "low": 10.27,
           "volume": 602512,
-          "amount": 657487700,
+          "amount": 657487700.23,
           "changePercent": 0,
           "turnoverRate": 0.31
         },
@@ -17418,7 +17363,7 @@
           "high": 10.34,
           "low": 10.17,
           "volume": 1063135,
-          "amount": 1156693737,
+          "amount": 1156693737.43,
           "changePercent": -0.49,
           "turnoverRate": 0.55
         },
@@ -17429,7 +17374,7 @@
           "high": 10.3,
           "low": 10.19,
           "volume": 712730,
-          "amount": 772947726,
+          "amount": 772947726.7,
           "changePercent": 0.1,
           "turnoverRate": 0.37
         },
@@ -17440,7 +17385,7 @@
           "high": 10.31,
           "low": 10.23,
           "volume": 612228,
-          "amount": 666177345,
+          "amount": 666177345.8,
           "changePercent": 0.29,
           "turnoverRate": 0.32
         },
@@ -17451,7 +17396,7 @@
           "high": 10.28,
           "low": 10.16,
           "volume": 838874,
-          "amount": 908747811,
+          "amount": 908747811.55,
           "changePercent": -0.49,
           "turnoverRate": 0.43
         },
@@ -17473,7 +17418,7 @@
           "high": 10.23,
           "low": 10.06,
           "volume": 1089714,
-          "amount": 1167995855,
+          "amount": 1167995855.73,
           "changePercent": -1.66,
           "turnoverRate": 0.56
         },
@@ -17484,7 +17429,7 @@
           "high": 10.23,
           "low": 10.09,
           "volume": 712641,
-          "amount": 768553597,
+          "amount": 768553597.53,
           "changePercent": 0.99,
           "turnoverRate": 0.37
         },
@@ -17495,7 +17440,7 @@
           "high": 10.23,
           "low": 10.16,
           "volume": 476577,
-          "amount": 514733549,
+          "amount": 514733549.73,
           "changePercent": 0.1,
           "turnoverRate": 0.25
         },
@@ -17506,7 +17451,7 @@
           "high": 10.21,
           "low": 10.13,
           "volume": 835892,
-          "amount": 900716851,
+          "amount": 900716851.39,
           "changePercent": -0.59,
           "turnoverRate": 0.43
         },
@@ -17517,7 +17462,7 @@
           "high": 10.2,
           "low": 10.12,
           "volume": 790112,
-          "amount": 850573535,
+          "amount": 850573535.93,
           "changePercent": 0.49,
           "turnoverRate": 0.41
         },
@@ -17528,7 +17473,7 @@
           "high": 10.29,
           "low": 10.16,
           "volume": 720535,
-          "amount": 781041008,
+          "amount": 781041008.86,
           "changePercent": 0.78,
           "turnoverRate": 0.37
         },
@@ -17539,7 +17484,7 @@
           "high": 10.35,
           "low": 10.24,
           "volume": 754906,
-          "amount": 824171953,
+          "amount": 824171953.5,
           "changePercent": 0.49,
           "turnoverRate": 0.39
         },
@@ -17550,7 +17495,7 @@
           "high": 10.39,
           "low": 10.26,
           "volume": 841939,
-          "amount": 920839355,
+          "amount": 920839355.51,
           "changePercent": -0.1,
           "turnoverRate": 0.43
         },
@@ -17561,7 +17506,7 @@
           "high": 10.36,
           "low": 10.27,
           "volume": 715603,
-          "amount": 782089440,
+          "amount": 782089440.63,
           "changePercent": -0.1,
           "turnoverRate": 0.37
         },
@@ -17572,7 +17517,7 @@
           "high": 10.46,
           "low": 10.29,
           "volume": 1076657,
-          "amount": 1187565491,
+          "amount": 1187565491.59,
           "changePercent": 1.07,
           "turnoverRate": 0.55
         },
@@ -17583,7 +17528,7 @@
           "high": 10.43,
           "low": 10.3,
           "volume": 791079,
-          "amount": 867711250,
+          "amount": 867711250.46,
           "changePercent": -0.67,
           "turnoverRate": 0.41
         },
@@ -17594,7 +17539,7 @@
           "high": 10.36,
           "low": 10.25,
           "volume": 624212,
-          "amount": 681086518,
+          "amount": 681086518.72,
           "changePercent": -0.77,
           "turnoverRate": 0.32
         },
@@ -17605,7 +17550,7 @@
           "high": 10.33,
           "low": 10.15,
           "volume": 834083,
-          "amount": 903819004,
+          "amount": 903819004.16,
           "changePercent": -1.07,
           "turnoverRate": 0.43
         },
@@ -17616,7 +17561,7 @@
           "high": 10.07,
           "low": 9.82,
           "volume": 1580088,
-          "amount": 1666328347,
+          "amount": 1666328347.8,
           "changePercent": -3.15,
           "turnoverRate": 0.81
         },
@@ -17627,7 +17572,7 @@
           "high": 10.28,
           "low": 9.91,
           "volume": 1622251,
-          "amount": 1744746707,
+          "amount": 1744746707.7,
           "changePercent": 4.37,
           "turnoverRate": 0.84
         },
@@ -17638,7 +17583,7 @@
           "high": 10.34,
           "low": 10.18,
           "volume": 744780,
-          "amount": 809739890,
+          "amount": 809739890.44,
           "changePercent": 0.58,
           "turnoverRate": 0.38
         },
@@ -17649,7 +17594,7 @@
           "high": 10.44,
           "low": 10.29,
           "volume": 827664,
-          "amount": 909199430,
+          "amount": 909199430.74,
           "changePercent": 0,
           "turnoverRate": 0.43
         },
@@ -17660,7 +17605,7 @@
           "high": 10.44,
           "low": 10.22,
           "volume": 884129,
-          "amount": 972821270,
+          "amount": 972821270.14,
           "changePercent": 0.77,
           "turnoverRate": 0.46
         },
@@ -17671,7 +17616,7 @@
           "high": 10.44,
           "low": 10.33,
           "volume": 632522,
-          "amount": 696208267,
+          "amount": 696208267.35,
           "changePercent": -0.29,
           "turnoverRate": 0.33
         },
@@ -17682,7 +17627,7 @@
           "high": 10.57,
           "low": 10.38,
           "volume": 1164565,
-          "amount": 1294675716,
+          "amount": 1294675716.15,
           "changePercent": 0.87,
           "turnoverRate": 0.6
         },
@@ -17693,7 +17638,7 @@
           "high": 10.62,
           "low": 10.47,
           "volume": 918925,
-          "amount": 1025538832,
+          "amount": 1025538832.67,
           "changePercent": 0.67,
           "turnoverRate": 0.47
         },
@@ -17704,7 +17649,7 @@
           "high": 10.71,
           "low": 10.52,
           "volume": 1148895,
-          "amount": 1292756711,
+          "amount": 1292756711.67,
           "changePercent": 1.14,
           "turnoverRate": 0.59
         },
@@ -17715,7 +17660,7 @@
           "high": 10.67,
           "low": 10.48,
           "volume": 757757,
-          "amount": 845283641,
+          "amount": 845283641.29,
           "changePercent": -1.41,
           "turnoverRate": 0.39
         },
@@ -17726,7 +17671,7 @@
           "high": 10.53,
           "low": 10.36,
           "volume": 607955,
-          "amount": 671322754,
+          "amount": 671322754.77,
           "changePercent": -0.86,
           "turnoverRate": 0.31
         },
@@ -17737,7 +17682,7 @@
           "high": 10.61,
           "low": 10.44,
           "volume": 812976,
-          "amount": 906308305,
+          "amount": 906308305.45,
           "changePercent": 1.82,
           "turnoverRate": 0.42
         },
@@ -17748,7 +17693,7 @@
           "high": 10.61,
           "low": 10.45,
           "volume": 602365,
-          "amount": 669239285,
+          "amount": 669239285.37,
           "changePercent": -1.13,
           "turnoverRate": 0.31
         },
@@ -17759,7 +17704,7 @@
           "high": 10.52,
           "low": 10.46,
           "volume": 481047,
-          "amount": 534088990,
+          "amount": 534088990.51,
           "changePercent": -0.1,
           "turnoverRate": 0.25
         },
@@ -17770,7 +17715,7 @@
           "high": 10.48,
           "low": 10.42,
           "volume": 406104,
-          "amount": 449056813,
+          "amount": 449056813.73,
           "changePercent": -0.19,
           "turnoverRate": 0.21
         },
@@ -17781,7 +17726,7 @@
           "high": 10.56,
           "low": 10.46,
           "volume": 496151,
-          "amount": 551741632,
+          "amount": 551741632.58,
           "changePercent": 0.96,
           "turnoverRate": 0.26
         },
@@ -17792,7 +17737,7 @@
           "high": 10.61,
           "low": 10.54,
           "volume": 503938,
-          "amount": 564031568,
+          "amount": 564031568.33,
           "changePercent": 0.38,
           "turnoverRate": 0.26
         },
@@ -17803,7 +17748,7 @@
           "high": 10.62,
           "low": 10.46,
           "volume": 680915,
-          "amount": 758006903,
+          "amount": 758006903.42,
           "changePercent": -1.13,
           "turnoverRate": 0.35
         },
@@ -17814,7 +17759,7 @@
           "high": 10.5,
           "low": 10.38,
           "volume": 722530,
-          "amount": 797678405,
+          "amount": 797678405.53,
           "changePercent": -0.76,
           "turnoverRate": 0.37
         },
@@ -17825,7 +17770,7 @@
           "high": 10.46,
           "low": 10.35,
           "volume": 630034,
-          "amount": 695097193,
+          "amount": 695097193.51,
           "changePercent": 0.48,
           "turnoverRate": 0.32
         },
@@ -17836,7 +17781,7 @@
           "high": 10.55,
           "low": 10.42,
           "volume": 806946,
-          "amount": 896659539,
+          "amount": 896659539.18,
           "changePercent": 0.19,
           "turnoverRate": 0.42
         },
@@ -17847,7 +17792,7 @@
           "high": 10.48,
           "low": 10.34,
           "volume": 839054,
-          "amount": 923203009,
+          "amount": 923203009.35,
           "changePercent": -0.96,
           "turnoverRate": 0.43
         },
@@ -17858,7 +17803,7 @@
           "high": 10.42,
           "low": 10.32,
           "volume": 648067,
-          "amount": 711757543,
+          "amount": 711757543.31,
           "changePercent": 0.19,
           "turnoverRate": 0.33
         },
@@ -17869,7 +17814,7 @@
           "high": 10.42,
           "low": 10.31,
           "volume": 582710,
-          "amount": 639781173,
+          "amount": 639781173.32,
           "changePercent": 0,
           "turnoverRate": 0.3
         },
@@ -17880,7 +17825,7 @@
           "high": 10.96,
           "low": 10.68,
           "volume": 3401276,
-          "amount": 3891707615,
+          "amount": 3891707615.21,
           "changePercent": 3.66,
           "turnoverRate": 1.75
         },
@@ -17891,7 +17836,7 @@
           "high": 10.85,
           "low": 10.71,
           "volume": 1674259,
-          "amount": 1908333958,
+          "amount": 1908333958.72,
           "changePercent": 0.74,
           "turnoverRate": 0.86
         },
@@ -17902,7 +17847,7 @@
           "high": 10.93,
           "low": 10.78,
           "volume": 1378423,
-          "amount": 1583294868,
+          "amount": 1583294868.98,
           "changePercent": 0.55,
           "turnoverRate": 0.71
         },
@@ -17913,7 +17858,7 @@
           "high": 10.99,
           "low": 10.85,
           "volume": 1139242,
-          "amount": 1312827775,
+          "amount": 1312827775.76,
           "changePercent": -0.27,
           "turnoverRate": 0.59
         },
@@ -17924,7 +17869,7 @@
           "high": 10.89,
           "low": 10.69,
           "volume": 1216388,
-          "amount": 1380730921,
+          "amount": 1380730921.13,
           "changePercent": -1.19,
           "turnoverRate": 0.63
         },
@@ -17935,7 +17880,7 @@
           "high": 10.78,
           "low": 10.69,
           "volume": 936958,
-          "amount": 1062755238,
+          "amount": 1062755238.5,
           "changePercent": 0.09,
           "turnoverRate": 0.48
         },
@@ -17946,7 +17891,7 @@
           "high": 10.81,
           "low": 10.69,
           "volume": 798820,
-          "amount": 905737835,
+          "amount": 905737835.21,
           "changePercent": -0.65,
           "turnoverRate": 0.41
         },
@@ -17957,7 +17902,7 @@
           "high": 10.7,
           "low": 10.55,
           "volume": 931865,
-          "amount": 1047435369,
+          "amount": 1047435369.38,
           "changePercent": -0.19,
           "turnoverRate": 0.48
         },
@@ -17968,7 +17913,7 @@
           "high": 10.75,
           "low": 10.6,
           "volume": 1029038,
-          "amount": 1158241865,
+          "amount": 1158241865.91,
           "changePercent": -0.28,
           "turnoverRate": 0.53
         },
@@ -17979,7 +17924,7 @@
           "high": 10.67,
           "low": 10.5,
           "volume": 1017974,
-          "amount": 1136724107,
+          "amount": 1136724107.4,
           "changePercent": -1.03,
           "turnoverRate": 0.52
         },
@@ -17990,7 +17935,7 @@
           "high": 10.54,
           "low": 10.44,
           "volume": 794368,
-          "amount": 881960631,
+          "amount": 881960631.2,
           "changePercent": -0.85,
           "turnoverRate": 0.41
         },
@@ -18001,7 +17946,7 @@
           "high": 10.5,
           "low": 10.35,
           "volume": 974742,
-          "amount": 1074648532,
+          "amount": 1074648532.65,
           "changePercent": -0.57,
           "turnoverRate": 0.5
         },
@@ -18023,7 +17968,7 @@
           "high": 10.31,
           "low": 10.22,
           "volume": 793529,
-          "amount": 862561883,
+          "amount": 862561883.36,
           "changePercent": 0,
           "turnoverRate": 0.41
         },
@@ -18034,7 +17979,7 @@
           "high": 10.27,
           "low": 10.15,
           "volume": 747632,
-          "amount": 808079588,
+          "amount": 808079588.87,
           "changePercent": -0.88,
           "turnoverRate": 0.39
         },
@@ -18045,7 +17990,7 @@
           "high": 10.19,
           "low": 10.08,
           "volume": 1110211,
-          "amount": 1194144111,
+          "amount": 1194144111.5,
           "changePercent": -0.69,
           "turnoverRate": 0.57
         },
@@ -18056,7 +18001,7 @@
           "high": 10.12,
           "low": 10.04,
           "volume": 954133,
-          "amount": 1020057083,
+          "amount": 1020057083.13,
           "changePercent": -0.2,
           "turnoverRate": 0.49
         },
@@ -18067,7 +18012,7 @@
           "high": 10.15,
           "low": 10.03,
           "volume": 663103,
-          "amount": 709614127,
+          "amount": 709614127.77,
           "changePercent": 0,
           "turnoverRate": 0.34
         },
@@ -18078,7 +18023,7 @@
           "high": 10.22,
           "low": 10.05,
           "volume": 837347,
-          "amount": 900879538,
+          "amount": 900879538.05,
           "changePercent": 1.09,
           "turnoverRate": 0.43
         },
@@ -18089,7 +18034,7 @@
           "high": 10.24,
           "low": 10.11,
           "volume": 839727,
-          "amount": 905710898,
+          "amount": 905710898.28,
           "changePercent": -0.29,
           "turnoverRate": 0.43
         },
@@ -18100,7 +18045,7 @@
           "high": 10.18,
           "low": 10.02,
           "volume": 900711,
-          "amount": 963695781,
+          "amount": 963695781.21,
           "changePercent": -0.99,
           "turnoverRate": 0.46
         },
@@ -18111,7 +18056,7 @@
           "high": 10.32,
           "low": 10.01,
           "volume": 1399368,
-          "amount": 1515692068,
+          "amount": 1515692068.28,
           "changePercent": 2.69,
           "turnoverRate": 0.72
         },
@@ -18122,7 +18067,7 @@
           "high": 10.38,
           "low": 10.2,
           "volume": 954596,
-          "amount": 1042306455,
+          "amount": 1042306455.86,
           "changePercent": 0.58,
           "turnoverRate": 0.49
         },
@@ -18133,7 +18078,7 @@
           "high": 10.49,
           "low": 10.33,
           "volume": 885428,
-          "amount": 978159336,
+          "amount": 978159336.86,
           "changePercent": 0.87,
           "turnoverRate": 0.46
         },
@@ -18144,7 +18089,7 @@
           "high": 10.45,
           "low": 10.31,
           "volume": 825272,
-          "amount": 906870268,
+          "amount": 906870268.35,
           "changePercent": -0.86,
           "turnoverRate": 0.43
         },
@@ -18155,7 +18100,7 @@
           "high": 10.36,
           "low": 10.16,
           "volume": 869271,
-          "amount": 943329311,
+          "amount": 943329311.39,
           "changePercent": -1.64,
           "turnoverRate": 0.45
         },
@@ -18166,7 +18111,7 @@
           "high": 10.42,
           "low": 10.22,
           "volume": 1003503,
-          "amount": 1102446143,
+          "amount": 1102446143.34,
           "changePercent": 1.57,
           "turnoverRate": 0.52
         },
@@ -18177,7 +18122,7 @@
           "high": 10.49,
           "low": 10.35,
           "volume": 1090926,
-          "amount": 1203946343,
+          "amount": 1203946343.4,
           "changePercent": 0.48,
           "turnoverRate": 0.56
         },
@@ -18188,7 +18133,7 @@
           "high": 10.58,
           "low": 10.35,
           "volume": 1149672,
-          "amount": 1277122415,
+          "amount": 1277122415.79,
           "changePercent": 0.96,
           "turnoverRate": 0.59
         },
@@ -18199,7 +18144,7 @@
           "high": 10.74,
           "low": 10.46,
           "volume": 1543176,
-          "amount": 1738056712,
+          "amount": 1738056712.03,
           "changePercent": 1.81,
           "turnoverRate": 0.8
         },
@@ -18210,7 +18155,7 @@
           "high": 10.78,
           "low": 10.64,
           "volume": 1156222,
-          "amount": 1308133972,
+          "amount": 1308133972.13,
           "changePercent": -0.19,
           "turnoverRate": 0.6
         },
@@ -18221,7 +18166,7 @@
           "high": 11,
           "low": 10.63,
           "volume": 2032355,
-          "amount": 2263042930,
+          "amount": 2263042930.57,
           "changePercent": 2.81,
           "turnoverRate": 1.05
         },
@@ -18232,7 +18177,7 @@
           "high": 10.96,
           "low": 10.73,
           "volume": 1541305,
-          "amount": 1711561286,
+          "amount": 1711561286.57,
           "changePercent": -1.64,
           "turnoverRate": 0.79
         },
@@ -18243,7 +18188,7 @@
           "high": 10.87,
           "low": 10.66,
           "volume": 942708,
-          "amount": 1034554249,
+          "amount": 1034554249.38,
           "changePercent": -1.11,
           "turnoverRate": 0.49
         },
@@ -18254,7 +18199,7 @@
           "high": 10.74,
           "low": 10.5,
           "volume": 965828,
-          "amount": 1046564895,
+          "amount": 1046564895.54,
           "changePercent": -1.5,
           "turnoverRate": 0.5
         },
@@ -18265,7 +18210,7 @@
           "high": 10.52,
           "low": 10.27,
           "volume": 1426893,
-          "amount": 1511009564,
+          "amount": 1511009564.95,
           "changePercent": -2.47,
           "turnoverRate": 0.74
         },
@@ -18276,7 +18221,7 @@
           "high": 10.42,
           "low": 10.17,
           "volume": 1265317,
-          "amount": 1334768052,
+          "amount": 1334768052.78,
           "changePercent": 1.27,
           "turnoverRate": 0.65
         },
@@ -18287,7 +18232,7 @@
           "high": 10.66,
           "low": 10.38,
           "volume": 1190604,
-          "amount": 1285360400,
+          "amount": 1285360400.38,
           "changePercent": 0.58,
           "turnoverRate": 0.61
         },
@@ -18298,7 +18243,7 @@
           "high": 10.53,
           "low": 10.26,
           "volume": 1125841,
-          "amount": 1193370303,
+          "amount": 1193370303.56,
           "changePercent": -1.91,
           "turnoverRate": 0.58
         },
@@ -18309,7 +18254,7 @@
           "high": 10.34,
           "low": 10.16,
           "volume": 1083999,
-          "amount": 1136742126,
+          "amount": 1136742126.47,
           "changePercent": -0.88,
           "turnoverRate": 0.56
         },
@@ -18320,7 +18265,7 @@
           "high": 10.22,
           "low": 9.94,
           "volume": 1236482,
-          "amount": 1270902947,
+          "amount": 1270902947.86,
           "changePercent": -1.87,
           "turnoverRate": 0.64
         },
@@ -18331,7 +18276,7 @@
           "high": 10.07,
           "low": 9.77,
           "volume": 1124140,
-          "amount": 1144166877,
+          "amount": 1144166877.64,
           "changePercent": 0.1,
           "turnoverRate": 0.58
         },
@@ -18342,7 +18287,7 @@
           "high": 9.97,
           "low": 9.79,
           "volume": 1111353,
-          "amount": 1121201539,
+          "amount": 1121201539.48,
           "changePercent": -1.9,
           "turnoverRate": 0.57
         },
@@ -18353,7 +18298,7 @@
           "high": 9.93,
           "low": 9.74,
           "volume": 906890,
-          "amount": 915838549,
+          "amount": 915838549.12,
           "changePercent": 1.12,
           "turnoverRate": 0.47
         },
@@ -18364,7 +18309,7 @@
           "high": 10.11,
           "low": 9.92,
           "volume": 1004749,
-          "amount": 1030886382,
+          "amount": 1030886382.42,
           "changePercent": 1.21,
           "turnoverRate": 0.52
         },
@@ -18375,7 +18320,7 @@
           "high": 10.15,
           "low": 9.93,
           "volume": 863327,
-          "amount": 888789393,
+          "amount": 888789393.37,
           "changePercent": 0.1,
           "turnoverRate": 0.44
         },
@@ -18385,8 +18330,8 @@
           "close": 10.25,
           "high": 10.27,
           "low": 9.97,
-          "volume": 1061095,
-          "amount": 1103950883,
+          "volume": 1061049,
+          "amount": 1103902583.44,
           "changePercent": 2.09,
           "turnoverRate": 0.55
         },
@@ -18396,10 +18341,10 @@
           "close": 10.22,
           "high": 10.26,
           "low": 10.1,
-          "volume": 805644,
-          "amount": 840908659,
+          "volume": 805221,
+          "amount": 840465778.05,
           "changePercent": -0.29,
-          "turnoverRate": 0.42
+          "turnoverRate": 0.41
         },
         {
           "date": "2026-07-08",
@@ -18407,8 +18352,8 @@
           "close": 10.35,
           "high": 10.38,
           "low": 10.09,
-          "volume": 951170,
-          "amount": 1003059197,
+          "volume": 950760,
+          "amount": 1002624597.24,
           "changePercent": 1.27,
           "turnoverRate": 0.49
         },
@@ -18418,8 +18363,8 @@
           "close": 10.24,
           "high": 10.34,
           "low": 10.18,
-          "volume": 747479,
-          "amount": 785689175,
+          "volume": 747191,
+          "amount": 785387063.07,
           "changePercent": -1.06,
           "turnoverRate": 0.39
         },
@@ -18429,8 +18374,8 @@
           "close": 10.2,
           "high": 10.26,
           "low": 10.15,
-          "volume": 957958,
-          "amount": 1000384959,
+          "volume": 957320,
+          "amount": 999718249.32,
           "changePercent": -0.39,
           "turnoverRate": 0.49
         },
@@ -18440,8 +18385,8 @@
           "close": 10.29,
           "high": 10.3,
           "low": 10.13,
-          "volume": 924888,
-          "amount": 971182812,
+          "volume": 924746,
+          "amount": 971033144.43,
           "changePercent": 0.88,
           "turnoverRate": 0.48
         },
@@ -18451,8 +18396,8 @@
           "close": 10.44,
           "high": 10.45,
           "low": 10.23,
-          "volume": 1193869,
-          "amount": 1267675809,
+          "volume": 1193715,
+          "amount": 1267511183.68,
           "changePercent": 1.46,
           "turnoverRate": 0.62
         },
@@ -18462,8 +18407,8 @@
           "close": 10.59,
           "high": 10.62,
           "low": 10.38,
-          "volume": 981540,
-          "amount": 1059336997,
+          "volume": 981422,
+          "amount": 1059209085.47,
           "changePercent": 1.44,
           "turnoverRate": 0.51
         },
@@ -18473,8 +18418,8 @@
           "close": 10.52,
           "high": 10.68,
           "low": 10.47,
-          "volume": 801141,
-          "amount": 864839770,
+          "volume": 800766,
+          "amount": 864435895,
           "changePercent": -0.66,
           "turnoverRate": 0.41
         },
@@ -18484,8 +18429,8 @@
           "close": 10.53,
           "high": 10.63,
           "low": 10.47,
-          "volume": 1075900,
-          "amount": 1163621556,
+          "volume": 1075499,
+          "amount": 1163189278.51,
           "changePercent": 0.1,
           "turnoverRate": 0.55
         },
@@ -18495,8 +18440,8 @@
           "close": 10.73,
           "high": 10.75,
           "low": 10.49,
-          "volume": 1567525,
-          "amount": 1713702847,
+          "volume": 1567304,
+          "amount": 1713460189.52,
           "changePercent": 1.9,
           "turnoverRate": 0.81
         },
@@ -18506,8 +18451,8 @@
           "close": 10.59,
           "high": 10.88,
           "low": 10.58,
-          "volume": 1755424,
-          "amount": 1925636048,
+          "volume": 1755113,
+          "amount": 1925298924.82,
           "changePercent": -1.3,
           "turnoverRate": 0.9
         },
@@ -18517,8 +18462,8 @@
           "close": 10.73,
           "high": 10.73,
           "low": 10.52,
-          "volume": 1029810,
-          "amount": 1120508555,
+          "volume": 1029484,
+          "amount": 1120150607.17,
           "changePercent": 1.32,
           "turnoverRate": 0.53
         },
@@ -18528,8 +18473,8 @@
           "close": 10.83,
           "high": 10.87,
           "low": 10.65,
-          "volume": 1095955,
-          "amount": 1211073507,
+          "volume": 1095743,
+          "amount": 1210838024.38,
           "changePercent": 0.93,
           "turnoverRate": 0.56
         },
@@ -18539,8 +18484,8 @@
           "close": 10.85,
           "high": 10.93,
           "low": 10.84,
-          "volume": 1141937,
-          "amount": 1270475561,
+          "volume": 1140933,
+          "amount": 1269361121.77,
           "changePercent": 0.18,
           "turnoverRate": 0.59
         },
@@ -18550,8 +18495,8 @@
           "close": 10.86,
           "high": 10.91,
           "low": 10.79,
-          "volume": 957366,
-          "amount": 1063030352,
+          "volume": 957156,
+          "amount": 1062796331.76,
           "changePercent": 0.09,
           "turnoverRate": 0.49
         },
@@ -18561,8 +18506,8 @@
           "close": 10.95,
           "high": 10.96,
           "low": 10.84,
-          "volume": 1061680,
-          "amount": 1186264219,
+          "volume": 1061011,
+          "amount": 1185514939.77,
           "changePercent": 0.83,
           "turnoverRate": 0.55
         },
@@ -18572,8 +18517,8 @@
           "close": 11.03,
           "high": 11.11,
           "low": 10.93,
-          "volume": 1511377,
-          "amount": 1706228386,
+          "volume": 1511054,
+          "amount": 1705864042.17,
           "changePercent": 0.73,
           "turnoverRate": 0.78
         },
@@ -18583,8 +18528,8 @@
           "close": 11.36,
           "high": 11.37,
           "low": 10.93,
-          "volume": 2781744,
-          "amount": 3198758239,
+          "volume": 2777708,
+          "amount": 3194072443.44,
           "changePercent": 2.99,
           "turnoverRate": 1.43
         },
@@ -18594,8 +18539,8 @@
           "close": 11.38,
           "high": 11.38,
           "low": 11.03,
-          "volume": 2025310,
-          "amount": 2319224834,
+          "volume": 2024979,
+          "amount": 2318839881.31,
           "changePercent": 0.18,
           "turnoverRate": 1.04
         },
@@ -18605,8 +18550,8 @@
           "close": 11.37,
           "high": 11.41,
           "low": 11.27,
-          "volume": 1061148,
-          "amount": 1229684905,
+          "volume": 1060851,
+          "amount": 1229339791.91,
           "changePercent": -0.09,
           "turnoverRate": 0.55
         },
@@ -18616,8 +18561,8 @@
           "close": 11.19,
           "high": 11.37,
           "low": 11.17,
-          "volume": 1221347,
-          "amount": 1401461848,
+          "volume": 1221130,
+          "amount": 1401213600.03,
           "changePercent": -1.58,
           "turnoverRate": 0.63
         },
@@ -18627,8 +18572,8 @@
           "close": 11,
           "high": 11.25,
           "low": 10.93,
-          "volume": 1511896,
-          "amount": 1704376767,
+          "volume": 1511510,
+          "amount": 1703942517.43,
           "changePercent": -1.7,
           "turnoverRate": 0.78
         },
@@ -18638,8 +18583,8 @@
           "close": 11.02,
           "high": 11.03,
           "low": 10.87,
-          "volume": 1046598,
-          "amount": 1171299215,
+          "volume": 1046343,
+          "amount": 1171011830.24,
           "changePercent": 0.18,
           "turnoverRate": 0.54
         },
@@ -18649,8 +18594,8 @@
           "close": 10.94,
           "high": 11.01,
           "low": 10.85,
-          "volume": 883236,
-          "amount": 986663564,
+          "volume": 882977,
+          "amount": 986373743.26,
           "changePercent": -0.73,
           "turnoverRate": 0.46
         },
@@ -18660,8 +18605,8 @@
           "close": 11.04,
           "high": 11.13,
           "low": 10.91,
-          "volume": 889661,
-          "amount": 1006269901,
+          "volume": 889060,
+          "amount": 1005591372.5,
           "changePercent": 0.91,
           "turnoverRate": 0.46
         },
@@ -18671,8 +18616,8 @@
           "close": 11.01,
           "high": 11.15,
           "low": 10.99,
-          "volume": 663533,
-          "amount": 749880134,
+          "volume": 663361,
+          "amount": 749686462.02,
           "changePercent": -0.27,
           "turnoverRate": 0.34
         },
@@ -18682,8 +18627,8 @@
           "close": 11,
           "high": 11.04,
           "low": 10.95,
-          "volume": 633598,
-          "amount": 712341877,
+          "volume": 632950,
+          "amount": 711612877.97,
           "changePercent": -0.09,
           "turnoverRate": 0.33
         },
@@ -18693,8 +18638,8 @@
           "close": 11,
           "high": 11.02,
           "low": 10.93,
-          "volume": 756869,
-          "amount": 849357766,
+          "volume": 755981,
+          "amount": 848358766.49,
           "changePercent": 0,
           "turnoverRate": 0.39
         },
@@ -18704,8 +18649,8 @@
           "close": 10.86,
           "high": 10.98,
           "low": 10.86,
-          "volume": 833252,
-          "amount": 930107226,
+          "volume": 832344,
+          "amount": 929098438.16,
           "changePercent": -1.27,
           "turnoverRate": 0.43
         },
@@ -18715,8 +18660,8 @@
           "close": 10.85,
           "high": 10.97,
           "low": 10.82,
-          "volume": 930147,
-          "amount": 1033176913,
+          "volume": 929043,
+          "amount": 1031951473.98,
           "changePercent": -0.09,
           "turnoverRate": 0.48
         },
@@ -18726,8 +18671,8 @@
           "close": 10.8,
           "high": 10.89,
           "low": 10.78,
-          "volume": 810230,
-          "amount": 897763248,
+          "volume": 808930,
+          "amount": 896326748.71,
           "changePercent": -0.46,
           "turnoverRate": 0.42
         },
@@ -18737,8 +18682,8 @@
           "close": 11.02,
           "high": 11.02,
           "low": 10.82,
-          "volume": 1428312,
-          "amount": 1598645422,
+          "volume": 1426496,
+          "amount": 1596598790.08,
           "changePercent": 2.04,
           "turnoverRate": 0.74
         },
@@ -18748,8 +18693,8 @@
           "close": 11.15,
           "high": 11.15,
           "low": 10.94,
-          "volume": 1183911,
-          "amount": 1339312317,
+          "volume": 1183578,
+          "amount": 1338932697.29,
           "changePercent": 1.18,
           "turnoverRate": 0.61
         },
@@ -18759,8 +18704,8 @@
           "close": 11.16,
           "high": 11.21,
           "low": 11.07,
-          "volume": 869393,
-          "amount": 990414431,
+          "volume": 869128,
+          "amount": 990112066.41,
           "changePercent": 0.09,
           "turnoverRate": 0.45
         },
@@ -18770,8 +18715,8 @@
           "close": 11.31,
           "high": 11.33,
           "low": 11.1,
-          "volume": 1199574,
-          "amount": 1384014658,
+          "volume": 1199025,
+          "amount": 1383380014.27,
           "changePercent": 1.34,
           "turnoverRate": 0.62
         },
@@ -18781,8 +18726,8 @@
           "close": 11.34,
           "high": 11.39,
           "low": 11.28,
-          "volume": 995249,
-          "amount": 1152668968,
+          "volume": 994881,
+          "amount": 1152242456.67,
           "changePercent": 0.27,
           "turnoverRate": 0.51
         },
@@ -18792,8 +18737,8 @@
           "close": 11.48,
           "high": 11.5,
           "low": 11.27,
-          "volume": 1167836,
-          "amount": 1363651360,
+          "volume": 1167289,
+          "amount": 1363009729.54,
           "changePercent": 1.23,
           "turnoverRate": 0.6
         },
@@ -18803,8 +18748,8 @@
           "close": 11.34,
           "high": 11.47,
           "low": 11.26,
-          "volume": 975883,
-          "amount": 1131209904,
+          "volume": 975702,
+          "amount": 1131000125.95,
           "changePercent": -1.22,
           "turnoverRate": 0.5
         },
@@ -18814,8 +18759,8 @@
           "close": 11.4,
           "high": 11.43,
           "low": 11.23,
-          "volume": 838519,
-          "amount": 973678356,
+          "volume": 838126,
+          "amount": 973220511.51,
           "changePercent": 0.53,
           "turnoverRate": 0.43
         },
@@ -18825,8 +18770,8 @@
           "close": 11.47,
           "high": 11.52,
           "low": 11.37,
-          "volume": 908985,
-          "amount": 1063431447,
+          "volume": 908857,
+          "amount": 1063281431.47,
           "changePercent": 0.61,
           "turnoverRate": 0.47
         },
@@ -18836,10 +18781,10 @@
           "close": 11.67,
           "high": 11.71,
           "low": 11.4,
-          "volume": 1527789,
-          "amount": 1812766212,
+          "volume": 1523165,
+          "amount": 1807254404.86,
           "changePercent": 1.74,
-          "turnoverRate": 0.79
+          "turnoverRate": 0.78
         },
         {
           "date": "2026-09-02",
@@ -18847,8 +18792,8 @@
           "close": 11.66,
           "high": 11.74,
           "low": 11.6,
-          "volume": 893038,
-          "amount": 1064202700,
+          "volume": 892248,
+          "amount": 1063261810.46,
           "changePercent": -0.09,
           "turnoverRate": 0.46
         },
@@ -18858,8 +18803,8 @@
           "close": 11.63,
           "high": 11.83,
           "low": 11.58,
-          "volume": 1105805,
-          "amount": 1325027434,
+          "volume": 1105134,
+          "amount": 1324230286.24,
           "changePercent": -0.26,
           "turnoverRate": 0.57
         },
@@ -18869,8 +18814,8 @@
           "close": 11.64,
           "high": 11.75,
           "low": 11.6,
-          "volume": 814820,
-          "amount": 970479919,
+          "volume": 814373,
+          "amount": 969948436.21,
           "changePercent": 0.09,
           "turnoverRate": 0.42
         },
@@ -18880,8 +18825,8 @@
           "close": 11.45,
           "high": 11.63,
           "low": 11.4,
-          "volume": 1087608,
-          "amount": 1275994780,
+          "volume": 1087276,
+          "amount": 1275606340.01,
           "changePercent": -1.63,
           "turnoverRate": 0.56
         },
@@ -18891,8 +18836,8 @@
           "close": 11.53,
           "high": 11.56,
           "low": 11.4,
-          "volume": 740736,
-          "amount": 870620224,
+          "volume": 740516,
+          "amount": 870361064.17,
           "changePercent": 0.7,
           "turnoverRate": 0.38
         },
@@ -18902,8 +18847,8 @@
           "close": 11.45,
           "high": 11.54,
           "low": 11.44,
-          "volume": 582426,
-          "amount": 683087182,
+          "volume": 582306,
+          "amount": 682946782.66,
           "changePercent": -0.69,
           "turnoverRate": 0.3
         },
@@ -18913,8 +18858,8 @@
           "close": 11.6,
           "high": 11.61,
           "low": 11.41,
-          "volume": 867968,
-          "amount": 1022942074,
+          "volume": 867632,
+          "amount": 1022543914.24,
           "changePercent": 1.31,
           "turnoverRate": 0.45
         },
@@ -18924,8 +18869,8 @@
           "close": 11.49,
           "high": 11.61,
           "low": 11.46,
-          "volume": 832730,
-          "amount": 980306360,
+          "volume": 832461,
+          "amount": 979990554.2,
           "changePercent": -0.95,
           "turnoverRate": 0.43
         },
@@ -18935,8 +18880,8 @@
           "close": 11.6,
           "high": 11.65,
           "low": 11.47,
-          "volume": 741387,
-          "amount": 876235733,
+          "volume": 741248,
+          "amount": 876071018.22,
           "changePercent": 0.96,
           "turnoverRate": 0.38
         },
@@ -18946,8 +18891,8 @@
           "close": 11.57,
           "high": 11.63,
           "low": 11.52,
-          "volume": 755669,
-          "amount": 893876952,
+          "volume": 755251,
+          "amount": 893382876.34,
           "changePercent": -0.26,
           "turnoverRate": 0.39
         },
@@ -18957,8 +18902,8 @@
           "close": 11.45,
           "high": 11.59,
           "low": 11.32,
-          "volume": 949957,
-          "amount": 1107040209,
+          "volume": 949626,
+          "amount": 1106652939.66,
           "changePercent": -1.04,
           "turnoverRate": 0.49
         },
@@ -18968,8 +18913,8 @@
           "close": 11.36,
           "high": 11.49,
           "low": 11.32,
-          "volume": 691955,
-          "amount": 806187959,
+          "volume": 691925,
+          "amount": 806153129.94,
           "changePercent": -0.79,
           "turnoverRate": 0.36
         },
@@ -18979,8 +18924,8 @@
           "close": 11.45,
           "high": 11.57,
           "low": 11.31,
-          "volume": 853204,
-          "amount": 1000112359,
+          "volume": 853038,
+          "amount": 999918139.61,
           "changePercent": 0.79,
           "turnoverRate": 0.44
         },
@@ -18990,8 +18935,8 @@
           "close": 11.48,
           "high": 11.48,
           "low": 11.35,
-          "volume": 817917,
-          "amount": 954609304,
+          "volume": 817555,
+          "amount": 954184678.71,
           "changePercent": 0.26,
           "turnoverRate": 0.42
         },
@@ -19001,8 +18946,8 @@
           "close": 11.46,
           "high": 11.5,
           "low": 11.37,
-          "volume": 759664,
-          "amount": 887945513,
+          "volume": 759457,
+          "amount": 887703116.58,
           "changePercent": -0.17,
           "turnoverRate": 0.39
         },
@@ -19012,8 +18957,8 @@
           "close": 11.35,
           "high": 11.46,
           "low": 11.3,
-          "volume": 908875,
-          "amount": 1054507932,
+          "volume": 906726,
+          "amount": 1052015092.48,
           "changePercent": -0.96,
           "turnoverRate": 0.47
         },
@@ -19023,8 +18968,8 @@
           "close": 11.3,
           "high": 11.47,
           "low": 11.29,
-          "volume": 1043845,
-          "amount": 1186766987,
+          "volume": 1043819,
+          "amount": 1186736895.7,
           "changePercent": -0.44,
           "turnoverRate": 0.54
         },
@@ -19034,8 +18979,8 @@
           "close": 11.3,
           "high": 11.41,
           "low": 11.27,
-          "volume": 715364,
-          "amount": 810601786,
+          "volume": 715341,
+          "amount": 810575796.4,
           "changePercent": 0,
           "turnoverRate": 0.37
         },
@@ -19045,8 +18990,8 @@
           "close": 11.35,
           "high": 11.41,
           "low": 11.28,
-          "volume": 691143,
-          "amount": 784818872,
+          "volume": 690979,
+          "amount": 784632823.03,
           "changePercent": 0.44,
           "turnoverRate": 0.36
         },
@@ -19056,8 +19001,8 @@
           "close": 11.57,
           "high": 11.65,
           "low": 11.33,
-          "volume": 1046244,
-          "amount": 1206841116,
+          "volume": 1045357,
+          "amount": 1205814857.64,
           "changePercent": 1.94,
           "turnoverRate": 0.54
         },
@@ -19067,8 +19012,8 @@
           "close": 11.78,
           "high": 11.87,
           "low": 11.54,
-          "volume": 1483020,
-          "amount": 1744973962,
+          "volume": 1481686,
+          "amount": 1743402510.4,
           "changePercent": 1.82,
           "turnoverRate": 0.76
         },
@@ -19078,8 +19023,8 @@
           "close": 11.59,
           "high": 11.89,
           "low": 11.58,
-          "volume": 1078143,
-          "amount": 1259759991,
+          "volume": 1078106,
+          "amount": 1259717108.28,
           "changePercent": -1.61,
           "turnoverRate": 0.56
         },
@@ -19089,8 +19034,8 @@
           "close": 11.73,
           "high": 11.83,
           "low": 11.62,
-          "volume": 1058850,
-          "amount": 1243712028,
+          "volume": 1058635,
+          "amount": 1243459833,
           "changePercent": 1.21,
           "turnoverRate": 0.55
         },
@@ -19100,8 +19045,8 @@
           "close": 11.57,
           "high": 11.77,
           "low": 11.55,
-          "volume": 995542,
-          "amount": 1158075126,
+          "volume": 994937,
+          "amount": 1157375141.24,
           "changePercent": -1.36,
           "turnoverRate": 0.51
         },
@@ -19111,8 +19056,8 @@
           "close": 11.5,
           "high": 11.72,
           "low": 11.48,
-          "volume": 969130,
-          "amount": 1122339052,
+          "volume": 969082,
+          "amount": 1122283852.23,
           "changePercent": -0.61,
           "turnoverRate": 0.5
         },
@@ -19122,8 +19067,8 @@
           "close": 11.41,
           "high": 11.52,
           "low": 11.26,
-          "volume": 1512007,
-          "amount": 1719974351,
+          "volume": 1511767,
+          "amount": 1719700511.61,
           "changePercent": -0.78,
           "turnoverRate": 0.78
         },
@@ -19133,8 +19078,8 @@
           "close": 11.5,
           "high": 11.63,
           "low": 11.36,
-          "volume": 1112126,
-          "amount": 1281915313,
+          "volume": 1111851,
+          "amount": 1281599063.32,
           "changePercent": 0.79,
           "turnoverRate": 0.57
         },
@@ -19144,8 +19089,8 @@
           "close": 11.65,
           "high": 11.68,
           "low": 11.41,
-          "volume": 1268065,
-          "amount": 1467037569,
+          "volume": 1267793,
+          "amount": 1466720689.33,
           "changePercent": 1.3,
           "turnoverRate": 0.65
         },
@@ -19155,8 +19100,8 @@
           "close": 11.44,
           "high": 11.68,
           "low": 11.38,
-          "volume": 1245308,
-          "amount": 1429801250,
+          "volume": 1245097,
+          "amount": 1429559866.96,
           "changePercent": -1.8,
           "turnoverRate": 0.64
         },
@@ -19166,8 +19111,8 @@
           "close": 11.41,
           "high": 11.51,
           "low": 11.39,
-          "volume": 813654,
-          "amount": 930675720,
+          "volume": 813541,
+          "amount": 930546787.77,
           "changePercent": -0.26,
           "turnoverRate": 0.42
         },
@@ -19177,8 +19122,8 @@
           "close": 11.3,
           "high": 11.42,
           "low": 11.26,
-          "volume": 1297851,
-          "amount": 1468652982,
+          "volume": 1297649,
+          "amount": 1468424722.09,
           "changePercent": -0.96,
           "turnoverRate": 0.67
         },
@@ -19188,8 +19133,8 @@
           "close": 11.2,
           "high": 11.35,
           "low": 11.17,
-          "volume": 1449034,
-          "amount": 1628532533,
+          "volume": 1448806,
+          "amount": 1628277173.38,
           "changePercent": -0.88,
           "turnoverRate": 0.75
         },
@@ -19199,8 +19144,8 @@
           "close": 11.3,
           "high": 11.34,
           "low": 11.13,
-          "volume": 1323810,
-          "amount": 1486787114,
+          "volume": 1323113,
+          "amount": 1485999504.06,
           "changePercent": 0.89,
           "turnoverRate": 0.68
         },
@@ -19210,8 +19155,8 @@
           "close": 11.47,
           "high": 11.55,
           "low": 11.24,
-          "volume": 1529668,
-          "amount": 1750835429,
+          "volume": 1529292,
+          "amount": 1750404157.02,
           "changePercent": 1.5,
           "turnoverRate": 0.79
         },
@@ -19221,8 +19166,8 @@
           "close": 11.31,
           "high": 11.5,
           "low": 11.22,
-          "volume": 1687199,
-          "amount": 1911762694,
+          "volume": 1687009,
+          "amount": 1911547804.41,
           "changePercent": -1.39,
           "turnoverRate": 0.87
         },
@@ -19232,8 +19177,8 @@
           "close": 11.54,
           "high": 11.55,
           "low": 11.29,
-          "volume": 1994020,
-          "amount": 2284495146,
+          "volume": 1993504,
+          "amount": 2283899682.66,
           "changePercent": 2.03,
           "turnoverRate": 1.03
         },
@@ -19243,8 +19188,8 @@
           "close": 11.64,
           "high": 11.67,
           "low": 11.4,
-          "volume": 1864767,
-          "amount": 2153001494,
+          "volume": 1864245,
+          "amount": 2152393886.36,
           "changePercent": 0.87,
           "turnoverRate": 0.96
         },
@@ -19254,8 +19199,8 @@
           "close": 11.54,
           "high": 11.74,
           "low": 11.47,
-          "volume": 1595016,
-          "amount": 1851067117,
+          "volume": 1594361,
+          "amount": 1850311247.96,
           "changePercent": -0.86,
           "turnoverRate": 0.82
         },
@@ -19265,8 +19210,8 @@
           "close": 11.77,
           "high": 11.78,
           "low": 11.42,
-          "volume": 2140721,
-          "amount": 2489934108,
+          "volume": 2139674,
+          "amount": 2488701789.97,
           "changePercent": 1.99,
           "turnoverRate": 1.1
         },
@@ -19276,8 +19221,8 @@
           "close": 11.74,
           "high": 11.86,
           "low": 11.68,
-          "volume": 1438071,
-          "amount": 1689377667,
+          "volume": 1437906,
+          "amount": 1689183957.41,
           "changePercent": -0.25,
           "turnoverRate": 0.74
         },
@@ -19287,8 +19232,8 @@
           "close": 11.64,
           "high": 11.77,
           "low": 11.56,
-          "volume": 1229270,
-          "amount": 1429750788,
+          "volume": 1228997,
+          "amount": 1429433016.32,
           "changePercent": -0.85,
           "turnoverRate": 0.63
         },
@@ -19298,8 +19243,8 @@
           "close": 11.81,
           "high": 11.85,
           "low": 11.57,
-          "volume": 1640543,
-          "amount": 1927622917,
+          "volume": 1640276,
+          "amount": 1927307590.53,
           "changePercent": 1.46,
           "turnoverRate": 0.85
         },
@@ -19309,8 +19254,8 @@
           "close": 11.89,
           "high": 11.91,
           "low": 11.76,
-          "volume": 1199312,
-          "amount": 1422301166,
+          "volume": 1198943,
+          "amount": 1421862425.77,
           "changePercent": 0.68,
           "turnoverRate": 0.62
         },
@@ -19320,8 +19265,8 @@
           "close": 11.86,
           "high": 11.88,
           "low": 11.73,
-          "volume": 749072,
-          "amount": 885209101,
+          "volume": 748890,
+          "amount": 884993249.52,
           "changePercent": -0.25,
           "turnoverRate": 0.39
         },
@@ -19331,8 +19276,8 @@
           "close": 11.71,
           "high": 11.86,
           "low": 11.7,
-          "volume": 1057290,
-          "amount": 1245636513,
+          "volume": 1057038,
+          "amount": 1245341421.54,
           "changePercent": -1.26,
           "turnoverRate": 0.54
         },
@@ -19342,8 +19287,8 @@
           "close": 11.79,
           "high": 11.83,
           "low": 11.66,
-          "volume": 1082844,
-          "amount": 1273499857,
+          "volume": 1082721,
+          "amount": 1273354840.61,
           "changePercent": 0.68,
           "turnoverRate": 0.56
         },
@@ -19353,8 +19298,8 @@
           "close": 12.07,
           "high": 12.1,
           "low": 11.7,
-          "volume": 2189836,
-          "amount": 2624971968,
+          "volume": 2189430,
+          "amount": 2624481926.64,
           "changePercent": 2.37,
           "turnoverRate": 1.13
         },
@@ -19364,8 +19309,8 @@
           "close": 12.3,
           "high": 12.3,
           "low": 12.05,
-          "volume": 2170885,
-          "amount": 2646671223,
+          "volume": 2170130,
+          "amount": 2645742573.89,
           "changePercent": 1.91,
           "turnoverRate": 1.12
         },
@@ -19375,8 +19320,8 @@
           "close": 12.25,
           "high": 12.32,
           "low": 12.11,
-          "volume": 1720926,
-          "amount": 2105105744,
+          "volume": 1720412,
+          "amount": 2104476094.43,
           "changePercent": -0.41,
           "turnoverRate": 0.89
         },
@@ -19386,8 +19331,8 @@
           "close": 12.2,
           "high": 12.31,
           "low": 12.03,
-          "volume": 1362572,
-          "amount": 1660663425,
+          "volume": 1362498,
+          "amount": 1660573145.94,
           "changePercent": -0.41,
           "turnoverRate": 0.7
         },
@@ -19397,8 +19342,8 @@
           "close": 12.04,
           "high": 12.26,
           "low": 11.95,
-          "volume": 1555103,
-          "amount": 1879305120,
+          "volume": 1555055,
+          "amount": 1879247328.17,
           "changePercent": -1.31,
           "turnoverRate": 0.8
         },
@@ -19408,8 +19353,8 @@
           "close": 12.22,
           "high": 12.25,
           "low": 11.91,
-          "volume": 2136287,
-          "amount": 2583153630,
+          "volume": 2134989,
+          "amount": 2581567474.27,
           "changePercent": 1.5,
           "turnoverRate": 1.1
         },
@@ -19419,8 +19364,8 @@
           "close": 12.34,
           "high": 12.51,
           "low": 12.15,
-          "volume": 2444300,
-          "amount": 3022891774,
+          "volume": 2444036,
+          "amount": 3022565998.18,
           "changePercent": 0.98,
           "turnoverRate": 1.26
         },
@@ -19430,8 +19375,8 @@
           "close": 12.3,
           "high": 12.34,
           "low": 12.16,
-          "volume": 1676059,
-          "amount": 2053594712,
+          "volume": 1675812,
+          "amount": 2053290902.85,
           "changePercent": -0.32,
           "turnoverRate": 0.86
         },
@@ -19441,8 +19386,8 @@
           "close": 12.4,
           "high": 12.47,
           "low": 12.13,
-          "volume": 1668673,
-          "amount": 2058742488,
+          "volume": 1667967,
+          "amount": 2057867048.84,
           "changePercent": 0.81,
           "turnoverRate": 0.86
         },
@@ -19452,8 +19397,8 @@
           "close": 12.45,
           "high": 12.51,
           "low": 12.33,
-          "volume": 1544125,
-          "amount": 1922315900,
+          "volume": 1543936,
+          "amount": 1922080595.41,
           "changePercent": 0.4,
           "turnoverRate": 0.8
         },
@@ -19463,8 +19408,8 @@
           "close": 12.23,
           "high": 12.47,
           "low": 12.13,
-          "volume": 2122993,
-          "amount": 2606250571,
+          "volume": 2122408,
+          "amount": 2605535116.6,
           "changePercent": -1.77,
           "turnoverRate": 1.09
         },
@@ -19474,8 +19419,8 @@
           "close": 12.22,
           "high": 12.32,
           "low": 12.12,
-          "volume": 1701435,
-          "amount": 2078221757,
+          "volume": 1701125,
+          "amount": 2077842937.27,
           "changePercent": -0.08,
           "turnoverRate": 0.88
         },
@@ -19485,8 +19430,8 @@
           "close": 12.16,
           "high": 12.25,
           "low": 12.06,
-          "volume": 1153875,
-          "amount": 1404509698,
+          "volume": 1153772,
+          "amount": 1404384450.91,
           "changePercent": -0.49,
           "turnoverRate": 0.59
         },
@@ -19496,8 +19441,8 @@
           "close": 12.11,
           "high": 12.16,
           "low": 12.04,
-          "volume": 1217324,
-          "amount": 1473135577,
+          "volume": 1216819,
+          "amount": 1472524022.09,
           "changePercent": -0.41,
           "turnoverRate": 0.63
         },
@@ -19507,8 +19452,8 @@
           "close": 12.1,
           "high": 12.2,
           "low": 12.02,
-          "volume": 967097,
-          "amount": 1170958304,
+          "volume": 966969,
+          "amount": 1170803424.95,
           "changePercent": -0.08,
           "turnoverRate": 0.5
         },
@@ -19518,8 +19463,8 @@
           "close": 12.19,
           "high": 12.2,
           "low": 11.92,
-          "volume": 1534001,
-          "amount": 1850856351,
+          "volume": 1533255,
+          "amount": 1849946977.45,
           "changePercent": 0.74,
           "turnoverRate": 0.79
         },
@@ -19529,8 +19474,8 @@
           "close": 12.18,
           "high": 12.22,
           "low": 12.02,
-          "volume": 1235163,
-          "amount": 1496535748,
+          "volume": 1234706,
+          "amount": 1495979122.99,
           "changePercent": -0.08,
           "turnoverRate": 0.64
         },
@@ -19540,8 +19485,8 @@
           "close": 12.19,
           "high": 12.35,
           "low": 12.08,
-          "volume": 1408682,
-          "amount": 1721651281,
+          "volume": 1408085,
+          "amount": 1720923538.51,
           "changePercent": 0.08,
           "turnoverRate": 0.73
         },
@@ -19551,8 +19496,8 @@
           "close": 12.08,
           "high": 12.2,
           "low": 11.93,
-          "volume": 1314379,
-          "amount": 1586114845,
+          "volume": 1314087,
+          "amount": 1585762109.31,
           "changePercent": -0.9,
           "turnoverRate": 0.68
         },
@@ -19562,8 +19507,8 @@
           "close": 12.09,
           "high": 12.12,
           "low": 11.99,
-          "volume": 1127406,
-          "amount": 1358735245,
+          "volume": 1126803,
+          "amount": 1358006218.03,
           "changePercent": 0.08,
           "turnoverRate": 0.58
         },
@@ -19573,10 +19518,10 @@
           "close": 12.1,
           "high": 12.13,
           "low": 12,
-          "volume": 1775713,
-          "amount": 2143181646,
+          "volume": 1750039,
+          "amount": 2112116385,
           "changePercent": 0.08,
-          "turnoverRate": 0.92
+          "turnoverRate": 0.9
         },
         {
           "date": "2026-12-14",
@@ -19584,8 +19529,8 @@
           "close": 11.96,
           "high": 12.08,
           "low": 11.86,
-          "volume": 1946455,
-          "amount": 2330161956,
+          "volume": 1946069,
+          "amount": 2329700300.81,
           "changePercent": -1.16,
           "turnoverRate": 1
         },
@@ -19595,8 +19540,8 @@
           "close": 11.91,
           "high": 12.01,
           "low": 11.9,
-          "volume": 971295,
-          "amount": 1160200661,
+          "volume": 970232,
+          "amount": 1158934628.95,
           "changePercent": -0.42,
           "turnoverRate": 0.5
         },
@@ -19606,8 +19551,8 @@
           "close": 11.85,
           "high": 11.95,
           "low": 11.85,
-          "volume": 1144356,
-          "amount": 1360666648,
+          "volume": 1143263,
+          "amount": 1359371443.71,
           "changePercent": -0.5,
           "turnoverRate": 0.59
         },
@@ -19617,8 +19562,8 @@
           "close": 11.78,
           "high": 11.86,
           "low": 11.71,
-          "volume": 1385108,
-          "amount": 1630489293,
+          "volume": 1384600,
+          "amount": 1629890869.39,
           "changePercent": -0.59,
           "turnoverRate": 0.71
         },
@@ -19632,6 +19577,17 @@
           "amount": 1694614986.06,
           "changePercent": -0.68,
           "turnoverRate": 0.74
+        },
+        {
+          "date": "2026-12-21",
+          "open": 11.73,
+          "close": 11.77,
+          "high": 11.85,
+          "low": 11.7,
+          "volume": 1077668,
+          "amount": 1270585914.85,
+          "changePercent": 0.6,
+          "turnoverRate": 0.56
         }
       ],
       "sourceStatus": {
@@ -19640,9 +19596,9 @@
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231218&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231221&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.000001&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-12-18T08:21:12.784Z"
+        "fetchedAt": "2026-12-21T08:59:55.247Z"
       }
     },
     {
@@ -19650,11 +19606,11 @@
       "name": "宁德时代",
       "market": "SZ",
       "latestQuote": {
-        "price": 205.3,
-        "previousClose": 206.73,
-        "changePercent": -0.69,
-        "turnoverRate": 0.79,
-        "amount": 6974402496.03
+        "price": 208.8,
+        "previousClose": 205.3,
+        "changePercent": 1.7,
+        "turnoverRate": 0.87,
+        "amount": 7662524387.9
       },
       "holders": [
         {
@@ -20361,39 +20317,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-12-18",
-          "open": 133.01,
-          "close": 126.87,
-          "high": 133.59,
-          "low": 126.18,
-          "volume": 429129,
-          "amount": 6398809829,
-          "changePercent": -5.95,
-          "turnoverRate": 1.1
-        },
-        {
-          "date": "2023-12-19",
-          "open": 126.21,
-          "close": 128.9,
-          "high": 129.88,
-          "low": 126.17,
-          "volume": 251852,
-          "amount": 3734066912,
-          "changePercent": 1.6,
-          "turnoverRate": 0.65
-        },
-        {
-          "date": "2023-12-20",
-          "open": 129.1,
-          "close": 128.35,
-          "high": 131.1,
-          "low": 128.22,
-          "volume": 212494,
-          "amount": 3174602188,
-          "changePercent": -0.43,
-          "turnoverRate": 0.55
-        },
         {
           "date": "2023-12-21",
           "open": 127.47,
@@ -28365,9 +28288,20 @@
           "high": 210.83,
           "low": 205.25,
           "volume": 336356,
-          "amount": 6974402496.03,
+          "amount": 6974402496,
           "changePercent": -0.69,
           "turnoverRate": 0.79
+        },
+        {
+          "date": "2026-12-21",
+          "open": 204.68,
+          "close": 208.8,
+          "high": 209.9,
+          "low": 204.66,
+          "volume": 369333,
+          "amount": 7662524387.9,
+          "changePercent": 1.7,
+          "turnoverRate": 0.87
         }
       ],
       "sourceStatus": {
@@ -28376,9 +28310,9 @@
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22300750%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300750&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231218&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300750&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231221&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.300750&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-12-18T08:21:12.784Z"
+        "fetchedAt": "2026-12-21T08:59:55.247Z"
       }
     }
   ]
