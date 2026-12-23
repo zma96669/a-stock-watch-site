@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T08:59:39.255Z",
+  "generatedAt": "2026-12-23T08:50:35.292Z",
   "methodology": {
     "label": "股东户数代理值",
     "formula": "H = 股东户数；I = 可识别机构账户；C = 可识别法人账户；T = 前十大可识别非散户账户；R = max(0, H − I − C − T)；代理占比 = R / H",
@@ -18,11 +18,11 @@
       "name": "长江电力",
       "market": "SH",
       "latestQuote": {
-        "price": 30.54,
-        "previousClose": 30.07,
-        "changePercent": 1.56,
-        "turnoverRate": 0.51,
-        "amount": 3800389766
+        "price": 30.72,
+        "previousClose": 30.54,
+        "changePercent": 0.59,
+        "turnoverRate": 0.4,
+        "amount": 2994158276
       },
       "holders": [
         {
@@ -1791,17 +1791,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-12-22",
-          "open": 20.4,
-          "close": 20.42,
-          "high": 20.54,
-          "low": 20.35,
-          "volume": 553688,
-          "amount": 1285336172,
-          "changePercent": 0.15,
-          "turnoverRate": 0.24
-        },
         {
           "date": "2023-12-25",
           "open": 20.42,
@@ -9776,6 +9765,17 @@
           "amount": 3800389766,
           "changePercent": 1.56,
           "turnoverRate": 0.51
+        },
+        {
+          "date": "2026-12-23",
+          "open": 30.5,
+          "close": 30.72,
+          "high": 30.74,
+          "low": 30.46,
+          "volume": 976781,
+          "amount": 2994158276,
+          "changePercent": 0.59,
+          "turnoverRate": 0.4
         }
       ],
       "sourceStatus": {
@@ -9784,9 +9784,9 @@
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22600900%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231222&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231223&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=1.600900&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-12-22T08:59:39.255Z"
+        "fetchedAt": "2026-12-23T08:50:35.292Z"
       }
     },
     {
@@ -9794,11 +9794,11 @@
       "name": "平安银行",
       "market": "SZ",
       "latestQuote": {
-        "price": 11.92,
-        "previousClose": 11.77,
-        "changePercent": 1.27,
-        "turnoverRate": 0.74,
-        "amount": 1696702929.19
+        "price": 12.1,
+        "previousClose": 11.92,
+        "changePercent": 1.51,
+        "turnoverRate": 0.79,
+        "amount": 1848142555.68
       },
       "holders": [
         {
@@ -11603,17 +11603,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-12-22",
-          "open": 7.02,
-          "close": 7.03,
-          "high": 7.11,
-          "low": 6.94,
-          "volume": 1005645,
-          "amount": 924998769.19,
-          "changePercent": 0.43,
-          "turnoverRate": 0.52
-        },
         {
           "date": "2023-12-25",
           "open": 7.01,
@@ -19588,6 +19577,17 @@
           "amount": 1696702929.19,
           "changePercent": 1.27,
           "turnoverRate": 0.74
+        },
+        {
+          "date": "2026-12-23",
+          "open": 11.88,
+          "close": 12.1,
+          "high": 12.13,
+          "low": 11.87,
+          "volume": 1534923,
+          "amount": 1848142555.68,
+          "changePercent": 1.51,
+          "turnoverRate": 0.79
         }
       ],
       "sourceStatus": {
@@ -19596,9 +19596,9 @@
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22000001%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231222&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231223&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.000001&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-12-22T08:59:39.255Z"
+        "fetchedAt": "2026-12-23T08:50:35.292Z"
       }
     },
     {
@@ -19606,11 +19606,11 @@
       "name": "宁德时代",
       "market": "SZ",
       "latestQuote": {
-        "price": 207.76,
-        "previousClose": 208.8,
-        "changePercent": -0.5,
-        "turnoverRate": 0.93,
-        "amount": 8325426707.15
+        "price": 209.72,
+        "previousClose": 207.76,
+        "changePercent": 0.94,
+        "turnoverRate": 0.88,
+        "amount": 7911244298.57
       },
       "holders": [
         {
@@ -20317,17 +20317,6 @@
         }
       ],
       "prices": [
-        {
-          "date": "2023-12-22",
-          "open": 133.4,
-          "close": 136.19,
-          "high": 138.31,
-          "low": 132.1,
-          "volume": 280321,
-          "amount": 4359921761,
-          "changePercent": 1.41,
-          "turnoverRate": 0.72
-        },
         {
           "date": "2023-12-25",
           "open": 135.4,
@@ -28299,9 +28288,20 @@
           "high": 213.31,
           "low": 207.65,
           "volume": 396783,
-          "amount": 8325426707.15,
+          "amount": 8325426707,
           "changePercent": -0.5,
           "turnoverRate": 0.93
+        },
+        {
+          "date": "2026-12-23",
+          "open": 209.5,
+          "close": 209.72,
+          "high": 211.76,
+          "low": 208.5,
+          "volume": 376262,
+          "amount": 7911244298.57,
+          "changePercent": 0.94,
+          "turnoverRate": 0.88
         }
       ],
       "sourceStatus": {
@@ -28310,9 +28310,9 @@
         "prices": "东方财富公开日 K 线接口",
         "quote": "东方财富公开报价接口",
         "holdersUrl": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_EH_HOLDERNUM&columns=ALL&filter=(SECURITY_CODE%3D%22300750%22)&pageNumber=1&pageSize=100&sortColumns=END_DATE&sortTypes=-1",
-        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300750&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231222&end=20500101",
+        "pricesUrl": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300750&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20231223&end=20500101",
         "quoteUrl": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.300750&fields=f43,f48,f58,f60,f168,f170",
-        "fetchedAt": "2026-12-22T08:59:39.255Z"
+        "fetchedAt": "2026-12-23T08:50:35.292Z"
       }
     }
   ]
